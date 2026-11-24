@@ -1,0 +1,202 @@
+{
+  "topic_id": 6,
+  "keyword": "#AlgebraicSimplification",
+  "topic_name": "Algebraic Simplification, Polynomial Evaluation, Interpolation & Modular Arithmetic",
+  "lecture_id": 1,
+  "lecture_title": "Shakhawat Sir's Lecture",
+  "source_reference": "Lecture 6 - Algebraic Simplification.pdf",
+  "question_count": 10,
+  "questions": [
+    {
+      "id": "algo-2024-q3b",
+      "section": "A",
+      "qno": 3,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "A distributed system generates timestamps that must satisfy the following modular constraints:\nx ≡ 2 (mod 5), x ≡ 3 (mod 7), x ≡ 4 (mod 9)\nDetermine the smallest non-negative integer x that satisfies all the above congruences by applying the Chinese Remainder Theorem. Use Extended Euclidean Algorithm wherever necessary.",
+      "figures": [],
+      "keywords": [
+        "#AlgebraicSimplification"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2024-q4b",
+      "section": "A",
+      "qno": 4,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Let C(x) = A(x) × B(x), where A(x) = 3x^2 + 4x + 1 and B(x) = x^2 + 2x + 5. Now, find the resultant polynomial C(x) using algebraic transformation and evaluation.",
+      "figures": [],
+      "keywords": [
+        "#AlgebraicSimplification"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2024-q4c",
+      "section": "A",
+      "qno": 4,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Compare the efficiency of Straightforward Method and Horner's method in evaluating the polynomial: f(x) = 5x^4 − 3x^3 + 4x^2 − 9x + 1, evaluated at x = 2.",
+      "figures": [],
+      "keywords": [
+        "#AlgebraicSimplification"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2023-q3b",
+      "section": "A",
+      "qno": 3,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Compare the efficiency of SStraightEval and NStraightEval algorithms using the following polynomial: A(x) = 5x^4 − 3x^3 + 4x^2 − 9x + 1, evaluated at x = 2.",
+      "figures": [],
+      "keywords": [
+        "#AlgebraicSimplification"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2023-q4a",
+      "section": "A",
+      "qno": 4,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Given the data points (x_0, y_0) = (1, 1), (x_1, y_1) = (2, 4), and (x_2, y_2) = (3, 9): Construct the Lagrange interpolation polynomial P(x) that passes through these points. Use the polynomial P(x) to estimate the value of y when x = 2.5.",
+      "figures": [],
+      "keywords": [
+        "#AlgebraicSimplification"
+      ],
+      "type": "design",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2023-q4b",
+      "section": "A",
+      "qno": 4,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "In what ways, the straightforward method is more efficient than the Horner algorithm for polynomial evaluation? Explain with proper examples.",
+      "figures": [],
+      "keywords": [
+        "#AlgebraicSimplification"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2023-q4c",
+      "section": "A",
+      "qno": 4,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Let the roll number R is 107001. The sparse polynomial is generated using the digits of the roll number: P(x) = C_k · x^k + C_k−1 · x^k−1 + ... + C_1 · x + C_0, where k = highest power of x, derived from the sum of the digits of R modulo 5, plus 3 (to ensure a minimum degree of 3) = (sum of digits of R mod 5) + 3. Coefficient C_i = Alternating digits of the roll number, starting from the least significant digit. Using Horner's method, evaluate the sparse polynomial P(x) at x = 2, simplifying the computation by identifying and skipping terms with zero coefficients (sparse polynomial optimization).",
+      "figures": [],
+      "keywords": [
+        "#AlgebraicSimplification"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2020-q6b",
+      "section": "B",
+      "qno": 6,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Compute 18 + 23 * 31 using modular arithmetic transformation, where P_1 = 13 and P_2 = 19.",
+      "figures": [],
+      "keywords": [
+        "#AlgebraicSimplification"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2020"
+    },
+    {
+      "id": "algo-2019-q6c",
+      "section": "B",
+      "qno": 6,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Define algebraic simplification. Explain the principle of algebraic simplification using dense polynomial representation.",
+      "figures": [],
+      "keywords": [
+        "#AlgebraicSimplification"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2019-q7a",
+      "section": "B",
+      "qno": 7,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Let C(x) = A(x) × B(x), where A(x) = 3x^2 + 4x + 1 and B(x) = x^2 + 2x + 5. Now, find the resultant polynomial C(x) using algebraic transformation and evaluation.",
+      "figures": [],
+      "keywords": [
+        "#AlgebraicSimplification"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    }
+  ],
+  "reference_text_snippet": "--- Page 1 ---\nAlgebraic Simplification \n1\n• Refers  to the process of re-expressing formulas so that no of operations \nis minimized.\n• Dense representation: storing degree followed by degree+1 \ncoefficients.\n• For x1000+1, dense representation is wasteful since it requires 1002 \nlocations although there are only two nonzero terms.\n• Sparse representation: storing only each nonzero coefficient and its \ncorresponding exponent; if all ai are nonzero, then\n\n--- Page 2 ---\nWhy We Need Efficient Polynomial Evaluation\n❖ All iterative methods require the evaluation of functions for which \nwe are trying to find the solutions. Since it is a recurring task, \ndirect evaluation of polynomials is expensive\n❖ Example polynomial:\n❖ Direct Method/Straightforward /Naïve Method  Cost:\n➢ Multiplication: \n➢ Addition: n\n➢ Total cost: O (n2)  \nCSE 2201: ALGORITHM ANALYSIS AND DESIGN 2\n\n--- Page 3 ---\nWhy We Need Efficient Polynomial Evaluation\n❖ If we try to evaluate the polynomial equations as it is, it will take \n𝒏 (𝒏+𝟏)/ 𝟐 multiplications and n addition operations. So, the total \nnumber of operations will be\nCSE 2201: ALGORITHM ANALYSIS AND DESIGN 3\n\n--- Page 4 ---\nExample\n❖ Let’s consider a polynomial equation, \n➢ f(x) = 𝟐𝑿𝟑 − 𝟒𝑿𝟐 + 𝟏𝟎𝑿 − 𝟕 …… (i)\n❖ It is easy to see from this equation that there are 3 additions → one \nless than the number of terms. Also, 3 is the degree of this \nequation. So, we can say, we need n number of addition\noperations.\nCSE 2201: ALGORITHM ANALYSIS AND DESIGN 4\n\n--- Page 5 ---\nExample\n❖ As for the multiplication,\nSo for, X + X2 + X3 +…. +\nXn, no. of required multiplication,\nCSE 2201: ALGORITHM ANALYSIS AND DESIGN 5\nTerm No. of required multiplication \nX X => 0 = (1 – 1) \nX2 X * X => 1 = (2 – 1) \nX3 X*X*X => 2 = (3 – 1)\n… …\nXn n-1\n\n--- Page 6 ---\nHorner’s Method for Evaluating Polynomials\n❖ Let’s look at the multiplication and addition cost after \nrearranging equation (i),\nHere, we need exactly 3 multiplications – which is the number \nof degree of this equation.  \nCSE 2201: ALGORITHM ANALYSIS AND DESIGN 6\n\n--- Page 7 ---\nHorner’s Method for Evaluating Polynomials\n❖ As for the number of additions.\n❖ We need a total of 3 (degree of the eqn) additions here too. \nSo, the total number of required multiplication and addition \noperations will be: n + n = O(n) [Time complexity is improved]\nCSE 2201: ALGORITHM ANALYSIS AND DESIGN 7\n\n--- Page 8 ---\nHorner’s Method – General Form\npn = an\npn-1 = pn * x + an-1\n….\n….\np1 = p2 * x + a1\nf(x) = p0 = p1 * x + a0\nCSE 2201: ALGORITHM ANALYSIS AND DESIGN 8\n❖ This process starts by assigning the highest-\ndegree coefficient an to pn. Then, at each\nstep, we multiply the current result by x and\nadd the next lower coefficient. This\ncontinues until we reach p0, which gives us\nthe final value of the polynomial f(x). This\nway, each step involves exactly one\nmultiplication and one addition.\n\n--- Page 9 ---\nHorner’s Method – Example\nCSE 2201: ALGORITHM ANALYSIS AND DESIGN 9\n❖ Let’s try to evaluate the polynomial f(x) = 2X3 − 4X 2 + 10X −\n7 at X = 1 using Horner’s Method\n\n--- Page 10 ---\nExample\n10\n\n--- Page 11 ---\nHorner’s Method – Algorithm\n11\nStep 1: Take the degree of the polynomial as input, n \nStep 2: Input the value of x to evaluate the function with \nStep 3: Initialize the coefficients a0, a1, a2…., an \nStep 4: Initialize a variable result with an \nStep 5: for (i = n – 1; i >= 0; i--){ result = result * x + ai } \nStep 6: Print Result\n\n--- Page 12 ---\nHorner’s Method-Algorithm\n12\n\n--- Page 13 ---\nHorner’s Method- Sparse Representation\n➢ Standard Horner’s Rule assumes all powers exist, so:\n➢ Suppose the polynomial is sparse: \nwhere the exponents satisfy:                              and only non-zero terms\n➢ Instead of stepping through every power, we step only through actual non-zero \npowers, jumping between exponents. Between two nonzero exponents:\n➢ we need to multiply by:\n13\n\n--- Page 14 ---\nHorner’s Method- Sparse Representation\n➢ For terms\n➢ Initialization:\n➢ For each next non zero term:\n➢ Repeat this for all m non-zero terms.\n➢ Finally:   \n14\n\n--- Page 15 ---\nDeflation and Synthetic Division\n➢ The polynomial can be expressed as:\np(x) = (x-xr) q(x);\nwhere xr is a root of the polynomial P(x), and q(x) is the quotient \npolynomial of degree n - 1.\n➢ We can find the q(x) with degree n - 1 by dividing p(x) by (x - xr) \nusing a process known as synthetic division.\n➢ The name synthetic is used because the quotient polynomial q(x) is \nobtained without actually performing the division.\n➢ The activity of reducing the degree of a polynomial is referred to \nas deflation.\n15\n\n--- Page 16 ---\nSynthetic Division – Example\nCSE 2201: ALGORITHM ANALYSIS AND DESIGN 16\n❖ Let’s try to divide p(x) = 2X3 − 4X 2 + 10X − 7 by X −1\n\n--- Page 17 ---\nSynthetic Division – Example\nCSE 2201: ALGORITHM ANALYSIS AND DESIGN 17\n❖ Let’s try to divide p(x) = 2X3 − 4X 2 + 10X − 7 by X −1\n\n--- Page 18 ---\nSynthetic Division – Example\nCSE 2201: ALGORITHM ANALYSIS AND DESIGN 18\n❖ Let’s try to divide p(x) = 2X3 − 4X 2 + 10X − 7 by X −1\n\n--- Page 19 ---\nSynthetic Division – Example\nCSE 2201: ALGORITHM ANALYSIS AND DESIGN 19\n❖ Thus quotient q(x) = 2X2 − 2X 2 + 8 and remainder is 1\n\n--- Page 20 ---\nSynthetic Division – Example\nCSE 2201: ALGORITHM ANALYSIS AND DESIGN 20\n❖ Thus quotient q(x) = 2X2 − 2X 2 + 8 and remainder is 1\n\n--- Page 21 ---\nProcess of Synthetic Division \nCSE 2201: ALGORITHM ANALYSIS AND DESIGN 21\n\n--- Page 22 ---\nCSE 2201: ALGORITHM ANALYSIS AND DESIGN 22\nProcess of Synthetic Division\n\n--- Page 23 ---\nExample\n23\n\n--- Page 24 ---\nRoot Finding Through Successive Polynomial Deflation\nCSE 2201: ALGORITHM ANALYSIS AND DESIGN 24\n❖ The quotient polynomial q(x) can be used to determine the\nother roots of p(x), because the remaining roots of p(x) are the\nroots of q(x).\n❖ When the root is found for q(x), further deflation is performed\nand the process can be continued until the degree is reduced to\none.\n\n--- Page 25 ---\nExample\n25\n❖ Assuming starting point as \nx0 = 0.5\n❖ Root found = -2\n❖ Perform synthetic division \nwith x+2\n❖ Deflated polynomial for \nnext iteration\n\n--- Page 26 ---\nExample\n26\n❖ Assuming starting point as \nx0 = 0.5\n❖ Root found = -2\n❖ Perform synthetic division \nwith x+2\n❖ Deflated polynomial for \nnext iteration\n\n--- Page 27 ---\nExample\n27\n❖ Again apply newton’s \nmethod\n❖ Root found = -1\n❖ Perform synthetic division \nwith x+1\n❖ Deflated polynomial for \nnext iteration\n\n--- Page 28 ---\nExample\n28\n❖ Again apply newton’s method\n❖ Root found = 2\n❖ Perform synthetic division with \nx-2\n❖ Deflated polynomial for next \niteration\n\n--- Page 29 ---\nExample\n29\n❖ Again apply newton’s method\n❖ Root found = 1\n❖ Perform synthetic division with \nx-1\n❖ Deflated polynomial for next \niteration -> x\n\n--- Page 30 ---\nExample\n30\n❖ Again apply newton’s method\n❖ Root found = 1\n❖ Perform synthetic division with \nx-1\n❖ Deflated polynomial for next \niteration -> x\n\n--- Page 31 ---\nMultiple Roots in Newton’s Method\n31\n\n--- Page 32 ---\nSynthetic Division - 1\n32\n\n--- Page 33 ---\n33\n\n--- Page 34 ---\n34\n\n--- Page 35 ---\n35\n\n--- Page 36 ---\n36\n\n--- Page 37 ---\n37\n\n--- Page 38 ---\nFinal answer\n38\n\n--- Page 39 ---\nSynthetic Division 2\n39\n\n--- Page 40 ---\nSynthetic Division 3\n40\n\n--- Page 41 ---\nSynthetic Division 4\n41\n\n--- Page 42 ---\nReferences\n• Computer Algorithms , Horowitz, Sahni, Chapter 9.2 \nCSE 2201: ALGORITHM ANALYSIS AND DESIGN 42"
+}

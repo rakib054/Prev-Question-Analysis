@@ -1,0 +1,145 @@
+{
+  "topic_id": 7,
+  "keyword": "#LowerBoundTheory",
+  "topic_name": "Lower Bound Theory (Decision Trees, Adversary Argument & Tight Bounds)",
+  "lecture_id": 1,
+  "lecture_title": "Shakhawat Sir's Lecture",
+  "source_reference": "Lecture 7 - Lower Bound Theory.pdf",
+  "question_count": 7,
+  "questions": [
+    {
+      "id": "algo-2024-q4d",
+      "section": "A",
+      "qno": 4,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "\"Any algorithm that computes the largest and smallest elements of a set of n ordered elements require (⌈3n/2⌉ − 2) comparison\". Prove the statement.",
+      "figures": [],
+      "keywords": [
+        "#LowerBoundTheory"
+      ],
+      "type": "proof",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2023-q3c",
+      "section": "A",
+      "qno": 3,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Explain the concept of the adversary technique and the decision tree model with examples.",
+      "figures": [],
+      "keywords": [
+        "#LowerBoundTheory"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2023-q3d",
+      "section": "A",
+      "qno": 3,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "Explain reduction in algorithm analysis and information-theoretic arguments in lower bound theory with examples.",
+      "figures": [],
+      "keywords": [
+        "#LowerBoundTheory"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2020-q5b",
+      "section": "B",
+      "qno": 5,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "What is lower bound? Derive a lower bound for finding minimum and maximum number from n distinct numbers.",
+      "figures": [],
+      "keywords": [
+        "#LowerBoundTheory"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2020"
+    },
+    {
+      "id": "algo-2019-q7b",
+      "section": "B",
+      "qno": 7,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "\"Any algorithm that computes the largest and smallest elements of a set of n ordered elements requires (⌈3n/2⌉ − 2) comparison.\" — Prove the statement.",
+      "figures": [],
+      "keywords": [
+        "#LowerBoundTheory"
+      ],
+      "type": "proof",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2019-q7c",
+      "section": "B",
+      "qno": 7,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "What is tight lower bound? Show that the lower bound of an insertion sort is tight.",
+      "figures": [],
+      "keywords": [
+        "#LowerBoundTheory"
+      ],
+      "type": "proof",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2017-q6b",
+      "section": "B",
+      "qno": 6,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "What is Lower Bound? Derive a Lower Bound for three elements insertion sort using comparison tree.",
+      "figures": [],
+      "keywords": [
+        "#LowerBoundTheory"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    }
+  ],
+  "reference_text_snippet": "--- Page 1 ---\nLower bound theory\n\n--- Page 2 ---\nIntroduction to Lower Bounds\nDefinition:\n● Explain that a lower bound represents the minimum computational effort required to solve \na problem, often in terms of time, space, or other resources.\n● Mention that lower bounds are typically expressed using asymptotic notation (Ω).\nWhy Study Lower Bounds?:\n● To determine how efficiently a problem can be solved.\n● Helps distinguish problems that are computationally tractable from those that are not.\nExamples:\n● Sorting n numbers has a lower bound of Ω(nlogn) for comparison-based algorithms.\n● Searching an unsorted array has a trivial lower bound of Ω(n) since every element may need \nto be checked.\n\n--- Page 3 ---\nTypes of Bounds in Algorithm Analysis\nOverview of Asymptotic Notation:\n● O (upper bound), Θ (tight bound), and Ω (lower bound).\n● Mention that this lecture focuses on Ω.\nTrivial vs. Tight Lower Bounds:\n● Trivial Bound: Simple bounds that are obvious (e.g., sorting requires at least \nO(n) time to read the input).\n● Tight Bound: Matches the performance of the most efficient known algorithm \n(e.g. Ω(nlogn) for comparison-based sorting).\nPractical Insight:\n● Lower bounds provide a limit to algorithmic optimization.\n● Tight bounds indicate the algorithm cannot be improved asymptotically.\n\n--- Page 4 ---\nTechniques for Proving Lower Bounds\nAdversary Argument:\n● An adversary creating worst-case scenarios.\n● Example: Searching in an unsorted array. The adversary \"hides\" the target at the last position checked, \nensuring  Ω(𝑛) comparisons.\nDecision Tree Model:\n● Describe how algorithms making binary decisions can be visualized as a tree.\n● Sorting example:\n○ n! permutations of n elements represent all possible sorted orders.\n○ Each comparison splits possibilities, forming a decision tree.\n○ The height of the tree ≥ 𝑙𝑜𝑔2(𝑛!) gives the minimum number of comparisons.\nReduction:\n● Explain the idea of mapping a hard problem to another problem to inherit its lower bound.\n● Example: Reducing sorting to element comparison implies Ω(nlogn) for comparison -based sorting.\nInformation-Theoretic Arguments:\n● Discuss the role of entropy or information in determining complexity.\n● Example: To identify one of n! permutations, 𝑙𝑜𝑔2(n!) bits of information are needed.\n\n--- Page 5 ---\nConcept of an Adversary\n● The adversary is a hypothetical entity that controls the problem instance, adapting \nit dynamically based on the algorithm's actions.\n● The adversary’s goal is to maximize the work the algorithm must perform (e.g., \ncomparisons, iterations) before arriving at the correct solution.\n● The argument helps establish that no matter how the algorithm is designed, it \ncannot avoid performing at least a certain number of operations in the worst-case \nscenario.\nExample: Searching in an Unsorted Array\nProblem Statement: Find a target element in an unsorted array of size n.  \nObjective: Prove that the lower bound for this problem is Ω(n), meaning any algorithm \nmust check at least n elements in the worst case.\n\n--- Page 6 ---\nConcept of an Adversary\nSetup:\n● Consider an unsorted array with n elements.\n● The target element we are searching for is controlled by the adversary.\nAdversary’s Strategy:\n● Initially, the adversary does not reveal where the target is located.\n● Each time the algorithm checks an element, the adversary adapts:\n● If the algorithm checks an element and it's not the target, the adversary claims, \"That’s not the \ntarget.\"\n● The adversary continues \"hiding\" the target until the algorithm is forced to check the last element.\nWorst-Case Scenario:\n● The algorithm must keep checking elements because the adversary provides no information to \neliminate other possibilities.\n● If there are n elements, the adversary forces the algorithm to inspect all n elements to find the target.\n● This ensures the worst-case number of comparisons is n.\n\n--- Page 7 ---\nDecision Tree Model\nImagine a tree where:\n● Each node represents a comparison \nmade by the algorithm (e.g., \"Is 𝑎[𝑖] >\n𝑎[𝑗] ?\").\n● Each branch represents the outcome of \na comparison (e.g., \"Yes\" or \"No\").\n● Each leaf represents a final outcome \n(e.g., a sorted order).\nThe height of the tree represents the worst-\ncase number of comparisons needed to \nreach a solution.\n\n--- Page 8 ---\nSorting Example: n! Permutations\n1. Problem Setup:\n- Suppose you have n elements to sort.\n- There are 𝑛! possible ways to arrange these elements (permutations).\n- The algorithm needs to figure out which of these n! arrangements is the correct \none.\n2. Splitting Possibilities:\n- Each comparison divides the remaining possibilities into two groups:\n- One where the result of the comparison is true (e.g.,  𝑎[𝑖] > 𝑎[𝑗] ).\n- Another where the result is false (e.g., 𝑎[𝑖] <= 𝑎[𝑗] ).\n\n--- Page 9 ---\nSorting Example: n! Permutations\n3. Decision Tree Representation:\n- As the algorithm makes comparisons, the tree grows, branching for each decision.\n- At the end, there must be at least n!  leaves in the tree, one for each possible \npermutation.\n4. Height of the Tree:\n- A binary tree with n!  leaves must have a height of at least 𝑙𝑜𝑔2(𝑛!).\n- This is because, in the worst case, the algorithm might have to traverse all the way \nto the deepest leaf to identify the correct permutation.\n\n--- Page 10 ---\nReduction in Algorithm Analysis\nReduction is a technique used in algorithm analysis to prove lower bounds by \nshowing that solving one problem (the \"hard\" problem) requires solving another \nproblem with a known lower bound. Essentially, it \"maps\" one problem to another to \ninherit its complexity.\nKey Idea of Reduction:\n● If problem A is at least as hard as problem B, then solving A requires at least as \nmuch effort as solving B\nIn terms of lower bounds\n● If B has a lower bound of \n● then A must also have a lower bound of Ω(𝑓(𝑛))\n\n--- Page 11 ---\nInformation-Theoretic Arguments\nIn algorithm analysis, information-theoretic arguments are used to determine the complexity of \nsolving a problem by analyzing how much information the solution requires. The key idea is that \nsolving a problem involves acquiring enough information to eliminate uncertainty about the correct \nanswer.\nInformation:\n● Information is measured in bits, where one bit represents a binary decision (Yes/No or \nTrue/False).\n● Solving a problem involves gathering enough bits to uniquely identify the solution.\nEntropy:\n● Entropy measures the amount of uncertainty in a problem.\n● If there are n equally likely possibilities, the entropy is:\n𝒍𝒐𝒈𝟐(𝒏) bits\n● This is the minimum amount of information required to distinguish among n possibilities.\n\n--- Page 12 ---\nLower Bound Case Study: Sorting\nSorting Problem:\n● Problem statement: Rearrange n unsorted numbers into ascending order.\n● Output: A sorted array.\nProving Ω(𝑛𝑙𝑜𝑔𝑛) Lower Bound:\nNumber of Possibilities:\n● For n elements, there are 𝑛! possible ways to arrange them (e.g., for n=3, permutations are 3! = 6).\nWhy 𝑙𝑜𝑔2(𝑛!)?:\n● Each comparison in a sorting algorithm provides at most 1 bit of information (e.g., \"Is 𝑎[𝑖] > 𝑎[𝑗]?\" gives a Yes/No answer).\n● To fully determine the sorted order, the algorithm must perform enough comparisons to gather 𝑙𝑜𝑔2(𝑛!) bits of information.\nApproximation:\n● Using Stirling's approximation for factorials:\n𝑙𝑜𝑔2(𝑛!) ≈ 𝑛𝑙𝑜𝑔2(𝑛) − 𝑛𝑙𝑜𝑔2(𝑒)\n\n--- Page 13 ---\nLower Bound Case Study: Sorting\n● Mention that this bound applies only to comparison-based sorting.\n● Non-comparison-based sorting algorithms (e.g., radix sort) can achieve 𝑂(𝑛)\nunder certain conditions.\n\n--- Page 14 ---\nLower Bounds for Common Problems\nSearching in an Unordered Array:\n● Problem: Find a target element in an array.\n● Adversary argument ensures every element must be checked in the worst case.\n● Lower bound: Ω(n)\nComparison-Based vs. Non-Comparison-Based Sorting:\n● Comparison-based algorithms: Limited by Ω(nlogn).\n● Non-comparison-based algorithms (e.g., counting sort): Achieve O(n) when keys are integers in a \nbounded range.\nGraph Problems:\n● Example: Minimum spanning tree problem.\n● Lower bound: Ω(𝐸𝑙𝑜𝑔𝑉) for E  edges and V vertices due to the need to process all edges.\nNP-Hard Problems:\n● Brief mention of problems with exponential lower bounds unless P=NP.\n\n--- Page 15 ---\nApplications and Practical Insights\nEfficient Algorithm Design:\n● Knowing the lower bound helps focus on optimal strategies.\n● Example: Sorting networks used in parallel computing.\nInherently Hard Problems:\n● Distinguishing problems that cannot be optimized further (e.g., Ω(𝑛𝑙𝑜𝑔𝑛) for \nsorting).\nResearch Frontiers:\n● Open problems in complexity theory.\n● Importance in fields like cryptography (e.g., finding lower bounds for breaking \ncryptographic systems)."
+}

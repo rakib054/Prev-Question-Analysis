@@ -1,0 +1,290 @@
+{
+  "topic_id": 13,
+  "keyword": "#GreedyAndHuffman",
+  "topic_name": "Greedy Method and Huffman Coding",
+  "lecture_id": 2,
+  "lecture_title": "Nihal Sir's Lecture",
+  "source_reference": "Algorithm Notes Nihal Sir (Soft Copy with Figures).pdf — Ch. 2",
+  "question_count": 14,
+  "questions": [
+    {
+      "id": "algo-2024-q5a",
+      "section": "B",
+      "qno": 5,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Given the sentence \"Set a task and ask a team to act\". Represent it using Huffman encoding. Show the complete process of construction of Huffman tree step by step.",
+      "figures": [],
+      "keywords": [
+        "#GreedyAndHuffman"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2024-q7a",
+      "section": "B",
+      "qno": 7,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Given two courses, their prerequisite courses and students grade sheet of all previous semester. Design an algorithm to assign students to the courses in a justified manner such that CSE 4444 is assigned to 60 students and CSE 5555 is assigned to 61 students.",
+      "figures": [
+        {
+          "src": "",
+          "alt": "Table:\nCourses | Prerequisite Courses\nCSE 4444:\nCompiler Design | CSE 1111:\nTheory of Computation\nCSE 5555:\nAlgorithm Analysis and Design | CSE 2222:\nObject Oriented Programming\nCSE 3333:\nData Structure and Algorithm",
+          "text": "Table:\nCourses | Prerequisite Courses\nCSE 4444:\nCompiler Design | CSE 1111:\nTheory of Computation\nCSE 5555:\nAlgorithm Analysis and Design | CSE 2222:\nObject Oriented Programming\nCSE 3333:\nData Structure and Algorithm"
+        }
+      ],
+      "keywords": [
+        "#GreedyAndHuffman"
+      ],
+      "type": "design",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2023-q5a",
+      "section": "B",
+      "qno": 5,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Given the sentence \"Set a task and ask a team to act\". Represent it using Huffman encoding. Show the complete process of constructing the Huffman tree step by step.",
+      "figures": [],
+      "keywords": [
+        "#GreedyAndHuffman"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2023-q8c",
+      "section": "B",
+      "qno": 8,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Write down the control abstraction for greedy method.",
+      "figures": [],
+      "keywords": [
+        "#GreedyAndHuffman"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2022-q2a",
+      "section": "A",
+      "qno": 2,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Consider the fractional knapsack problem: \"Given n items with values and weights and a knapsack with capacity C. You may take fractions of each item and as many of each item as you want. Find the selection of items that maximizes the possible value that can fit in your knapsack\". Describe an efficient greedy strategy for this problem and prove that your greedy choice strategy works.",
+      "figures": [],
+      "keywords": [
+        "#GreedyAndHuffman"
+      ],
+      "type": "proof",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2019-q1d",
+      "section": "A",
+      "qno": 1,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "Write the control abstraction for greedy method.",
+      "figures": [],
+      "keywords": [
+        "#GreedyAndHuffman"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2019-q2c",
+      "section": "A",
+      "qno": 2,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Use example to distinguish between feasible solution and optimal solution for the case of Knapsack problem.",
+      "figures": [],
+      "keywords": [
+        "#GreedyAndHuffman"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2018-q3a",
+      "section": "A",
+      "qno": 3,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Consider the graph mentioned in following figure. Now split the vertex of the graph using greedy method.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2018-q3a.png",
+          "alt": "Weighted directed tree rooted at vertex 1 with 11 vertices (1 to 11). Directed edges (parent -> child : weight): 1 -> 2 (4), 1 -> 3 (2), 2 -> 4 (3), 2 -> 5 (2), 3 -> 6 (1), 3 -> 7 (3), 5 -> 8 (1), 5 -> 9 (4), 7 -> 10 (2), 7 -> 11 (3).",
+          "text": "Weighted directed tree rooted at vertex 1 with 11 vertices (1 to 11). Directed edges (parent -> child : weight): 1 -> 2 (4), 1 -> 3 (2), 2 -> 4 (3), 2 -> 5 (2), 3 -> 6 (1), 3 -> 7 (3), 5 -> 8 (1), 5 -> 9 (4), 7 -> 10 (2), 7 -> 11 (3)."
+        }
+      ],
+      "keywords": [
+        "#GreedyAndHuffman"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2018-q3b",
+      "section": "A",
+      "qno": 3,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Write down the control abstraction of greedy method.",
+      "figures": [],
+      "keywords": [
+        "#GreedyAndHuffman"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2017-q4b",
+      "section": "A",
+      "qno": 4,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "What do you mean by greedy choice property? What are the characteristics of the optimization problem, in the context of greedy algorithm? Write down an algorithm for solving fractional knapsack problem using greedy method.",
+      "figures": [],
+      "keywords": [
+        "#GreedyAndHuffman"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2016-q1c",
+      "section": "A",
+      "qno": 1,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Consider the following coin denominations: 1, 3, 5, 10, 22, 50. Can the greedy method be used to find the smallest number of coins of these denominations with total value equal to some number B? Why?",
+      "figures": [],
+      "keywords": [
+        "#GreedyAndHuffman"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2016-q1d",
+      "section": "A",
+      "qno": 1,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "Write the control abstraction for greedy method.",
+      "figures": [],
+      "keywords": [
+        "#GreedyAndHuffman"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2015-q5a",
+      "section": "B",
+      "qno": 5,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What do you mean by greedy choice property? What are the characteristics of the optimization problem, in the context of greedy algorithm?",
+      "figures": [],
+      "keywords": [
+        "#GreedyAndHuffman"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    },
+    {
+      "id": "algo-2015-q5d",
+      "section": "B",
+      "qno": 5,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "Write the control abstraction for greedy method.",
+      "figures": [],
+      "keywords": [
+        "#GreedyAndHuffman"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    }
+  ],
+  "reference_text_snippet": "--- Page 7 ---\n5. Greedy Method\nA greedy method is an algorithmic technique that builds a solution step by step by making the locally \noptimal choice at each step, with the hope that these local optimal choices lead to a globally optimal \nsolution.\nProperties of the greedy method\nA greedy method must satisfy two properties:\n1. Optimal substructure: a problem has optimal substructure if an optimal solution to the problem\ncan be constructed from the optimal solutions of its subproblems.\n2. Greedy choice property: a problem has the greedy choice property if a globally optimal solution \ncan be obtained by making a locally optimal (greedy) choice at each step.\nIn the greedy method, the choice made at each step is immediate, locally best and irreversible. So:\n• Optimal substructure → an optimal solution is built from optimal subproblems.\n• Greedy choice property → a local optimum choice leads to the global optimum.\n6. Activity Selection Problem\nScenario. There are 4 lab groups (A1, A2, B1, B2) and only 1 CT room. The CR has to fix the CT time so \nthat the maximum number of lab groups can attend CT.\nHere i is the activity, si is the starting time of the activity and fi is the finishing time of the activity.\ni 1 2 3 4 5 6 7 8 9 10 11\nsi 1 3 0 5 3 5 6 7 8 2 12\nfi 4 5 6 7 9 9 10 11 12 14 16\nSolution: {1, 4, 8, 11}. The remaining activities cannot be taken because they overlap with the chosen \nones.\n\n--- Page 8 ---\nactivity selection · 11 activities, 4 selected\nThe selected activities never overlap, and each is the earliest finisher that still fits.\nProof by greedy choice property\nLet the optimal solution of the subproblem between ai and aj be Aij. If ak is chosen, the problem splits \ninto Aik (optimal between i and k), ak itself, and Akj (optimal between k and j), where i < k < j.\nThe best choice is made at the current position, and the remaining sub-problems are solved recursively. \nThe best choice depends on the previous and current state.\nProperty: choosing the activity with the earliest finish time leads to an optimal solution.\nLet am be the activity that finishes first globally, i.e. fm ≤ fi for all other activities ai. If we select am as the \nfirst activity, we can only consider activities that start after am finishes:\nSk  = {ai   ∈ S   ∣ si  ≥ f m}\nNow let Ak be an optimal solution for the original problem:\nAk  = {aj , ap , aq }\nCase 1: am  A∈ k (am = aj). The greedy choice already appears in the optimal solution, so the choice is \nsafe.\nCase 2: am  A∉ k (am ≠ aj). If aj is the first activity in Ak and am is globally the earliest finishing task, then fm \n≤ fj. Define\n\n--- Page 9 ---\nAk\n′\n = ( Ak   ∖ {a j} )  ∪ {am} ,      | Ak\n′\n| = | Ak |\nIn Ak, aj finishes no later than ap starts (fj ≤ sp). Since fm ≤ fj, in Ak  the activity a′ m also finishes no later than \nap starts (fm ≤ sp), so the condition still holds and Ak  is a valid solution of the same size.′\nThis means there always exists an optimal solution that includes the activity with the earliest finishing \ntime. Hence the greedy choice property holds for the activity selection problem.\nProof by optimal substructure\nThe optimal solution to the problem contains optimal solutions to its subproblems.\nProperty: if we can optimally select activities between times ai and aj, then the subsets within that \ninterval must themselves be optimal.\nDefine the subproblem\nSij  = {ak   ∈ S   ∣ f i  ≤ sk  < f k  ≤ s j }\nmeaning all activities that start after ai finishes and finish before activity aj starts.\nLet Aij be an optimal solution for Sij. Say Aij includes some activity ak, dividing the interval (fi, sj) into two \nparts:\n• activities that finish before ak starts (in Sik), and\n• activities that start after ak finishes (in Skj).\nIf Aij is optimal, the respective subproblems must also be optimal:\nAij  = Aik   ∪ {ak }   ∪ Akj ,      | Aij | = | Aik | + 1 + | Akj|\nProof by contradiction. Assume Aij is optimal but Aik is not optimal for its subproblem Sik. Then there \nexists a better solution Aik  with |A′ ik | > |A′ ik|. This forms a new set\nAij\n′\n = Aik\n′\n  ∪ {ak }   ∪ Akj ,      | Aij\n′\n| = | Aik\n′\n| + 1 + | Akj|\nSince |Aik | > |A′ ik|, we get |Aij | > |A′ ij|. That means Aij  has more activities than A′ ij, which we assumed to \nbe optimal. This contradicts our assumption.\nTherefore Aik (and similarly Akj) must both be optimal. The optimal solution to Sij contains optimal \nsolutions to Sik and Skj, which proves the optimal substructure property.\n7. Encoding / Decoding and Data Compression\nSuppose a text file contains only the characters a to f, 100K characters in total, with these frequencies:\nCharacter a b c d e f\nFrequency 45K 13K 12K 16K 9K 5K\n\n--- Page 10 ---\nCharacter a b c d e f\nFixed-length code 000 001 010 011 100 101\nVariable-length (prefix-free) code 0 101 100 111 1101 1100\nFixed-length encoding. To represent the file in binary with 3 bits per character: 100K × 3 = 300K bits.\nVariable-length encoding.\nCharacter Frequency × code length Bits\na 45K × 1 45K\nb 13K × 3 39K\nc 12K × 3 36K\nd 16K × 3 48K\ne 9K × 4 36K\nf 5K × 4 20K\nTotal 224K\nData compression from 300K to 224K bits. Generally, characters with higher frequency are represented \nwith fewer bits (frequency ↑ means length ↓).\nData compression types\n• Lossless: a compression technique in which the original data can be perfectly reconstructed \nfrom the compressed data, with no loss of information. Example: Huffman coding.\n• Lossy: a compression technique in which some amount of data is permanently removed to \nachieve higher compression, and the original data cannot be fully recovered. Example: the \nnumber 4.5697 stored as 4, 5, 6, 9 when the computer can store only 4 bits; the previous data \nwill not be recovered after decoding.\n8. Prefix-Free Codes and Huffman Encoding\nPrefix-free code. A code is said to be prefix-free if no valid codeword appears at the beginning of \nanother valid codeword.\n• They allow instant decoding.\n• No separator symbols are needed.\n• Decoding can be done bit by bit.\nExample (prefix-free): A → 0, B → 10, C → 110, D → 111. Here 0 is not a prefix of 10, 110 or 111, and 10 \nis not a prefix of 110 or 111.\n\n--- Page 11 ---\nCounter-example: A → 0, B → 01, C → 011. Here 0 is a prefix of 01 and 011, so this is not a prefix-free \ncode.\nHuffman coding\nHuffman codes are always prefix-free. The algorithm uses a binary tree and builds it bottom-up:\n1. Arrange the leaf nodes in ascending order of frequency.\n2. Merge the two minimum-frequency nodes into a single node and move it up a level; repeat until\nall nodes are merged into one.\n3. In the final binary tree, assign 0 to every left edge and 1 to every right edge.\n4. Encoding is then read top to bottom: a character's code is the path from the root to that \ncharacter.\nBuilding the tree for the example (a:45, b:13, c:12, d:16, e:9, f:5):\nStep Merge New node\n1 f(5) + e(9) 14\n2 c(12) + b(13) 25\n3 14 + d(16) 30\n4 25 + 30 55\n5 a(45) + 55 100 (root)\nResulting codes: a = 0, b = 100, c = 101, d = 111, e = 1101, f = 1100.\nHuffman tree · 6 characters, total frequency 100\n\n--- Page 12 ---\nRead a code from the root down: left edge 0, right edge 1.\nDecoding example. \"cafe\" is encoded as c = 101, a = 0, f = 1100, e = 1101, giving 101 0 1100 1101. \nBecause the code is prefix-free, decoding bit by bit recovers cafe.\nThis algorithm is called Huffman coding and the code is called a Huffman code.\nThe same condition, drawn differently\nThe tree can also be drawn another way while satisfying the same condition (the rough tree is first built \nin ascending order, then cleaned). With 45 (a) placed as the right child of the root, the codes become:\nalternative Huffman tree · 45 branch on the right\nThe merges are unchanged; only which child sits on the left differs.\na b c d e f\n1 011 010 001 0001 0000\nBoth assignments are valid Huffman codes with the same total cost. (The handwritten table lists f as 000,\nbut that would be a prefix of e = 0001; reading the tree gives f = 0000.)\nCT question\nFrequencies: a = 8, e = 13, i = 7, o = 8, u = 3 (total 39).\nStep Merge New node\n1 u(3) + i(7) 10\n\n--- Page 13 ---\nStep Merge New node\n2 a(8) + o(8) 16\n3 10 + e(13) 23\n4 23 + 16 39 (root)\nCodes: u = 000, i = 001, e = 01, a = 10, o = 11.\nCT question · Huffman tree, 5 characters, total 39\nThe tree gives the codes above: the most frequent letter, e, gets the shortest code.\n9. Huffman Coding: Proof by Greedy Choice Property\nClaim. In an optimal prefix code, the two symbols with the lowest frequencies can be made siblings at \nthe maximum depth of the tree.\nLet the alphabet be C = {c1, c2, …} and let x, y be the two least frequent symbols. By the greedy property \nit should hold that:\n1. x and y are at maximum depth, and\n2. their codewords differ by exactly one bit.\nConsider any optimal prefix code tree T. Let a, b be the two deepest sibling leaves of T. We need to show\nthat if the deepest nodes are not the two least frequent symbols, swapping them only decreases the \ncost or keeps it the same.\nAssuming the deepest leaves are not necessarily the least frequent ones:\nf ( x ) ≤ f ( y ) ≤ f ( a ), f ( b )      where f ( x ) ≤ f ( y ) and f ( a ) ≤ f (b )\n\n--- Page 14 ---\nCost of the tree:\nB (T ) = ∑c   ∈ C\nf c  dT ( c )\nwhere fc is the frequency of symbol c and dT(c) is the depth (code length) of c.\nIf f(x) = f(b), then all four frequencies are equal:\nf ( x ) = f ( a ) = f ( y ) = f (b )\nIndeed, f(x) = f(b) implies f(b) ≤ f(a), but we assumed f(a) ≤ f(b), so f(a) = f(b). Also f(y) ≤ f(b) gives f(y) ≤ \nf(x), but we assumed f(x) ≤ f(y), so f(x) = f(y).\nSwapping a and x in T gives T .′\nB (T ) − B (T ′ ) = ∑c   ∈ C\nf ( c ) dT (c )  − ∑c   ∈ C\nf ( c ) dT ′ (c )\nOnly x and a change position (y and b are unchanged, so their terms cancel):\n= f ( x ) dT ( x ) + f (a ) dT (a ) − f ( x ) dT ( a ) − f ( a ) dT ( x )\n= ( f ( x ) − f (a ))( dT ( x ) − dT ( a ))\n= ( f (a ) − f ( x ))( dT ( a ) − dT ( x )) ≥ 0\nHere f(a) − f(x) ≥ 0 because x has the lowest frequency, and dT(a) − dT(x) ≥ 0 because a has the highest \ndepth. So B(T) − B(T ) ≥ 0: the cost decreases by swapping x and a if x has lower frequency, and stays the ′\nsame if f(a) = f(x), since swapping same-frequency symbols has no effect on the overall cost.\nSimilarly, swapping b and y gives a new tree T″, with B(T ) − B(T″) ≥ 0. Therefore′\nB (T ″ ) ≤ B (T ′ ) ≤ B (T )\nBut T was assumed to be optimal, so B(T″) = B(T ) = B(T).′\nMeaning: choosing the two symbols with the smallest frequencies and merging them is always part of an\noptimal solution. This proves the greedy choice made by Huffman's algorithm.\n10. Huffman Coding: Proof by Optimal Substructure\nClaim. If a Huffman tree T is optimal for a set of symbols C, then the tree formed after combining the \ntwo lowest-frequency symbols (x and y) into a single symbol z is also optimal for the reduced set\nC ′  = (C   ∖ { x , y } )  ∪ { z }\n\n--- Page 15 ---\nLet x, y be the two symbols with the lowest frequencies fx and fy. Combining them into a new symbol z \nwith frequency fz = fx + fy gives the reduced set C . If we replace x, y with their parent node z, we get a ′\nsmaller tree T  corresponding to C , where′ ′\ndT ( x ) = dT ( y ) = dT ′ ( z ) + 1\nLet the total cost of a tree T be\nB (T ) = ∑c   ∈ C\nf c  dT ( c )\nComparing the costs of T and T :′\nB (T ) = f x  dT ( x ) + f y  dT ( y ) + (all other terms, shared with T ′ )\nThe terms for x and y give\nf x (dT ′ ( z ) + 1) + f y ( dT ′ ( z ) + 1) = ( f x  + f y )( dT′ ( z ) + 1)\n= f z (dT ′ ( z ) + 1)\n= f z  dT ′ ( z ) + f z\nSince fz·dT′(z) is the contribution of z in T , we obtain′\nB (T ) = B (T ′ ) + f z       ⟹ B (T ′ ) = B ( T ) − f x  − f y\nProof by contradiction. Assume T is not optimal, meaning there is a better tree T″ for the same set C \nsuch that B(T″) < B(T). As the Huffman tree always makes x, y siblings in an optimal solution, they are still\nsiblings in T″ with a common parent z.\nBy the same analogy, replacing the subtree (z with children x, y) by a single node z gives a reduced tree T\n‴ for the smaller set C . As before, calc"
+}

@@ -1,0 +1,88 @@
+{
+  "topic_id": 12,
+  "keyword": "#DivideAndConquer",
+  "topic_name": "Divide and Conquer Paradigm",
+  "lecture_id": 2,
+  "lecture_title": "Nihal Sir's Lecture",
+  "source_reference": "Algorithm Notes Nihal Sir (Soft Copy with Figures).pdf — Ch. 1",
+  "question_count": 4,
+  "questions": [
+    {
+      "id": "algo-2024-q8c",
+      "section": "B",
+      "qno": 8,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "A problem has optimal substructure and disjoint subproblems. Which algorithm technique would you use to solve the problem?",
+      "figures": [],
+      "keywords": [
+        "#DivideAndConquer"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2017-q4a",
+      "section": "A",
+      "qno": 4,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Write the features of a divide and conquer paradigm. How will you compute time complexity of a divide and conquer paradigm?",
+      "figures": [],
+      "keywords": [
+        "#DivideAndConquer"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2015-q3a",
+      "section": "A",
+      "qno": 3,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What are the different phases of divide-and-conquer paradigm? Develop its general form of algorithm.",
+      "figures": [],
+      "keywords": [
+        "#DivideAndConquer"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    },
+    {
+      "id": "algo-2015-q3b",
+      "section": "A",
+      "qno": 3,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Write down an algorithm for finding maximum and minimum values from set of values using divide-and-conquer method.",
+      "figures": [],
+      "keywords": [
+        "#DivideAndConquer"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    }
+  ],
+  "reference_text_snippet": "--- Page 1 ---\nAlgorithm Notes: Divide & Conquer, Greedy Method and Huffman \nCoding\nTyped up from the handwritten notes (pages 1–14). Contents: Divide & Conquer, Maximum Subarray \nSum, Quick Sort, Merge Sort, Greedy Method, Activity Selection, Encoding/Decoding, Huffman Coding \nand its proofs.\n1. Divide and Conquer\nDefinition. Divide and Conquer is an algorithm design technique in which a problem is divided into \nsmaller sub-problems of the same type, each sub-problem is solved independently, and their solutions \nare then combined to obtain the solution to the original problem.\nProperties\n1. Divide\n• The original problem is split into smaller sub-problems.\n• Sub-problems are usually of the same nature as the main problem.\n2. Conquer\n• Each sub-problem is solved recursively.\n• If a sub-problem is small enough, it is solved directly (base case).\n3. Combine\n• The solutions of the sub-problems are combined to form the final solution.\nIn the problem tree: a problem f(x) splits into sub-problems f1(x) and f2(x). Each sub-problem is either a \nbase case (a smaller case that can be solved directly) or a recursive case (a sub-problem that can be \ndivided further into sub-problems to solve).\ndivide and conquer · problem tree with base and recursive cases\n\n--- Page 2 ---\nA base case is solved directly; a recursive case is divided again.\nMost divide and conquer algorithms use recursion. Example, printing the numbers from 5 to 1:\nvoid print(int n) {\n    if (n == 0) return;      // base case\n    cout << n;\n    print(n - 1);            // recursive call\n}\nint main() { print(5); }\n2. Maximum Subarray Sum\nProblem. The maximum subarray sum problem is the problem of finding a contiguous subarray within a \none-dimensional array of numbers that has the maximum possible sum.\nKey idea\nFor an array A[i … j]:\n1. Divide: split the array at the middle index m.\n2. Conquer: find the maximum subarray sum in the left half A[i … m] and in the right half A[m+1 … \nj].\n3. Combine: find the maximum subarray sum that crosses the midpoint. The final answer is \nmax(left_sum, right_sum, crossing_sum).\nFormal definition\nLet MSS(A, i, j) denote the maximum subarray sum of array A from index i to j.\nMSS( A , i , j) = A [i ]      if i  = j\nmid = ⌊ i  + j\n2 ⌋\nls  = MSS( A , i , mid),      rs  = MSS( A , mid + 1, j )\n• ls is the left subarray sum and rs is the right subarray sum.\n• ms is the maximum subarray sum crossing mid: the maximum suffix sum of the left half plus the \nmaximum prefix sum of the right half.\nThe result is\nMSS( A , i , j) = max(ls , rs, ms )\ni.e. return ls if ls ≥ rs and ls ≥ ms; return rs if rs ≥ ls and rs ≥ ms; return ms if ms ≥ ls and ms ≥ rs. If i == j, \nreturn A[i] directly.\n\n--- Page 3 ---\nVisualization: what is a subarray?\nIndex 0 1 2 3 4 5 6 7\nValue −3 −4 5 −1 2 −4 6 −1\nThe subarray with the maximum sum is taken. (2, 3, 4) is a subarray, but (2, 4) is not, because index 3 is \nmissing: a subarray must be contiguous.\n• Subarray (2, 3, 4): sum = 5 − 1 + 2 = 6\n• Subarray (4, 5, 6): sum = 2 − 4 + 6 = 4 < 6\nSo (2, 3, 4) has the maximum sum.\nWorked example\nA = (−2, −5, 6, −2, −6, 1, 5, −6), with mid = (0 + 7) / 2  = 3.⌊ ⌋\n• Left subarray: (−2, −5, 6, −2)\n• Right subarray: (−6, 1, 5, −6)\n• Crossing sum: best suffix of the left half is 6 − 2 = 4. Best prefix of the right half is −6 + 1 + 5 = 0 \n(adding the last −6 would only reduce the sum, so it is not included). So CSS = 4 + 0 = 4.\nWork from the leaf nodes upwards: compute LSS, RSS and CSS at each level, and at each node take the \nmaximum of the three.\nmaximum subarray sum · recursion tree, 8 elements\nEach node keeps the best of its left, right and crossing sums, so the root answer is 6.\n\n--- Page 4 ---\nNode LSS RSS CSS Node value (max)\n(−2) −2 −2 −2 −2\n(−5) −5 −5 −5 −5\n(6) 6 6 6 6\n(−2) −2 −2 −2 −2\n(−6) −6 −6 −6 −6\n(1) 1 1 1 1\n(5) 5 5 5 5\n(−6) −6 −6 −6 −6\n(−2, −5) −2 −5 −7 −2\n(6, −2) 6 −2 4 6\n(−6, 1) −6 1 −5 1\n(5, −6) 5 −6 −1 5\n(−2, −5, 6, −2) −2 6 1 6\n(−6, 1, 5, −6) 1 5 6 6\nWhole array 6 6 4 6\nResult:\nMSS( A , i , j) = max(ls , rs, ms ) = max(6, 6, 4) = 6\n3. Quick Sort\nQuick sort is a sorting algorithm that uses the divide and conquer technique by selecting a pivot \nelement, partitioning the array around the pivot, and recursively sorting the resulting subarrays.\nAlgorithm\n• Divide: select a pivot element and partition the array such that elements smaller than the pivot \ngo to the left and elements greater than the pivot go to the right.\n• Conquer: recursively apply quick sort to the left and right subarrays.\n• Combine: there is no explicit combine step, because the array is sorted in place.\nVisualization\nLet pivot = 5 on the array [4, 3, 1, 2, 5, 9, 7, 10, 6].\n\n--- Page 5 ---\nquick sort · partition tree, pivot 5\nEach pivot lands in its final place, so no merge step is needed.\nStep Piece being partitioned Pivot Smaller side Larger side\n1 4 3 1 2 5 9 7 10 6 5 1 2 4 3 6 7 10 9\n2a 1 2 4 3 3 1 2 4\n2b 6 7 10 9 9 6 7 10\n3a 1 2 2 1 none\n3b 6 7 7 6 none\nRepeating on each side until every piece has one element gives the sorted array 1, 2, 3, 4, 5, 6, 7, 9, 10. \nThe handwritten notes show fewer steps and leave out a few elements, so the steps below the first level\nare filled in here (pivot = last element of each piece).\nTime complexity (as noted): O(n²) in the worst case. The average case is O(n log n).\n4. Merge Sort\nMerge sort is a sorting algorithm based on the divide and conquer technique. It divides the array into \nsmaller subarrays, sorts them recursively, and then merges the sorted subarrays to obtain the final \nsorted array.\n\n--- Page 6 ---\nAlgorithm\n• Divide: the array is divided into two equal halves.\n• Conquer: each half is sorted recursively until s = e (a single element).\n• Combine: the two sorted halves are merged to produce a single sorted array by backtracking.\nVisualization\nInput: [12, 31, 35, 8, 32, 17] with s = 0 and e = 5.\nmerge sort · divide and merge tree, 6 elements\nSplitting goes down the tree; merging goes back up, giving each node its sorted result.\nLevel Divide (s, e) Pieces\n0 s = 0, e = 5 [12, 31, 35, 8, 32, 17]\n1 s = 0, e = 2 and s = 3, e = 5 [12, 31, 35] and [8, 32, 17]\n2 s = 0, e = 1; s = e = 2; s = 3, e = 4; s = e = 5 [12, 31], [35], [8, 32], [17]\n3 s = e = 0; s = e = 1; s = e = 3; s = e = 4 [12], [31], [8], [32]\nBacktracking (merge) upwards:\n• [12] + [31] → [12, 31]; then [12, 31] + [35] → [12, 31, 35]\n• [8] + [32] → [8, 32]; then [8, 32] + [17] → [8, 17, 32]\n• [12, 31, 35] + [8, 17, 32] → [8, 12, 17, 31, 32, 35] (final sorted array)\nTime complexity: O(n log n)"
+}

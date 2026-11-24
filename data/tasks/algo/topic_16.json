@@ -1,0 +1,359 @@
+{
+  "topic_id": 16,
+  "keyword": "#BranchAndBound",
+  "topic_name": "Branch and Bound, Least-Cost Search & AND/OR Graphs",
+  "lecture_id": 2,
+  "lecture_title": "Nihal Sir's Lecture",
+  "source_reference": "Algorithm Notes Nihal Sir (Soft Copy with Figures).pdf — Ch. 5",
+  "question_count": 17,
+  "questions": [
+    {
+      "id": "algo-2024-q5b",
+      "section": "B",
+      "qno": 5,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "An undirected graph and its adjacency matrix are given. A cycle is indicated by a sequence of arrows in the graph. Determine whether the cycle satisfies Dantzig-Fulkerson-Johnson constraints.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2024-q5b.png",
+          "alt": "Complete undirected graph on 6 vertices {1, 2, 3, 4, 5, 6} with an indicated cycle shown by arrows: 1 -> 3 -> 4 -> 5 -> 6 -> 2 -> 1, plus an additional internal arrow 6 -> 4.\n\nTable:\n | 1 | 2 | 3 | 4 | 5 | 6\n1 | ∞ | 1 | 1 | 10 | 10 | 10\n2 | 10 | ∞ | 10 | 1 | 10 | 10\n3 | 10 | 10 | ∞ | 1 | 10 | 10\n4 | 10 | 10 | 10 | ∞ | 1 | 1\n5 | 10 | 10 | 10 | 10 | ∞ | 1\n6 | 10 | 10 | 10 | 10 | 10 | ∞",
+          "text": "Complete undirected graph on 6 vertices {1, 2, 3, 4, 5, 6} with an indicated cycle shown by arrows: 1 -> 3 -> 4 -> 5 -> 6 -> 2 -> 1, plus an additional internal arrow 6 -> 4.\n\nTable:\n | 1 | 2 | 3 | 4 | 5 | 6\n1 | ∞ | 1 | 1 | 10 | 10 | 10\n2 | 10 | ∞ | 10 | 1 | 10 | 10\n3 | 10 | 10 | ∞ | 1 | 10 | 10\n4 | 10 | 10 | 10 | ∞ | 1 | 1\n5 | 10 | 10 | 10 | 10 | ∞ | 1\n6 | 10 | 10 | 10 | 10 | 10 | ∞"
+        }
+      ],
+      "keywords": [
+        "#BranchAndBound"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2024-q8b",
+      "section": "B",
+      "qno": 8,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "What are the differences between branch-and-bound and backtracking paradigm?",
+      "figures": [],
+      "keywords": [
+        "#BranchAndBound"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2023-q8b",
+      "section": "B",
+      "qno": 8,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "What are the differences between branch-and-bound and backtracking paradigm?",
+      "figures": [],
+      "keywords": [
+        "#BranchAndBound"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2022-q4b",
+      "section": "A",
+      "qno": 4,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Consider the following cost matrix. Find the optimal solution of TSP using branch and bound method.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2022-q4b.png",
+          "alt": "5x5 TSP Cost Matrix (rows and columns indexed 1 to 5, '-' denotes infinity/self-edge):\nRow 1: [ -, 20, 30, 10, 11 ]\nRow 2: [ 15, -, 16, 4, 2 ]\nRow 3: [ 3, 5, -, 2, 4 ]\nRow 4: [ 19, 6, 18, -, 3 ]\nRow 5: [ 16, 4, 7, 16, - ]",
+          "text": "5x5 TSP Cost Matrix (rows and columns indexed 1 to 5, '-' denotes infinity/self-edge):\nRow 1: [ -, 20, 30, 10, 11 ]\nRow 2: [ 15, -, 16, 4, 2 ]\nRow 3: [ 3, 5, -, 2, 4 ]\nRow 4: [ 19, 6, 18, -, 3 ]\nRow 5: [ 16, 4, 7, 16, - ]"
+        }
+      ],
+      "keywords": [
+        "#BranchAndBound"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2021-q4a",
+      "section": "A",
+      "qno": 4,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What is branch and bound technique? Which problem can be solved by branch and bound?",
+      "figures": [],
+      "keywords": [
+        "#BranchAndBound"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2021-q4c",
+      "section": "A",
+      "qno": 4,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "The branch-and-bound method is to be used to find a solution to the travelling salesperson problem for the following graph.\nWhat is the initial lower bound obtained by considering the rows and columns of the table of edge weights?",
+      "figures": [
+        {
+          "src": "images/algo/algo-2021-q4c.png",
+          "alt": "Weighted undirected complete graph (K5) with 5 vertices: Y, Z, X, V, W. Undirected edges (u - v : weight): Y - Z (4), Y - X (7), Y - V (3), Y - W (7), Z - X (8), Z - V (6), Z - W (6), X - V (5), X - W (4), V - W (5).",
+          "text": "Weighted undirected complete graph (K5) with 5 vertices: Y, Z, X, V, W. Undirected edges (u - v : weight): Y - Z (4), Y - X (7), Y - V (3), Y - W (7), Z - X (8), Z - V (6), Z - W (6), X - V (5), X - W (4), V - W (5)."
+        }
+      ],
+      "keywords": [
+        "#BranchAndBound"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2019-q3d",
+      "section": "A",
+      "qno": 3,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "What are the differences between Branch-and-Bound and back tracking paradigm?",
+      "figures": [],
+      "keywords": [
+        "#BranchAndBound"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2019-q4c",
+      "section": "A",
+      "qno": 4,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Consider the following figure. Find the optimal solution for TSP using Branch-and-Bound technique.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2019-q4c.png",
+          "alt": "Weighted undirected complete TSP graph (K4) with 4 vertices: 0, 1, 2, 3. Undirected edges (u - v : weight): 0 - 1 (10), 0 - 3 (20), 0 - 2 (15), 1 - 3 (25), 3 - 2 (30), 1 - 2 (35).",
+          "text": "Weighted undirected complete TSP graph (K4) with 4 vertices: 0, 1, 2, 3. Undirected edges (u - v : weight): 0 - 1 (10), 0 - 3 (20), 0 - 2 (15), 1 - 3 (25), 3 - 2 (30), 1 - 2 (35)."
+        }
+      ],
+      "keywords": [
+        "#BranchAndBound"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2018-q2b",
+      "section": "A",
+      "qno": 2,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Differentiate between the followings: (i) Branch and bound vs Backtracking (ii) Brute-force vs Backtracking.",
+      "figures": [],
+      "keywords": [
+        "#BranchAndBound"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2017-q2d",
+      "section": "A",
+      "qno": 2,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "What are the differences between branch-and-bound and backtracking paradigm?",
+      "figures": [],
+      "keywords": [
+        "#BranchAndBound"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2017-q6c",
+      "section": "B",
+      "qno": 6,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Define Least Cost (LC) search. How LC search can be converted into BFS and DFS?",
+      "figures": [],
+      "keywords": [
+        "#BranchAndBound"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2016-q3c",
+      "section": "A",
+      "qno": 3,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "What are the differences between branch-and-bound and backtracking paradigm.",
+      "figures": [],
+      "keywords": [
+        "#BranchAndBound"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2016-q4d",
+      "section": "A",
+      "qno": 4,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "The knapsack problem takes 2 inputs: the capacity of the knapsack and a list of items. Each item has a value and weight. The goal is to put items into the knapsack such that the value is maximized (optimal) but we cannot go over the weight capacity of the knapsack (valid). As an example consider a knapsack with capacity 15 and items (25, 5), (45, 11), (12, 3), (7, 2), (6, 2), (10, 7) and (5, 4) where the first number in each pair indicates the value and the second number the weight. Valid solutions are: <>, <1, 3, 4>, <2, 3, 4, 5> and an optimal solution is <2, 7>.\n(i) Describe a possible way of creating a state space tree for this problem.\n(ii) Design a heuristic for a branch-and-bound algorithm.\nA) Will the branch-and-bound algorithm return a valid solution?\nB) Will the branch-and-bound algorithm return an optimal solution?",
+      "figures": [],
+      "keywords": [
+        "#BranchAndBound"
+      ],
+      "type": "design",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2016-q6c",
+      "section": "B",
+      "qno": 6,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "\"AND / OR GRAPH (AOG) is not always a tree\" — justify the statement with example.",
+      "figures": [],
+      "keywords": [
+        "#BranchAndBound"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2015-q6a",
+      "section": "B",
+      "qno": 6,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Define the Least-Cost (LC) search. How can you convert LC search into BFS and DFS search? Explain.",
+      "figures": [],
+      "keywords": [
+        "#BranchAndBound"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    },
+    {
+      "id": "algo-2015-q6b",
+      "section": "B",
+      "qno": 6,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "The Knapsack problem takes 2 inputs: the capacity of the knapsack and a list of items. Each item has a value and weight. The goal is to put items into the knapsack such that the value is maximized (optimal) but we cannot go over the weight capacity of the knapsack (valid). As an example, consider a knapsack with capacity 15 and items (25, 5), (45, 11), (12, 3), (7, 2), (6, 2), (10, 7), and (5, 4), where the first number in each pair indicates the value and second number the weight. Valid solutions are: < >, <1, 3, 4>, <2, 3, 4, 5>, and an optimal solution is <2, 7>.\n(i) Describe a possible way of creating a state space tree for this problem.\n(ii) Design a heuristic for a branch-and-bound algorithm.\nA) Will the branch-and-bound algorithm return a valid solution?\nB) Will the branch-and-bound algorithm return an optimal solution?",
+      "figures": [],
+      "keywords": [
+        "#BranchAndBound"
+      ],
+      "type": "design",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    },
+    {
+      "id": "algo-2015-q8d",
+      "section": "B",
+      "qno": 8,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "What are the differences between branch-and-bound and backtracking paradigm.",
+      "figures": [],
+      "keywords": [
+        "#BranchAndBound"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    }
+  ],
+  "reference_text_snippet": "--- Page 38 ---\nPage 6 of 14\nWorked example\nWeights w₁…w₆ = {5, 10, 12, 13, 15, 18}, target m = 30, n = 6. Taking everything is impossible\nbecause the total, 73, is above 30. Each node in the tree shows (s, r): the sum so far and the\nweight still available. The root is (0, 73). DFS tries xₖ = 1 first and prunes a node when s goes\nabove m or when s + r drops below m.\n Taking items 1, 2, 3 gives s = 27. Item 4 would make 40 and item 5 would make 43, both\nabove 30, so they are cut. Item 6 would make 45, also cut, and skipping it leaves 27 with\nnothing left to add. Backtrack.\n Try x₃ = 0 (s = 15). With item 4 the sum is 28, but items 5 and 6 then overshoot or leave it\nshort, so every branch below fails.\n Try x₄ = 0 as well (s = 15, r = 33). Taking item 5 gives s = 30 = m, the first solution.\nContinuing the DFS finds every solution. Each one is checked by adding it up:\nx = (x₁, x₂, x₃, x₄, x₅, x₆) Weights chosen Sum\n(1, 1, 0, 0, 1, 0) 5 + 10 + 15 30\n(1, 0, 1, 1, 0, 0) 5 + 12 + 13 30\n(0, 0, 1, 0, 0, 1) 12 + 18 30\nBranch and Bound\nBranch and Bound is a technique for optimization problems. The solution space is divided\nsystematically into subproblems (branching), and bounding functions eliminate every\nsubproblem that cannot beat the current best solution (pruning).\nExample: 0/1 knapsack\nItem 1 2 3 4\nProfit pᵢ 10 10 12 18\nWeight wᵢ 2 4 6 9\nKnapsack capacity m = 15, n = 4 items. The method is least-cost branch and bound: always\nexpand the live node whose cost is smallest. Profits are written as negative numbers, so the\nsmallest cost means the largest profit.\nTwo numbers are computed at every node:\nu, the upper bound: the profit of the items that fit whole, with no fractions. It is a value that\ncan really be achieved.\n\n--- Page 39 ---\nPage 7 of 14\nĉ, the cost estimate: the same profit, but a fraction of the next item may be taken. It is\noptimistic and may not be a real solution.\nThe rules applied at each node:\n Compute u and ĉ. If u is smaller than the best upper value so far, update upper = u.\n If ĉ is larger than upper, kill the node, since it cannot do better than a solution already known.\nOtherwise keep it alive.\n Among the unvisited live nodes, visit the one with the least ĉ, and continue down to the last\nitem.\nAt the root, items 1, 2, 3 fit (weight 2 + 4 + 6 = 12, profit 32) with 3 units of capacity left, so u =\n−32. Adding 3/9 of item 4 gives 6 more profit, so ĉ = −32 − 6 = −38.\nNode Decision u ĉ What happens\n1 root −32 −38 Expand; upper = −32\n2 x₁ = 1 −32 −38 Expand (least cost)\n3 x₁ = 0 −22 −32 Killed at the end: −32 > −38\n4 x₁ = 1, x₂ = 1 −32 −38 Expand\n5 x₁ = 1, x₂ = 0 −22 −36 Killed at the end: −36 > −38\n6 x₁ = x₂ = x₃ = 1 −32 −38 Dead end: item 4 would exceed the capacity\n7 x₁ = x₂ = 1, x₃ = 0 −38 −38 Expand; upper updated to −38\n8 x₁ = x₂ = 1, x₃ = 0, x₄ = 1 −38 −38 The answer\n9 x₁ = x₂ = 1, x₃ = 0, x₄ = 0 −20 Killed: −20 > −38\nOnly node 8 remains, so the solution is x = (1, 1, 0, 1): profit 10 + 10 + 0 + 18 = 38 and weight 2 +\n4 + 0 + 9 = 15, which exactly fills the knapsack. A solution can be written as a variable-size set,\nfor example {x₁, x₃}, or as a fixed-size vector, for example S = (1, 0, 1, 0).\nTravelling Salesperson Problem (TSP)\nA weighted graph is given. The task is to find the shortest tour that goes through all the vertices\nonce and returns to the starting vertex.\nA Hamiltonian cycle is a path in a graph that visits every vertex exactly once and returns to the\nstarting vertex, forming a loop. TSP therefore asks for the minimum-cost Hamiltonian cycle.\nTake four vertices 1, 2, 3, 4. Start at vertex 1, visit every other vertex once in any order, and come\nback to 1 so that the total cost is minimum. From vertex 1 the tour can go to 2, 3 or 4, and the\nremaining vertices follow in any order, which gives 3! = 6 possible tours.\n\n--- Page 40 ---\nPage 8 of 14\nBacktracking Branch and Bound\nHow the tree\nis explored\nCompares all the paths, keeps the\nminimum-cost one and discards the\nrest, which is time-consuming\nFollows level order; a node whose\ncost is above the upper bound is\nkilled and dropped from the solution\nWhat gets\nexpanded\nEvery path Only fruitful nodes, so only the\npromising path leads to the result\nILP conditions for a Hamiltonian tour\nLet xᵢⱼ say whether the tour goes straight from city i to city j:\n Outgoing edges: each city is left exactly once.\n Incoming edges: each city is entered exactly once.\n Subtour elimination: prevents smaller cycles from forming. For every subset S ⊂  V with |S| ≥\n2, the edges inside S may not reach |S|, because |S| edges would close a cycle.\n Binary restriction: an edge is either used or not.\nTogether these conditions force the solution to be a Hamiltonian tour that visits every city\nexactly once.\nTSP by Branch and Bound: reduced cost matrices\nThe worked example has 5 cities and starts from vertex 1. The tour with the least total cost is 28,\nfound by always expanding the cheapest live node (least-cost branch and bound).\nStep 1: reduce the cost matrix\nRows are the city left, columns the city entered. Subtract each row's minimum from that row,\nthen each column's minimum from that column.\n\n--- Page 41 ---\nPage 9 of 14\nFrom \\ To 1 2 3 4 5 Row min\n1 ∞ 20 30 10 11 10\n2 15 ∞ 16 4 2 2\n3 3 5 ∞ 2 4 2\n4 19 6 18 ∞ 3 3\n5 16 4 7 16 ∞ 4\nAfter the rows are reduced, the column minimums are 1, 0, 3, 0, 0:\nFrom \\ To 1 2 3 4 5\n1 ∞ 10 20 0 1\n2 13 ∞ 14 2 0\n3 1 3 ∞ 0 2\n4 16 3 15 ∞ 0\n5 12 0 3 12 ∞\nColumn min 1 0 3 0 0\nThe fully reduced matrix is below. Its reduction cost is the lower bound for every tour, so the root\nnode costs 25.\nFrom \\ To 1 2 3 4 5\n1 ∞ 10 17 0 1\n2 12 ∞ 11 2 0\n3 0 3 ∞ 0 2\n4 15 3 12 ∞ 0\n5 11 0 0 12 ∞\nStep 2: cost of a child node\nTo move along edge (i, j), set row i and column j to ∞, and also block the edge back to the start.\nThe new matrix is reduced again, and the child's cost is:\n\n--- Page 42 ---\nPage 10 of 14\nHere A(i, j) is the entry of the parent's reduced matrix and r is the extra reduction needed for the\nchild's matrix. The upper bound starts at ∞ and needs no repeated updates: the first complete\ntour at a leaf sets it.\nStep 3: build the state space tree\nNode Path Cost = parent + A(i, j) + r CostWhat happens\n1 start at 1 reduced matrix 25 Expand\n2 1→2 25 + 10 + 0 35 Killed\n3 1→3 25 + 17 + 11 53 Killed\n4 1→4 25 + 0 + 0 25 Expand (least cost)\n5 1→5 25 + 1 + 5 31 Killed\n6 1→4→2 25 + 3 + 0 28 Expand (least cost)\n7 1→4→3 25 + 12 + 13 50 Killed\n8 1→4→5 25 + 0 + 11 36 Killed\n9 1→4→2→3 28 + 11 + 13 52 Killed\n10 1→4→2→5 28 + 0 + 0 28 Expand (least cost)\n11 1→4→2→5→3 28 + 0 + 0 28 Leaf: every vertex visited\nAt each step the live node with the smallest cost is expanded: node 4 (25) first, then node 6 (28\nagainst 35, 53, 31, 50, 36), then node 10 (28 against the rest). Node 11 is a leaf, so the upper\nbound becomes 28. Every other live node costs more than 28 and is killed, so there is no need to\nexplore it.\nThe shortest tour is 1→4→2→5→3→1 with minimum cost 28. Check with the original matrix: 10 +\n6 + 2 + 7 + 3 = 28.\nTSP approximation, and Backtracking vs Branch and Bound\nBranch and bound finds the exact tour but can be slow. An approximation algorithm trades\nexactness for speed by building a tour from a minimum spanning tree (MST).\nTSP approximation with an MST\n Build the MST of the graph.\n Walk around the tree with a DFS traversal.\n Read off the order in which the vertices are visited as the tour.\nExample with four cities, where the edge weights are 1–2 = 10, 1–3 = 15, 1–4 = 20, 2–3 = 35, 2–4\n= 25 and 3–4 = 30. The MST keeps the edges 1–2, 1–3 and 1–4, with total weight 45. The DFS\nwalk is 1→2→1→4→1→3→1. It uses every MST edge twice, so the walk costs 2 × MST."
+}

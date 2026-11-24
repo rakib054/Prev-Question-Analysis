@@ -1,0 +1,132 @@
+{
+  "topic_id": 4,
+  "keyword": "#SolvingRecurrenceRelations",
+  "topic_name": "Solving Recurrence Relations (Substitution, Recursion Tree & Master Theorem)",
+  "lecture_id": 1,
+  "lecture_title": "Shakhawat Sir's Lecture",
+  "source_reference": "Lecture 4 - Analysis of Algorithm: Solving Recurrence.pdf",
+  "question_count": 6,
+  "questions": [
+    {
+      "id": "algo-2024-q4a",
+      "section": "A",
+      "qno": 4,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Solve the following recurrence relation using an appropriate method:\n(i) T(n) = 4T(n/2) + n log n\n(ii) T(n) = T(n/4) + T(n/2) + n",
+      "figures": [],
+      "keywords": [
+        "#SolvingRecurrenceRelations"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2023-q3a",
+      "section": "A",
+      "qno": 3,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Given T(n) = 2T(n/2) + n/log(n), explain why the master theorem cannot be applied.",
+      "figures": [],
+      "keywords": [
+        "#SolvingRecurrenceRelations"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2019-q6a",
+      "section": "B",
+      "qno": 6,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What do you mean by recurrence? What are the methods to solve the recurrence? Solve the following recurrences:\n(i) T(n) = 2T(√n) + log(n)\n(ii) T(n) = T(n − a) + T(a) + n",
+      "figures": [],
+      "keywords": [
+        "#SolvingRecurrenceRelations"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2018-q2a",
+      "section": "A",
+      "qno": 2,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "The complexity of a merge sort algorithm can be described as follows:\nHere a, c are two constants. Derive an appropriate best case notation for the above recurrence relation.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2018-q2a.png",
+          "alt": "Piecewise recurrence equation: T(n) = a for n = 1; T(n) = 2T(n/2) + cn for n > 1.",
+          "text": "Piecewise recurrence equation: T(n) = a for n = 1; T(n) = 2T(n/2) + cn for n > 1."
+        }
+      ],
+      "keywords": [
+        "#SolvingRecurrenceRelations"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2017-q1c",
+      "section": "A",
+      "qno": 1,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Draw the recursion tree for T(n) = 4T(n/2) + cn, where c is a constant. Provide a good asymptotic upper bound on its solution and verify your bound by substitution method.",
+      "figures": [],
+      "keywords": [
+        "#SolvingRecurrenceRelations"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2015-q1b",
+      "section": "A",
+      "qno": 1,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Draw the recursion tree for T(n) = 4T(n/2) + cn, where c is a constant. Provide a good asymptotic upper bound on its solution, and verify your bound by substitution method.",
+      "figures": [],
+      "keywords": [
+        "#SolvingRecurrenceRelations"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    }
+  ],
+  "reference_text_snippet": "--- Page 1 ---\nSolving Recurrence Relation\nMd. Sakhawat Hossain, Dept. of CSE\nCSE 2201: Algorithm Analysis and Design\n\n--- Page 2 ---\nRecurrences Relation/Equation\n▪ An equation or inequality that describes a function in terms of its \nvalue on smaller inputs\nT(n) = T(n-1) + n\n▪ Recurrences arise when an algorithm contains recursive calls to \nitself\n▪ The recurrence equation should have a base case\nExample:   T(n) = T(n-1) + n   if n > 1\n1 otherwise \n2\n\n--- Page 3 ---\nRecurrences Equation Types\n▪ Linear Recurrences\nT(n) = T(n-1) + n\n▪ Divide-and-Conquer Recurrence relations:\nT(n) = aT(n/b) + f(n)\n▪ Substitution Recurrences\n▪ Homogeneous Recurrences\n▪ Non-homogeneous Recurrences\n3\n\n--- Page 4 ---\nMethods for Solving Recurrences\n▪ Recursion Tree Method (covered in previous lecture)\n▪ Iteration Method\n▪ Substitution Method \n▪ Master Theorem\n4\n\n--- Page 5 ---\nRecursion Tree Method\n▪ Draw a recurrence tree\n▪ Calculate the time taken by every level of the tree\n▪ Sum the work done at all levels\n5\n\n--- Page 6 ---\nRecursion Tree\n6\n\n--- Page 7 ---\nWork done at each stage\n7\n\n--- Page 8 ---\nRecursion Tree Method : Practice \n8\n\n--- Page 9 ---\nIteration Method (1)\n9\n.\n.\n.\n\n--- Page 10 ---\nIteration Method (2)\n10\nThe recursion stops when,\nSubstituting this we get,\nHere,\n\n--- Page 11 ---\nSubstitution Method\n▪ Two steps-\n▪ Guess the form of the solution using symbolic constants\n▪ Use induction to prove that the solution works\n11(Book Cormen pg 90 section 4.3 )\n\n--- Page 12 ---\nSubstitution Method Example\n12(Book Cormen pg 90 section 4.4)\n▪ There are two simplifications we apply that won’t affect \nasymptotic analysis\n▪ Ignore floors and ceilings \n▪ Assume base cases are constant, i.e., T(n) = O(1) for n small enough\n\n--- Page 13 ---\nSubstitution Method Example-1\n13(Book Cormen pg 90 section 4.3)\n▪ Step 1- Guess a solution:\nLet’s guess that the asymptotic upper bound-\n▪ Step 2 – Now we have proof that T(n) <=  c. (n lgn) using \nproof by induction , where we’ll choose the specific \nconstants\n\n--- Page 14 ---\nSubstitution Method Example- 2\n15(Book Cormen pg 90 section 4.3)\n▪ Step 2 – Now proof by induction \n➢ Inductive hypothesis:\nAssume the bound holds for all smaller values.\nTherefore, if                     it holds for          \nYielding \n➢ Substituting into recurrence relation\nWe get\n\n--- Page 15 ---\nMaster’s Method\n16(Book Cormen pg 90 section 4.5)\n▪ Used for solving recurrence of the form\n▪ a ≥ 1 => number of subproblems at each level of recursion\n▪ b>1  => division factor by which the problem size is reduced each call \n▪ f(n)  =>  extra work outside recursion\n\n--- Page 16 ---\nAsymptotic Notations\n▪ O – oh (big-oh)\n▪ Θ - theta \n▪ Ω - omega (big-omega)\n17\nNotation Asymptotic \nBounds\nO – oh upper\nΘ - theta upper\nlower tight\nΩ - omega lower\n▪ an2 + bn + c \n▪ Asymptotic notation is a mathematical way to describe how fast a function grows \nwhen the input size becomes very large.\n\n--- Page 17 ---\nO – big oh Notation (upper bounds)\n18\n▪ Describes an upper bound on the \ngrowth of a function\n▪ It tells us:\n“The algorithm will not grow faster than   \nthis rate.”\n▪ Worst-case time/space complexity.\n▪ Example:\nIf f(n)=O(n2), then f(n) grows at most \nlike n2.\n\n--- Page 18 ---\nΘ - theta Notation (tight bounds)\n19\n▪ Describes a tight bound (both \nupper and lower). \n▪ It tells us:\n“This is the exact growth rate.”\n▪ Example:\nIf  f(n)=Θ(nlogn), then f(n) grows \nasymptotically like nlogn.\n\n--- Page 19 ---\nΩ - omega Notation (lower bounds)\n20\n▪ Describes a lower bound on the \ngrowth of a function. \n▪ It tells us:\n“The algorithm will take at least this \nmuch time.”\n▪ Best-case guaranteed growth.\n▪ Example:\nIf  f(n)=Ω(n), then f(n) grows at least \nlinearly.\n\n--- Page 20 ---\nMaster’s Method\n21(Book Cormen pg 90 section 4.5)\n▪ Used for solving recurrence of the form\n▪ a ≥ 1 => number of subproblems at each level of recursion\n▪ b>1 => division factor by which the problem size is reduced each call\n▪ f(n)  => the cost of the work done outside the recursive calls\n\n--- Page 21 ---\nMaster’s Method Cases\n22(Book Cormen pg 90 section 4.5)\n▪ To use the master method, you need to memorize three cases-\n➢ Case 1\n➢ Case 2 \n➢ Case 3\n\n--- Page 22 ---\nExamples\n23\nEX. T(n) = T(n/2) + 1\nEX. T(n) = T(n/2) + n2\n\n--- Page 23 ---\nExamples\n24\nEX. T(n) = T(n/2) + 1\na = 1, b = 2  nlogba = n0 =1; f (n) = 1.\nCASE 2: f(n) = O(n0lg0n), for k = 0.\n T(n) = (n2lg n).\nEX. T(n) = T(n/2) + n2\na = 1, b = 2  nlogba = n0 =1; f (n) = n2.\nCASE 3: f(n) = (n0 + ) for  = 2\nand 1(n/2)2  cn2 (regularity condition) for c = 1/4.\n T(n) = (n2).\n\n--- Page 24 ---\nExamples\n25\nEX. T(n) = 4T(n/2) + n\nEX. T(n) = 4T(n/2) + n2\n\n--- Page 25 ---\nExamples\n26\nEX. T(n) = 4T(n/2) + n\na = 4, b = 2  nlogba = n2; f (n) = n.\nCASE 1: f(n) = O(n2 – ) for  = 1.\n T(n) = (n2).\nEX. T(n) = 4T(n/2) + n2\na = 4, b = 2  nlogba = n2; f (n) = n2.\nCASE 2: f(n) = (n2lg0n), that is, k = 0.\n T(n) = (n2lg n).\n\n--- Page 26 ---\nExamples\n27\nEX. T(n) = 4T(n/2) + n3\n\n--- Page 27 ---\nExamples\n28\nEX. T(n) = 4T(n/2) + n3\na = 4, b = 2  nlogba = n2; f (n) = n3.\nCASE 3: f(n) = (n2 + ) for  = 1\nand 4(n/2)3  cn3 (regularity condition) for c = 1/2.\n T(n) = (n3).\n\n--- Page 28 ---\nExamples\n29\nEX. T(n) = 2T(n/2) + nlog(n)\n\n--- Page 29 ---\n30\nf (n/b)\nIdea of master theorem\nf (n/b) f (n/b)\n(1)\nRecursion tree:\n…\nf (n) a\nf (n/b2)f (n/b2) f (n/b2)…\na\nf (n)\na f (n/b)\na2 f (n/b2)\n…\n\n--- Page 30 ---\n31\nf (n/b)\nIdea of master theorem\nf (n/b) f (n/b)\n(1)\nRecursion tree:\n…\nf (n) a\nf (n/b2)f (n/b2) f (n/b2)…\nah = logbn\nf (n)\na f (n/b)\na2 f (n/b2)\n…\n\n--- Page 31 ---\n32\nnlogba(1)\nf (n/b)\nIdea of master theorem\nf (n/b) f (n/b)\n(1)\nRecursion tree:\n…\nf (n) a\nf (n/b2)f (n/b2) f (n/b2)…\nah = logbn\nf (n)\na f (n/b)\na2 f (n/b2)\n#leaves = ah\n= alogbn\n= nlogba\n…\n\n--- Page 32 ---\n33\nf (n/b)\nIdea of master theorem\nf (n/b) f (n/b)\n(1)\nRecursion tree:\n…\nf (n) a\nf (n/b2)f (n/b2) f (n/b2)…\nah = logbn\nf (n)\na f (n/b)\na2 f (n/b2)\nCASE 1: The weight increases \ngeometrically from the root to the \nleaves. The leaves hold a constant \nfraction of the total weight. \n(nlogba)\n…\nnlogba(1)\nCASE 1: Recursive part dominates\n\n--- Page 33 ---\n34\nf (n/b)\nIdea of master theorem\nf (n/b) f (n/b)\n(1)\nRecursion tree:\n…\nf (n) a\nf (n/b2)f (n/b2) f (n/b2)…\nah = logbn\nf (n)\na f (n/b)\na2 f (n/b2)\nCASE 2: (k = 0) The weight is \napproximately the same on each of \nthe logbn levels. \n…\nnlogba(1)\n(nlogbalg n)\nCASE 2: None Grows Polynomially\nFaster than the other\n\n--- Page 34 ---\n35\nf (n/b)\nIdea of master theorem\nf (n/b) f (n/b)\n(1)\nRecursion tree:\n…\nf (n) a\nf (n/b2)f (n/b2) f (n/b2)…\nah = logbn\nf (n)\na f (n/b)\na2 f (n/b2)\nCASE 3: The weight decreases \ngeometrically from the root to the \nleaves. The root holds a constant \nfraction of the total weight. \n…\nnlogba(1)\n( f (n))\nCase 3: Non-Recursive Part \nDominates\n\n--- Page 35 ---\nAsymptotic Growth Order\nBook: Computer Algorithm Sahni Pg 38-40 36\n\n--- Page 36 ---\nReferences\n• Introduction to Algorithm, 4th ed, Leiserson, Charles Eric, Ronald L. Rivest, Thomas H. \nCormen, and Clifford Stein. Chapter 4\n• COMPUTER ALGORITHMS, Ellis Horowitz, Sartaj Sahni, Sanguthevar Rajasekaran.\nChapter 1\n37"
+}

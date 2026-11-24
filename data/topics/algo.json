@@ -1,0 +1,122 @@
+{
+  "course": "Algorithm Analysis & Design",
+  "lectures": [
+    {
+      "lecture": 1,
+      "title": "Shakhawat Sir's Lecture",
+      "topics": [
+        {
+          "keyword": "#IntroAndParadigms",
+          "name": "Introduction to Algorithms and Algorithmic Paradigms",
+          "source_reference": "Lecture 1 - Intro: Algorithmic Paradigms.pdf"
+        },
+        {
+          "keyword": "#MinimumSpanningTree",
+          "name": "Minimum Spanning Tree (Prim's, Kruskal's & Second-Best MST)",
+          "source_reference": "Lecture 2 - MST.pdf"
+        },
+        {
+          "keyword": "#AnalysisOfAlgorithms",
+          "name": "Analysis of Algorithms (Time/Space Complexity & Step Count)",
+          "source_reference": "Lecture 3 - Analysis of Algorithm.pdf"
+        },
+        {
+          "keyword": "#SolvingRecurrenceRelations",
+          "name": "Solving Recurrence Relations (Substitution, Recursion Tree & Master Theorem)",
+          "source_reference": "Lecture 4 - Analysis of Algorithm: Solving Recurrence.pdf"
+        },
+        {
+          "keyword": "#AsymptoticNotation",
+          "name": "Asymptotic Notation (Big-O, Theta, Omega)",
+          "source_reference": "Lecture 5 - Asymptotic Notation.pdf"
+        },
+        {
+          "keyword": "#AlgebraicSimplification",
+          "name": "Algebraic Simplification, Polynomial Evaluation, Interpolation & Modular Arithmetic",
+          "source_reference": "Lecture 6 - Algebraic Simplification.pdf"
+        },
+        {
+          "keyword": "#LowerBoundTheory",
+          "name": "Lower Bound Theory (Decision Trees, Adversary Argument & Tight Bounds)",
+          "source_reference": "Lecture 7 - Lower Bound Theory.pdf"
+        },
+        {
+          "keyword": "#P_NP_Nondeterministic",
+          "name": "P, NP, NP-Hard, Nondeterministic Algorithms & Turing Machine",
+          "source_reference": "Lecture 8 - Introduction to P-NP Problems and Turing Machine.pdf"
+        },
+        {
+          "keyword": "#NP_CompleteProblems",
+          "name": "NP-Complete Problems (SAT, 3-CNF-SAT, Clique, Vertex Cover & Reductions)",
+          "source_reference": "Lecture 9 - NP Complete Problems.pdf"
+        },
+        {
+          "keyword": "#AlgorithmCorrectness",
+          "name": "Algorithm Correctness, Pre-conditions & Loop Invariants",
+          "source_reference": "Lecture 10 - Correctness & Invariant.pdf"
+        },
+        {
+          "keyword": "#ParallelAlgorithms",
+          "name": "Introduction to Parallel Algorithms (Speedup, Process Mapping & Prefix Computation)",
+          "source_reference": "Lecture 11 - Intro Parallel Algo.pdf"
+        }
+      ]
+    },
+    {
+      "lecture": 2,
+      "title": "Nihal Sir's Lecture",
+      "topics": [
+        {
+          "keyword": "#DivideAndConquer",
+          "name": "Divide and Conquer Paradigm",
+          "source_reference": "Algorithm Notes Nihal Sir (Soft Copy with Figures).pdf — Ch. 1"
+        },
+        {
+          "keyword": "#GreedyAndHuffman",
+          "name": "Greedy Method and Huffman Coding",
+          "source_reference": "Algorithm Notes Nihal Sir (Soft Copy with Figures).pdf — Ch. 2"
+        },
+        {
+          "keyword": "#DynamicProgramming",
+          "name": "Dynamic Programming (0/1 Knapsack, LCS, OBST, Multistage Graph/TSP & Coin Change)",
+          "source_reference": "Algorithm Notes Nihal Sir (Soft Copy with Figures).pdf — Ch. 3"
+        },
+        {
+          "keyword": "#Backtracking",
+          "name": "Backtracking (N-Queens, Sum of Subsets & m-Coloring)",
+          "source_reference": "Algorithm Notes Nihal Sir (Soft Copy with Figures).pdf — Ch. 4"
+        },
+        {
+          "keyword": "#BranchAndBound",
+          "name": "Branch and Bound, Least-Cost Search & AND/OR Graphs",
+          "source_reference": "Algorithm Notes Nihal Sir (Soft Copy with Figures).pdf — Ch. 5"
+        },
+        {
+          "keyword": "#GraphTraversalAndSCC",
+          "name": "Graph Representations, BFS/DFS, Topological Sort & Strongly Connected Components (SCC)",
+          "source_reference": "Algorithm Notes & Graph Algorithms Syllabus"
+        },
+        {
+          "keyword": "#ShortestPathAlgorithms",
+          "name": "Shortest Path Algorithms (Dijkstra, Bellman-Ford, Floyd-Warshall & Johnson's)",
+          "source_reference": "Algorithm Notes & Graph Algorithms Syllabus"
+        },
+        {
+          "keyword": "#NetworkFlowAndMatching",
+          "name": "Network Flow (Ford-Fulkerson, Edmonds-Karp, Relabel-to-Front) & Matching",
+          "source_reference": "Algorithm Notes Nihal Sir (Soft Copy with Figures).pdf — Flow Algorithms & Matching"
+        },
+        {
+          "keyword": "#ApproximationAndRandomized",
+          "name": "Approximation Algorithms, Task/Job-Shop Scheduling & Randomized Algorithms",
+          "source_reference": "Algorithm Notes Nihal Sir (Soft Copy with Figures).pdf — Approximation & Scheduling"
+        },
+        {
+          "keyword": "#Hashing",
+          "name": "Hashing and Collision Resolution",
+          "source_reference": "Algorithm Analysis and Design Syllabus (Hashing)"
+        }
+      ]
+    }
+  ]
+}

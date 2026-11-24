@@ -1,0 +1,221 @@
+{
+  "topic_id": 5,
+  "keyword": "#AsymptoticNotation",
+  "topic_name": "Asymptotic Notation (Big-O, Theta, Omega)",
+  "lecture_id": 1,
+  "lecture_title": "Shakhawat Sir's Lecture",
+  "source_reference": "Lecture 5 - Asymptotic Notation.pdf",
+  "question_count": 11,
+  "questions": [
+    {
+      "id": "algo-2024-q1c",
+      "section": "A",
+      "qno": 1,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Write down the best Big-oh (O) characterization for each of the running time estimates of different algorithms:\n(i) log(n!), (ii) 6 · 2^n + n^2, (iii) 1000n^2 + 100n − 6, (iv) 6n^3 / (log n + 1)",
+      "figures": [],
+      "keywords": [
+        "#AsymptoticNotation"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2023-q8a",
+      "section": "B",
+      "qno": 8,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Write down the best big-oh (O) characterization for each of the following running time estimates of different algorithms.\n(i) 1000n^2 + 16n + 2^n, (ii) log(n) + 10000, (iii) 2^20 + 3^7.",
+      "figures": [],
+      "keywords": [
+        "#AsymptoticNotation"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2022-q6a",
+      "section": "B",
+      "qno": 6,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Let f(n) = 2^n+1 and g(n) = 2^n. Prove that f(n) = O(g(n)).",
+      "figures": [],
+      "keywords": [
+        "#AsymptoticNotation"
+      ],
+      "type": "proof",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2021-q1b",
+      "section": "A",
+      "qno": 1,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Write down the best big-oh (O) characterization for each of the running time estimates of different algorithms: (i) log(n) + 10000, (ii) 50n + n log(n^2) + 1000 log(n), (iii) 2^20 + 3^7, and (iv) 6n^3 / (log(n) + 1).",
+      "figures": [],
+      "keywords": [
+        "#AsymptoticNotation"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2020-q3a",
+      "section": "A",
+      "qno": 3,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Give the best Big-oh (O) characterization for each of the following running time estimates of the algorithms.\n(i) log(n) + 1000 (ii) 2^10 + 3^5 (iii) n log(n) + 15n + 0.002n^2",
+      "figures": [],
+      "keywords": [
+        "#AsymptoticNotation"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2020"
+    },
+    {
+      "id": "algo-2019-q6b",
+      "section": "B",
+      "qno": 6,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Give the best Big-Oh characterization for each of the following running time estimates (where n is the size of the input problem):\n(i) (n + 1)^3 (ii) Σ_i=1^n i (iii) n! (iv) 6n^3 / (log n + 1) (v) 6 * 2^n + n^2",
+      "figures": [],
+      "keywords": [
+        "#AsymptoticNotation"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2018-q1c",
+      "section": "A",
+      "qno": 1,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Write down the best Big-oh (O) characterization for each of the running time estimates of different algorithms: (i) log(n!), (ii) 6 · 2^n + n^2, (iii) 1000n^2 + 100n − 6, (iv) 6n^3 / (log n + 1).",
+      "figures": [],
+      "keywords": [
+        "#AsymptoticNotation"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2017-q2a",
+      "section": "A",
+      "qno": 2,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Write down the best Big-oh (O) characterization for each of the following running time estimates of different algorithms.\n(i) 1000n^2 + 16n + 2^n (ii) log(n) + 10000 (iii) 50n + n log(n^2) + 1000 log(n) (iv) 2^20 + 3^7",
+      "figures": [],
+      "keywords": [
+        "#AsymptoticNotation"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2016-q1b",
+      "section": "A",
+      "qno": 1,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Give the best Big-Oh characterization for each of the following running time estimates (where n is the size of the input problem):\n(i) n + (n − 1) + (n − 2) + ... + 3 + 2 + 1\n(ii) 37n + n log(n^2) + 5000 log(n)\n(iii) 1000n^2 + 16n + 2^n\n(iv) log(n) + 10000\n(v) n log(n) + 15n + 0.002n^2",
+      "figures": [],
+      "keywords": [
+        "#AsymptoticNotation"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2015-q2a",
+      "section": "A",
+      "qno": 2,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Define and explain different asymptotic notations used to analyze the algorithms.",
+      "figures": [],
+      "keywords": [
+        "#AsymptoticNotation"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    },
+    {
+      "id": "algo-2015-q2b",
+      "section": "A",
+      "qno": 2,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Write down the best Big-oh (O) characterization for each of the following running time estimates of different algorithms:\n(i) log(n) + 10000, (ii) n log(n) + 15n + 0.002n^2, (iii) 1000n^2 + 16n + 2^n, and (iv) 2^10 + 3^5.",
+      "figures": [],
+      "keywords": [
+        "#AsymptoticNotation"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    }
+  ],
+  "reference_text_snippet": "--- Page 1 ---\nAsymptotic Analysis\n1\n▪ The purpose of asymptotic analysis is to examine the behavior of an \nalgorithm for large input size. \n▪ If T(n) is the running time for an input of size n, we would want to \nknow the behavior or growth rate of T(n) for very large values of n.\n▪ The asymptotic behavior of an algorithm is often compared to some \nstandard mathematical function, such as n2,nlg n etc. \n▪ The relationship or similarity of behavior is often expressed by a \nspecial notation which is called asymptotic notation\n\n--- Page 2 ---\nAsymptotic Notations\n▪ O – oh (big-oh)\n▪ Θ - theta \n▪ Ω - omega (big-omega)\n2\nNotation Asymptotic \nBounds\nO – oh upper\nΘ - theta upper\nlower tight\nΩ - omega lower\n▪ Asymptotic notation is a mathematical way to describe how fast a function grows \nwhen the input size becomes very large.\n\n--- Page 3 ---\nO – big oh Notation (upper bounds)\n3\n▪ Describes an upper bound on the \ngrowth of a function\n▪ It tells us:\n“The algorithm will not grow faster than   \nthis rate.”\n▪ Worst-case time/space complexity.\n▪ Example:\nIf f(n)=O(n2), then f(n) grows at most \nlike n2.\n\n--- Page 4 ---\nO- Notation Definition\n4\n▪ If f(n) is running time of an algorithm, \nand g(n) is some standard growth \nfunction such that for some positive \nconstants c and integer n0 time/space \ncomplexity.\n▪ f(n) ≤ c · g(n) for all n ≥ n0\n▪ Then f(n) = Ο(g(n))\n▪ It follows that for n< n0 f(n) may lie \nabove or below g(n), but for all n ≥ n0, \nf(n) falls consistently below g(n).\n\n--- Page 5 ---\nO-Notation Meaning\nWhat does it mean? \n▪ If f(n) = O(n2),then:-\no f(n) can be larger than n2 sometimes, but…\no I can choose some constant c and some value n0 such that for every\nvalue of n larger than n0 : f(n) < cn2\no That is, for values larger than n0, f(n) is never more than a constant \nmultiplier greater than n2\no Or, in other words, f(n) does not grow more than a constant factor faster \nthan n2\n5\n\n--- Page 6 ---\nO-Notation: Asymptotic Upper Bound\n▪ If f(n) = Ο(g(n)), then the function g(n) is called asymptotic upper \nbound of f(n).\n▪ Since the worst-case running time of an algorithm is the maximum \nrunning time for any input, it would follow that g(n) provides an \nupper bound on the worst running time. \n▪ The notation Ο(g(n)) does not imply that g(n) is the worst running \ntime; it simply means that worst running time would never exceed \nupper limit determined by g(n).\n6\n\n--- Page 7 ---\nO-Notation: Basic Method\n▪ Example 1: Using basic definition, we show that 3n2 + 10n = Ο(n2)\n7\n▪ Consider, 10 ≤ n for n ≥ 10\n10n ≤ n2 for n ≥ 10 \n3n2 + 10n ≤ 3n2 + n2 for n ≥ 10 \n= 4n2\n3n2 + 10n ≤ c·n2 for n ≥ n0 where c=4 and n0 = 10 \nTherefore, it follows from the basic definition that 3n2 + 10n = Ο(n2)\nn f(n) = 3n2 + 10n g(n) = 4n2\nn=1 13 4\n... ... ...\nn=9 333 324\nn=10 400 400\n\n--- Page 8 ---\nO-Notation: Basic Method\n8\nExample 2: \nIn the preceding example it was shown that 3n2 + 10n ≤ c·n2 for c=4,n0= 10.\nWe now show that the relation holds true for a different value of c and corresponding n0. \nConsider n ≤ n2 for n ≥ 1\n10n ≤10n2 for n ≥ 1\n3n2 + 10n ≤ 3n2+10n2 for n ≥ 1\n3n2 + 10n ≤ 13n2 for n ≥ 1 \nOr, 3n2 + 10n ≤c· n2,for n ≥n0 where c=13, n0 =1 \nTherefore, by basic definition, 3n2 + 10n=Ο(n2)\n\n--- Page 9 ---\nO-Notation: Basic Method\n9\n\n--- Page 10 ---\nO-Notation: Basic Method\n10\nExample 3: Show: f(n) = 2n7– 6n5 + 10n2– 5 = O(n7)\n\n--- Page 11 ---\nO –Notation Definition: Set Builder\n11\nConsider the functions, say f1(n),f2(n), f3(n),…, fk(n) for which g(n) is the asymptotic upper \nbound. By definition,\nf1(n) ≤ c1g(n) for n ≥ n1\nf2(n) ≤ c2g(n) for n ≥ n2\nf3(n) ≤ c3g(n) for n ≥ n3\n………………………. \nfk(n) ≤ ckg(n) for n ≥ nk\nwhere c1, c2, c3,…, ck are constants and n1, n2, n3,…, nk are positive integers. The \nfunctions f1(n), f2(n) , f3(n) ,…, fk(n) are said to belong to the class O(g(n)). In set notation, \nthe relation is denoted by O(g(n)) = { f1(n),f2(n) ,f3(n) ,…,fk(n)}\nAlternatively, using set-builder notation, if O(g(n)) = {f(n): there exist positive constant c \nand nk such that f(n) ≤ c · g(n), for all n ≥ n0 } then, f(n) є O(g(n))\n\n--- Page 12 ---\nAsymptotic Growth Order\nBook: Computer Algorithm, Sahni Pg 38-40 12\nHome Task:\nf(n) = n!\n\n--- Page 13 ---\nO – Notation\nThe growth patterns in the order of \nincreasing \"size”\n13\nNotation Name\nO(1) constant\nO(log log n) double logarithmic\nO(log n) logarithmic\nO(log^k n), k > 1 polylogarithmic\nO(n^k), 0 < k < 1 fractional power\nO(n) linear\nO(n log* n) n log-star\nO(n log n) = O(log n!) linearithmic / loglinear / quasilinear\nO(n^2) quadratic\nO(n^k), k > 1 polynomial / algebraic\nO(k^n), k > 1 exponential\nO(n!) factorial\nO(n × n!) n × n factorial\n\n--- Page 14 ---\nΩ - omega Notation (lower bounds)\n14\n▪ Describes a lower bound on the \ngrowth of a function. \n▪ It tells us:\n“The algorithm will take at least this \nmuch time.”\n▪ Best-case guaranteed growth.\n▪ Example:\nIf  f(n)=Ω(n), then f(n) grows at least \nlinearly.\n\n--- Page 15 ---\nΩ - omega Notation Definition\n15\n▪ f(n) is running time of an \nalgorithm, and g(n) is some \nstandard growth function such \nthat for some positive constants \ninteger n0, c, positive\nc · g(n) ≤ f(n) for all n ≥ n0 then \nf(n) = Ω(g(n))\n\n--- Page 16 ---\nΩ - Notation Asymptotic Lower Bounds\n16\n▪ If f(n) = Ω(g(n)), then the function g(n) is called asymptotic lower bound \nof f(n).\n▪ Since the best-case running time of an algorithm is the minimum running \ntime for any input, it would follow that g(n) provides a lower bound on \nbest running time. \n▪ The notation Ω(g(n)) does not imply that g(n) is the best running \ntime; it simply means that best running time would never be lower \nthan g(n).\n\n--- Page 17 ---\nΩ - Notation: Basic Method\n▪ Example 1: Using basic definition, we show that n2- 10n = Ω(n2)\n17\n▪ For, n2 -10n = n2 (1 – 10/n)\nn ≥ 20 we have n2 (1 – 10/n) ≥ (½) n2\nn2 - 10n ≥ c·n2 for all n ≥ n0 where c=1/2 and n0 = 20 \nTherefore, by basic definition, n2- 10n = Ω(n2).\n\n--- Page 18 ---\nΩ - Notation: Basic Method\n18\n▪ Example 2: 3n2- 25n = Ω(n2) \n▪ Here, 3n2-25n = n2(3 – 25/n)\nFor n ≥ 10, we have n2 (3 – 25/n) ≥ (½) n2\nHence, 3n2 - 25n ≥ c·n2 for all n ≥ n0 where c=1/2 and n0 = 10\nTherefore, 3n2- 25n = Ω(n2)\n\n--- Page 19 ---\nΩ - Notation Definition: Set Builder\n19\nConsider the functions, say f1(n),f2(n), f3(n),…, fk(n) for which g(n) is the asymptotic upper \nbound. By definition,\nf1(n) ≥ c1g(n) for n ≥ n1\nf2(n) ≥ c2g(n) for n ≥ n2\nf3(n) ≥ c3g(n) for n ≥ n3\n………………………. \nfk(n) ≥ ckg(n) for n ≥ nk\nwhere c1, c2, c3,…, ck are constants and n1, n2, n3,…, nk are positive integers. The \nfunctions f1(n), f2(n) , f3(n) ,…, fk(n) are said to belong to the class Ω(g(n)). In set notation, \nthe relation is denoted by Ω(g(n)) = { f1(n),f2(n) ,f3(n) ,…,fk(n)}\nAlternatively, using set-builder notation, if Ω(g(n)) = {f(n): there exist positive constant c \nand nk such that f(n) ≥ c · g(n), for all n ≥ n0 } then, f(n) є Ω(g(n))\n\n--- Page 20 ---\nΘ - theta Notation (tight bounds)\n20\n▪ Describes a tight bound (both \nupper and lower). \n▪ It tells us:\n“This is the exact growth rate.”\n▪ Example:\nIf  f(n)=Θ(nlogn), then f(n) grows \nasymptotically like nlogn.\n\n--- Page 21 ---\nΘ - theta Notation Definition\n21\n▪ If f(n) is running time of an \nalgorithm, and g(n) is some \nstandard growth function such \nthat for some positive constants \nc1, c2 and positive integer n0, \n0 < c2 · g(n) ≤ f(n) ≤ c1 · g(n) for all \nn ≥ n0 then f(n) = θ(g(n))\n\n--- Page 22 ---\nΘ- Notation Definition: Set Builder\n22\n▪ There can be a several functions for which the g(n) is asymptotic tight \nbound. All such functions are said to belong to the class θ(g(n)). \n▪ Using set builder notation, if θ(g(n)) = {f(n): there exist positive \nconstants c1,c2 and positive integer n0 such that c1g(n) ≤ f(n) ≤ c2g(n) \nthen, f(n) є θ(g(n))}\n\n--- Page 23 ---\nΘ- Notation: Basic Method\n23\n▪ Example: We show that 5n2- 19n = θ(n2) \n▪ First consider the upper bound. As explained before, \n5n2- 19n ≤ 5n2 for n ≥ 0 \n5n2- 19n ≤ c1·n2 for n ≥ n1, where c1 = 5 and n1 = 0 ………(1) \n▪ Next, consider the lower bound\n\n--- Page 24 ---\nΘ- Notation: Basic Method (cntd.)\n24\n▪ Example: We show that 5n2- 19n = θ(n2) \n▪ Now considering lower bound,\nHere, 5n2-19n = n2 (5 – 19/n)\nFor n ≥ 4, we have n2 (5 – 19/n) ≥ (¼) n2\n5n2 - 19n ≥ c·n2 for all n ≥ n0 where c=1/4 and n0 = 4\n5n2- 19n ≥ n2 / 4 for n ≥ 4 \n5n2- 19n ≥ c2·n2 for n ≥ n2 where c2 = 1/4 and n2 = 4 ……(2) \nFrom (1) and (2) it follows, 0 < c2 · n2 ≤ 5n2- 19n ≤ c1 · n2 for n ≥ n0,\nwhere n0=4, c1=5 and c2=¼ . Therefore, 5n2- 19n = θ(n2).\nNote: Choose n0 = max (n1,n2)\n\n--- Page 25 ---\nAsymtotic Notation Relationships\n25\n▪ Theorem: If f(n)= θ(g(n)) then f(n)= Ω(g(n)),and f(n)= Ο(g(n)) \nConversely, if f(n)= Ω(g(n)),and f(n)= Ο(g(n)) then f(n)= θ(g(n)). \n▪ Example \n1. Since, n(n-1)/2 = θ(n2),therefore it follows that \nn(n-1)/2 = Ω(n2) \nand n(n-1)/2 = Ο(n2) \n2. It can be shown that \n5n2 + 1=Ω(n2) and 5n2 + 1 =Ο(n2) Therefore, 5n2 + 1 = θ(n2)\n\n--- Page 26 ---\nAsymtotic Set Notation Relationships\n26\n▪ If f(n) є Ο( f(n) ) and f(n) є Ω( f(n) ) then f(n) є θ( f(n) ) where θ(g(n)) \n= Ο(g(n)) ∩ Ω(g(n)) \nΟ(g(n)) θ(g(n)) Ω(g(n))\n\n--- Page 27 ---\nAsymtotic Set Notation Relationships\n27\n▪ The relationship among the Ο, Ω, and θ notations can be expressed \nusing set notation.\n▪ It follows that θ(g(n)) = Ο(g(n)) ∩ Ω(g(n))\n\n--- Page 28 ---\nAsymtotic Set Notation Order Theorem\n28\nTheorem: If f1(n)= O(g1(n))and f2(n)=O(g2(n)) then f1(n) + f2(n)= O(max(g1(n),g2(n))\n▪ Proof: By definition,\nf1(n) ≤c1. g1(n) for n ≥ n1\nf2(n) ≤c2 g2(n) for n ≥ n2\nLet n0= max(n1, n2) c3=max(c1, c2)\nf1(n) ≤c3. g1(n) for n ≥ n0\nf2(n) ≤c3g2(n) for n ≥ n0\nf1(n) + f2(n) ≤ c3.g1(n) + c3 g2(n) ) for n ≥ n0\nLet h(n) = max(g1(n), g2(n))\nf1(n) + f2(n) ≤ 2c3.h(n) = c. h(n) where c=2c3\nf1(n) + f2(n) ≤ c. h(n) = c. max(g1(n) , g2(n) ) Therefore, f1(n) + f2(n) = O( max(g1(n), \ng2(n))\n\n--- Page 29 ---\nAsymtotic Set Notation Order Theorem\n▪ Theorem: If f1(n)=O(g1(n)), f2(n)=O(g2(n)), f3(n)=O(g3(n)) .... ,\nfk(n)=O(gk(n)) then\nf1(n) +f2(n)+f3(n) .... +fk(n)=O(max(g1(n), g2(n), g3(n) ... , gk(n)))\nwhere max means fastest growing function\n▪ Example: Consider the summation f(n) consisting of basic functions :\n▪ f(n) = n +sqrt(n) + n1.5+lg n + n lgn + n2\n29\n\n--- Page 30 ---\nProperties\n▪ Transitivity\no f(n)=θ(g(n))&g(n)=θ(h(n))=>f(n)=θ(h(n))\no f(n)=O(g(n)) &g(n)=O(h(n))=f(n)=O(h(n))\no f(n)=Ω(g(n)) & g(n)=Ω(h(n))=f(n)=Ω(h(n))\n▪ Reflexivity\no f(n)= θ(f(n))\no f(n)=O(f(n))\no f(n) = Ω(f(n))\n▪ Symmetry\no f(n)=θ(g(n))iff g(n)=θ(f(n))\n▪ Complementarity\no f(n)=O(g(n)) iff g(n) =Ω(f(n))\n30"
+}

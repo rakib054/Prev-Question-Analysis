@@ -1,0 +1,382 @@
+{
+  "topic_id": 2,
+  "keyword": "#MinimumSpanningTree",
+  "topic_name": "Minimum Spanning Tree (Prim's, Kruskal's & Second-Best MST)",
+  "lecture_id": 1,
+  "lecture_title": "Shakhawat Sir's Lecture",
+  "source_reference": "Lecture 2 - MST.pdf",
+  "question_count": 16,
+  "questions": [
+    {
+      "id": "algo-2024-q2c",
+      "section": "A",
+      "qno": 2,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Consider the following undirected graph as a water line network connecting five neighborhoods: A, B, C, D, E. The city wants to design a backup plan in case the cheapest pipeline link is unavailable. Design the second-best network, explain your choice of edges and compute the total cost.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2024-q2c.png",
+          "alt": "Weighted undirected graph with 5 vertices: A, B, C, D, E. Undirected edges (u - v : weight): A - B (2), A - E (3), A - C (10), B - E (4), B - C (5), B - D (3), C - D (5), D - E (7).",
+          "text": "Weighted undirected graph with 5 vertices: A, B, C, D, E. Undirected edges (u - v : weight): A - B (2), A - E (3), A - C (10), B - E (4), B - C (5), B - D (3), C - D (5), D - E (7)."
+        }
+      ],
+      "keywords": [
+        "#MinimumSpanningTree"
+      ],
+      "type": "design",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2024-q3a",
+      "section": "A",
+      "qno": 3,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What is spanning tree? Use Prim's algorithm to determine the Minimum Cost Spanning Tree of the graph below.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2024-q3a.png",
+          "alt": "Weighted undirected graph with 7 vertices: a, b, c, d, e, f, g. Undirected edges (u - v : weight): f - a (11), f - e (2), a - b (4), a - e (12), a - g (8), b - g (10), b - c (21), b - d (9), e - g (14), e - d (6), g - d (5), c - d (7).",
+          "text": "Weighted undirected graph with 7 vertices: a, b, c, d, e, f, g. Undirected edges (u - v : weight): f - a (11), f - e (2), a - b (4), a - e (12), a - g (8), b - g (10), b - c (21), b - d (9), e - g (14), e - d (6), g - d (5), c - d (7)."
+        }
+      ],
+      "keywords": [
+        "#MinimumSpanningTree"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2023-q5b",
+      "section": "B",
+      "qno": 5,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "For the following graph, the bold edges form minimum spanning tree (MST). What can you tell about the range of values for X? If, X = 5, then use Kruskal's algorithm to compute the MST. Write down the edges of the MST in the order they are added using Kruskal's algorithm.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2023-q5b.png",
+          "alt": "Weighted undirected graph with 6 vertices: A, B, C, D, E, F. Bold edges forming the MST: A - B (1), B - E (3), B - C (5), A - F (6), E - D (x). Non-bold edges: A - C (10), C - D (9), D - F (20), E - F (7).",
+          "text": "Weighted undirected graph with 6 vertices: A, B, C, D, E, F. Bold edges forming the MST: A - B (1), B - E (3), B - C (5), A - F (6), E - D (x). Non-bold edges: A - C (10), C - D (9), D - F (20), E - F (7)."
+        }
+      ],
+      "keywords": [
+        "#MinimumSpanningTree"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2022-q4a",
+      "section": "A",
+      "qno": 4,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What is spanning tree? Consider the following undirected graph where the value of each edge represents the length of that edge. Apply Kruskal's algorithm.\n(i) What is the length of the shortest path between 0 and 7.\n(ii) What is the total length of the edges in a minimum spanning tree?",
+      "figures": [
+        {
+          "src": "images/algo/algo-2022-q4a.png",
+          "alt": "Weighted undirected graph with 8 vertices: 0, 1, 2, 3, 4, 5, 6, 7. Undirected edges (u - v : weight): 0 - 1 (2), 0 - 2 (1), 1 - 2 (2), 1 - 3 (2), 2 - 4 (8), 3 - 4 (3), 3 - 5 (5), 4 - 5 (4), 4 - 6 (2), 5 - 6 (3), 5 - 7 (6), 6 - 7 (3).",
+          "text": "Weighted undirected graph with 8 vertices: 0, 1, 2, 3, 4, 5, 6, 7. Undirected edges (u - v : weight): 0 - 1 (2), 0 - 2 (1), 1 - 2 (2), 1 - 3 (2), 2 - 4 (8), 3 - 4 (3), 3 - 5 (5), 4 - 5 (4), 4 - 6 (2), 5 - 6 (3), 5 - 7 (6), 6 - 7 (3)."
+        }
+      ],
+      "keywords": [
+        "#MinimumSpanningTree"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2021-q3c",
+      "section": "A",
+      "qno": 3,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Consider the following undirected graph where the value of each edge represents the length of that edge.\nApply Kruskal's algorithm. (i) What is the total length of the shortest path between A and D? (ii) What is the total length of the edges in a minimum spanning tree?",
+      "figures": [
+        {
+          "src": "images/algo/algo-2021-q3c.png",
+          "alt": "Weighted undirected graph with 5 vertices: A, B, C, D, E. Undirected edges (u - v : weight): A - B (1), A - C (7), A - D (10), A - E (5), B - C (3), C - D (4), D - E (2).",
+          "text": "Weighted undirected graph with 5 vertices: A, B, C, D, E. Undirected edges (u - v : weight): A - B (1), A - C (7), A - D (10), A - E (5), B - C (3), C - D (4), D - E (2)."
+        }
+      ],
+      "keywords": [
+        "#MinimumSpanningTree"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2020-q1b",
+      "section": "A",
+      "qno": 1,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Define minimum spanning tree. Apply Prim's algorithm on the graph shown in the following figure to determine minimum cost spanning tree.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2020-q1b.png",
+          "alt": "Weighted undirected graph with 6 vertices: 1, 2, 3, 4, 5, 6. Undirected edges (u - v : weight): 5 - 4 (9), 5 - 1 (4), 4 - 1 (1), 4 - 3 (5), 4 - 2 (3), 1 - 2 (2), 3 - 2 (3), 3 - 6 (8), 2 - 6 (7).",
+          "text": "Weighted undirected graph with 6 vertices: 1, 2, 3, 4, 5, 6. Undirected edges (u - v : weight): 5 - 4 (9), 5 - 1 (4), 4 - 1 (1), 4 - 3 (5), 4 - 2 (3), 1 - 2 (2), 3 - 2 (3), 3 - 6 (8), 2 - 6 (7)."
+        }
+      ],
+      "keywords": [
+        "#MinimumSpanningTree"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2020"
+    },
+    {
+      "id": "algo-2019-q1c",
+      "section": "A",
+      "qno": 1,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "\"Is the minimum spanning tree generated using both Kruskal's and Prim's unique\" Explain your answer if you say 'yes' or give a counter example if you say 'no'.",
+      "figures": [],
+      "keywords": [
+        "#MinimumSpanningTree"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2019-q2b",
+      "section": "A",
+      "qno": 2,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "What is Spanning Tree? Use Prim's algorithm to determine the Minimum Cost Spanning Tree of the graph below. What is the total cost of the tree?",
+      "figures": [
+        {
+          "src": "images/algo/algo-2019-q2b.png",
+          "alt": "Weighted undirected graph with 7 vertices: a, b, c, d, e, f, g. Undirected edges (u - v : weight): f - a (11), f - c (2), a - b (4), a - c (12), a - g (8), b - g (10), b - e (21), b - d (9), c - g (14), c - d (6), g - d (5), e - d (7).",
+          "text": "Weighted undirected graph with 7 vertices: a, b, c, d, e, f, g. Undirected edges (u - v : weight): f - a (11), f - c (2), a - b (4), a - c (12), a - g (8), b - g (10), b - e (21), b - d (9), c - g (14), c - d (6), g - d (5), e - d (7)."
+        }
+      ],
+      "keywords": [
+        "#MinimumSpanningTree"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2018-q4d",
+      "section": "A",
+      "qno": 4,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "\"Is the minimum spanning tree generated using Kruskal's and Prim's unique? Explain your answer with example.\"",
+      "figures": [],
+      "keywords": [
+        "#MinimumSpanningTree"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2018-q7a",
+      "section": "B",
+      "qno": 7,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "For the following graph the bold edges form a minimum spanning tree what can you tell about the range of values for X? If x = 5, then use Prim's algorithm starting at node A to compute the MST of the following graph. In particular write down the edges of the MST in the order in which Prim's algorithm adds them to the MST. Use the format (node1, node2) to denote an edge.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2018-q7a.png",
+          "alt": "Weighted undirected graph with 6 vertices: A, B, C, D, E, F. Bold edges forming the MST: A - B (1), B - E (3), B - C (5), A - F (6), E - D (x). Non-bold edges: A - C (10), C - D (9), D - F (20), E - F (7).",
+          "text": "Weighted undirected graph with 6 vertices: A, B, C, D, E, F. Bold edges forming the MST: A - B (1), B - E (3), B - C (5), A - F (6), E - D (x). Non-bold edges: A - C (10), C - D (9), D - F (20), E - F (7)."
+        }
+      ],
+      "keywords": [
+        "#MinimumSpanningTree"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2017-q6a",
+      "section": "B",
+      "qno": 6,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What is spanning tree? Consider the following undirected graph where the value of each edge represents the length of that edge in Fig. 6(a). Apply Prim's algorithm.\n(i) What is the length of the shortest path between A and D?\n(ii) What is the length of the edges in a minimum spanning tree?",
+      "figures": [
+        {
+          "src": "images/algo/algo-2017-q6a.png",
+          "alt": "Fig. 6(a): Weighted undirected graph with 7 vertices: A, B, C, D, E, F, G. Undirected edges (u - v : weight): A - B (3), A - E (2), B - C (7), B - E (5), C - D (4), C - F (2), C - G (3), D - G (1), E - F (1), F - G (9).",
+          "text": "Fig. 6(a): Weighted undirected graph with 7 vertices: A, B, C, D, E, F, G. Undirected edges (u - v : weight): A - B (3), A - E (2), B - C (7), B - E (5), C - D (4), C - F (2), C - G (3), D - G (1), E - F (1), F - G (9)."
+        }
+      ],
+      "keywords": [
+        "#MinimumSpanningTree"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2016-q6b",
+      "section": "B",
+      "qno": 6,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "What is spanning tree? Consider the following undirected graph where the value of each edge represents the length of that edge. Apply Prim's algorithm.\n(i) What is the length of the shortest path between 0 and 7?\n(ii) What is the total length of the edges in a minimum spanning tree?",
+      "figures": [
+        {
+          "src": "images/algo/algo-2016-q6b.png",
+          "alt": "Weighted undirected graph with 8 vertices: 0, 1, 2, 3, 4, 5, 6, 7. Undirected edges (u - v : weight): 0 - 1 (3), 0 - 2 (1), 1 - 2 (2), 1 - 3 (2), 2 - 4 (10), 3 - 4 (3), 3 - 5 (6), 4 - 5 (4), 4 - 6 (2), 5 - 6 (3), 5 - 7 (6), 6 - 7 (3).",
+          "text": "Weighted undirected graph with 8 vertices: 0, 1, 2, 3, 4, 5, 6, 7. Undirected edges (u - v : weight): 0 - 1 (3), 0 - 2 (1), 1 - 2 (2), 1 - 3 (2), 2 - 4 (10), 3 - 4 (3), 3 - 5 (6), 4 - 5 (4), 4 - 6 (2), 5 - 6 (3), 5 - 7 (6), 6 - 7 (3)."
+        }
+      ],
+      "keywords": [
+        "#MinimumSpanningTree"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2016-q8c",
+      "section": "B",
+      "qno": 8,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "State differences between Prim's and Kruskal's algorithm. Which one is better?",
+      "figures": [],
+      "keywords": [
+        "#MinimumSpanningTree"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2015-q4c",
+      "section": "A",
+      "qno": 4,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "State differences between Prim's and Kruskal's algorithm. Which one is better?",
+      "figures": [],
+      "keywords": [
+        "#MinimumSpanningTree"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    },
+    {
+      "id": "algo-2015-q5c",
+      "section": "B",
+      "qno": 5,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "\"Is the minimum spanning tree generated using both Kruskal's and Prim's Unique\"? Explain your answer if you say 'yes' or give a counter example if you say 'no'.",
+      "figures": [],
+      "keywords": [
+        "#MinimumSpanningTree"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    },
+    {
+      "id": "algo-2015-q8a",
+      "section": "B",
+      "qno": 8,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Consider the following undirected graph where the value of each edge represents the length of that edge:\nApply Prim's algorithm, (i) What is the total length of the shortest path between V_1 and V_7? (ii) What is the total length of the edges in a minimum spanning tree?",
+      "figures": [
+        {
+          "src": "images/algo/algo-2015-q8a.png",
+          "alt": "Weighted undirected graph with 7 vertices: V1, V2, V3, V4, V5, V6, V7. Undirected edges (u - v : weight): V1 - V3 (77), V1 - V2 (2), V1 - V4 (4), V2 - V3 (4), V2 - V4 (4), V2 - V6 (7), V3 - V6 (5), V3 - V7 (3), V4 - V5 (2), V5 - V6 (5), V6 - V7 (8), V4 - V7 (5).",
+          "text": "Weighted undirected graph with 7 vertices: V1, V2, V3, V4, V5, V6, V7. Undirected edges (u - v : weight): V1 - V3 (77), V1 - V2 (2), V1 - V4 (4), V2 - V3 (4), V2 - V4 (4), V2 - V6 (7), V3 - V6 (5), V3 - V7 (3), V4 - V5 (2), V5 - V6 (5), V6 - V7 (8), V4 - V7 (5)."
+        }
+      ],
+      "keywords": [
+        "#MinimumSpanningTree"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    }
+  ],
+  "reference_text_snippet": "--- Page 1 ---\nMinimum Spanning Trees (MST)\nMd. Sakhawat Hossain\n\n--- Page 2 ---\n2\nMinimum Spanning Trees\n• Spanning Tree\n– A tree (i.e., connected, acyclic graph) which contains \nall the vertices of the graph\n• Minimum Spanning Tree\n– Spanning tree with the minimum sum of weights\n• Spanning forest\n– If a graph is not connected, then there is a spanning \ntree for each connected component of the graph\na\nb c d\ne\ng g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\n\n--- Page 3 ---\n3\nApplications of MST\n– Find the least expensive way to connect a set of \ncities, terminals, computers, etc.\n\n--- Page 4 ---\n4\nExample\nProblem\n• A town has a set of houses \n and a set of roads\n• A road connects 2 and only \n 2 houses\n• A road connecting houses u and v has a repair \n      cost w(u, v)\nGoal: Repair enough (and no more) roads such \nthat:\n1. Everyone stays connected \n i.e., can reach every house from all other houses\n2.   Total repair cost is minimum\na\nb c d\ne\nh g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\n\n--- Page 5 ---\n5\nMinimum Spanning Trees\n• A connected, undirected graph:\n– Vertices = houses,       Edges = roads\n• A weight w(u, v) on each edge (u, v)  E\na\nb c d\ne\nh g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\nFind T  E such that:\n1. T connects all vertices\n2. w(T) = Σ(u,v)T w(u, v) is \n minimized\n\n--- Page 6 ---\n6\nProperties of Minimum Spanning Trees\n• Minimum spanning tree is not unique\n• MST has no cycles – see why:\n– We can take out an edge of a cycle, and still have \nthe  vertices connected while reducing the cost\n• # of edges in a MST:\n– |V| - 1\n\n--- Page 7 ---\n7\nGrowing a MST – Generic Approach\na\nb c d\ne\nh g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\n• Grow a set A of edges (initially \nempty)\n• Incrementally add edges to A \nsuch that they would belong \n    to a MST\n– An edge (u, v) is safe for A if and \nonly if A  {(u, v)} is also a subset \nof some MST\nIdea: add only “safe” edges\n\n--- Page 8 ---\n8\nGeneric MST algorithm\n1. A ←  \n2. while A is not a spanning tree\n3.          do find an edge (u, v) that is safe for A\n4.               A ← A  {(u, v)} \n5. return A\na\nb c d\ne\nh g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\n\n--- Page 9 ---\n9\nPrim’s Algorithm\n• The edges in set A always form a single tree\n• Starts from an arbitrary “root”: VA = {a}\n• At each step:\n– Find a light edge crossing (VA, V - VA)\n– Add this edge to A\n– Repeat until the tree spans all vertices\na\nb c d\ne\nh g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\n\n--- Page 10 ---\n10\nHow to Find Light Edges Quickly?\nUse a priority queue Q:\n• Contains vertices not yet \n included in the tree, i.e., (V – VA)\n– VA = {a}, Q = {b, c, d, e, f, g, h, i}\n• We associate a key with each vertex v:\n  key[v] = minimum weight of any edge (u, v)  \n     connecting v to VA\na\nb c d\ne\nh g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\nw1\nw2\nKey[a]=min(w1,w2)\na\n\n--- Page 11 ---\n11\nHow to Find Light Edges Quickly? \n(cont.)\n• After adding a new node to VA we update the weights of all \nthe nodes adjacent to it\n             e.g., after adding a to the tree, k[b]=4 and k[h]=8\n• Key of v is  if v is not adjacent to any vertices in VA\na\nb c d\ne\nh g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\n\n--- Page 12 ---\n12\nExample\n    0           \nQ = {a, b, c, d, e, f, g, h, i} \nVA = \nExtract-MIN(Q)  a\na\nb c d\ne\nh g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\na\nb c d\ne\nh g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\nkey [b] = 4  [b] = a\nkey [h] = 8  [h] = a\n     4       8  \nQ = {b, c, d, e, f, g, h, i}  VA = {a}\nExtract-MIN(Q)  b\n  \n \n  \n \n \n \n4\n8\n\n--- Page 13 ---\n13\n4 \n\n8  \n8\n\nExample\na\nb c d\ne\nh g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\nkey [c] = 8  [c] = b\nkey [h] = 8  [h] = a - unchanged\n     8      8  \nQ = {c, d, e, f, g, h, i}  VA = {a, b}\nExtract-MIN(Q)  c\na\nb c d\ne\nh g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\nkey [d] = 7  [d] = c\nkey [f] = 4  [f] = c\nkey [i] = 2   [i] = c\n     \n       7   4   8  2 \nQ = {d, e, f, g, h, i}  VA = {a, b, c}\nExtract-MIN(Q)  i\n\n\n4 \n\n8  \n8\n7\n4\n2\n\n--- Page 14 ---\n14\nExample\na\nb c d\ne\nh g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\nkey [h] = 7  [h] = i\nkey [g] = 6  [g] = i\n     7   4 6  8 \nQ = {d, e, f, g, h}  VA = {a, b, c, i}\nExtract-MIN(Q)  f\na\nb c d\ne\nh g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\nkey [g] = 2  [g] = f\nkey [d] = 7  [d] = c unchanged\nkey [e] = 10  [e] = f\n     7 10 2 8 \nQ = {d, e, g, h}  VA = {a, b, c, i, f}\nExtract-MIN(Q)  g\n4 7\n\n8  4\n8\n2\n7 6\n4 7\n\n7 6 4\n8\n2\n2\n10\n\n--- Page 15 ---\n15\nExample\na\nb c d\ne\nh g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\nkey [h] = 1  [h] = g\n        7 10 1  \nQ = {d, e, h}  VA = {a, b, c, i, f, g}\nExtract-MIN(Q)  h\na\nb c d\ne\nh g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\n7 10  \nQ = {d, e}  VA = {a, b, c, i, f, g, h}\nExtract-MIN(Q)  d\n4 7\n10\n7 2 4\n8\n2\n1\n4 7\n10\n1 2 4\n8\n2\n\n--- Page 16 ---\n16\nExample\na\nb c d\ne\nh g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\nkey [e] = 9   [e] = f\n        9   \nQ = {e}  VA = {a, b, c, i, f, g, h, d}\nExtract-MIN(Q)  e\nQ =   VA = {a, b, c, i, f, g, h, d, e}\n4 7\n10\n1 2 4\n8\n2 9\n\n--- Page 18 ---\n18\nPrim’s Algorithm \n• Prim’s algorithm is a “greedy” algorithm\n– Greedy algorithms find solutions based on a sequence \nof choices which are “locally” optimal at each step.\n• Nevertheless, Prim’s greedy strategy produces a \nglobally optimum solution!\n– See proof for generic approach (i.e., slides 12-15)\n\n--- Page 19 ---\n19\nA different instance of the\n generic approach\n• A is a forest containing connected \ncomponents\n– Initially, each component is a single \nvertex\n• Any safe edge merges two of \nthese components into one\n– Each component is a tree\nu\nv\nS\nV - S\nu\nv\ntree1\ntree2\n(instance 1)\n(instance 2)\n\n--- Page 20 ---\n20\nKruskal’s Algorithm\n• How is it different from Prim’s algorithm?\n– Prim’s algorithm grows one \n   tree all the time\n– Kruskal’s algorithm grows \n   multiple trees  (i.e., a forest) \n   at the same time.\n– Trees are merged together \n    using safe edges\n– Since an MST has exactly |V| - 1 \n   edges, after |V| - 1 merges, \n   we would have only one component\nu\nv\ntree1\ntree2\n\n--- Page 21 ---\n21\nWe would add\nedge (c, f)\na\nb c d\ne\nh g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\nKruskal’s Algorithm\n• Start with each vertex being its \nown component\n• Repeatedly merge two \ncomponents into one by \nchoosing the light edge that \nconnects them\n• Which components to consider \nat each iteration?\n– Scan the set of edges in \nmonotonically increasing order by \nweight\n\n--- Page 22 ---\n22\nExample\n1. Add (h, g)\n2. Add (c, i)\n3. Add (g, f)\n4. Add (a, b)\n5. Add (c, f)\n6. Ignore (i, g)\n7. Add (c, d)\n8. Ignore (i, h)\n9. Add (a, h)\n10.  Ignore (b, c)\n11.  Add (d, e)\n12.  Ignore (e, f)\n13. Ignore (b, h)\n14. Ignore (d, f)\na\nb c d\ne\nh g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\n1: (h, g)\n2: (c, i), (g, f)\n4: (a, b), (c, f)\n6: (i, g)\n7: (c, d), (i, h)\n8: (a, h), (b, c) \n9: (d, e)\n10: (e, f)\n11: (b, h)\n14: (d, f)\n{g, h}, {a}, {b}, {c}, {d}, {e}, {f}, {i}\n{g, h}, {c, i}, {a}, {b}, {d}, {e}, {f}\n{g, h, f}, {c, i}, {a}, {b}, {d}, {e}\n{g, h, f}, {c, i}, {a, b}, {d}, {e}\n{g, h, f, c, i}, {a, b}, {d}, {e}\n{g, h, f, c, i}, {a, b}, {d}, {e}\n{g, h, f, c, i, d}, {a, b}, {e}\n{g, h, f, c, i, d}, {a, b}, {e}\n{g, h, f, c, i, d, a, b}, {e}\n{g, h, f, c, i, d, a, b}, {e}\n{g, h, f, c, i, d, a, b, e}\n{g, h, f, c, i, d, a, b, e}\n{g, h, f, c, i, d, a, b, e}\n{g, h, f, c, i, d, a, b, e}\n{a}, {b}, {c}, {d}, {e}, {f}, {g}, {h}, {i}\n\n--- Page 23 ---\n23\nWe would add\nedge (c, f)\na\nb c d\ne\nh g f\ni\n4\n8 7\n8\n11\n1 2\n7\n2\n4 14\n9\n10\n6\nImplementation of Kruskal’s Algorithm\n• Uses a disjoint-set data \nstructure (see Chapter \n21) to determine whether \nan edge connects \nvertices in different \ncomponents\n\n--- Page 24 ---\n24\nOperations on Disjoint Data Sets\n• MAKE-SET(u) – creates a new set whose only \nmember is u\n• FIND-SET(u) – returns a representative element \nfrom the set that contains u\n– Any of the elements of the set that has a particular \nproperty\n– E.g.: Su = {r, s, t, u}, the property is that the element be \nthe first one alphabetically\n       FIND-SET(u) = r   FIND-SET(s) = r\n– FIND-SET has to return the same value for a given set\n\n--- Page 25 ---\n25\nOperations on Disjoint Data Sets\n• UNION(u, v) – unites the dynamic sets that \ncontain u and v, say Su and Sv\n– E.g.: Su =  {r, s, t, u},  Sv = {v, x, y} \n UNION (u, v) = {r, s, t, u, v, x, y}\n• Running time for FIND-SET and UNION \ndepends on implementation.\n• Can be shown to be α(n)=O(lgn) where α() is a \nvery slowly growing function (see Chapter 21)\n\n--- Page 26 ---\n26\n1. A ←  \n2. for each vertex v  V\n3.          do MAKE-SET(v)\n4. sort E into non-decreasing order by w\n5. for each (u, v) taken from the sorted list\n6.       do if FIND-SET(u)  FIND-SET(v)\n7.                then A ← A  {(u, v)} \n8.                        UNION(u, v)\n9. return A\nRunning time: O(V+ElgE+ElgV)=O(ElgE) – dependent on \nthe implementation of the disjoint-set data structure\nKRUSKAL(V, E, w)\nO(V)\nO(ElgE)\nO(E)\nO(lgV)"
+}

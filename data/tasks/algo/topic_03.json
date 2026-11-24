@@ -1,0 +1,352 @@
+{
+  "topic_id": 3,
+  "keyword": "#AnalysisOfAlgorithms",
+  "topic_name": "Analysis of Algorithms (Time/Space Complexity & Step Count)",
+  "lecture_id": 1,
+  "lecture_title": "Shakhawat Sir's Lecture",
+  "source_reference": "Lecture 3 - Analysis of Algorithm.pdf",
+  "question_count": 16,
+  "questions": [
+    {
+      "id": "algo-2024-q1a",
+      "section": "A",
+      "qno": 1,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What are the basic criteria that an algorithm must satisfy? Two sorting algorithms are used on two different computers to sort a large dataset. Bubble sort is executed on a computer C1 which can perform 10^10 instructions/second and Quick sort is executed on computer C2 which can perform 10^7 instructions/second. Assume, time complexities of the algorithms are — T_Bubble(n) = 4n^2, T_Quick(n) = 30n log_2 n and number of elements n = 2 × 10^7. Which algorithm finishes first? Justify your answer based on algorithm efficiency and hardware improvement.",
+      "figures": [],
+      "keywords": [
+        "#AnalysisOfAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2023-q2b",
+      "section": "A",
+      "qno": 2,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "The following algorithm multiplies two matrices a and b, where a is an m × n matrix and b is an n × p matrix. Under what conditions, it is profitable to interchange the two outermost for loops?",
+      "figures": [
+        {
+          "src": "",
+          "alt": "Code Segment:\nAlgorithm Mult(a, b, c, m, n, p) {\n for i := 1 to m do\n for j := 1 to p do {\n c[i,j] := 0;\n for k := 1 to n do\n c[i,j] := c[i,j] + a[i,k] * b[k,j];\n }\n}",
+          "text": "Code Segment:\nAlgorithm Mult(a, b, c, m, n, p) {\n for i := 1 to m do\n for j := 1 to p do {\n c[i,j] := 0;\n for k := 1 to n do\n c[i,j] := c[i,j] + a[i,k] * b[k,j];\n }\n}"
+        }
+      ],
+      "keywords": [
+        "#AnalysisOfAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2022-q1b",
+      "section": "A",
+      "qno": 1,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Design an efficient algorithm (in terms of asymptotic complexity in the worst case) to determine if two students in a class of n students have the same height. What is the complexity of your algorithm? Consider the following two cases:\n(i) The smallest measure is centimeter.\n(ii) There is no such limit (i.e., each measure is precise).",
+      "figures": [],
+      "keywords": [
+        "#AnalysisOfAlgorithms"
+      ],
+      "type": "design",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2022-q1c",
+      "section": "A",
+      "qno": 1,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "What is time complexity? How to calculate time complexity? What is the running time in Θ-notation (as a function of n) of the following code? Give an explanation.",
+      "figures": [
+        {
+          "src": "",
+          "alt": "Code Segment:\nfor x = 1 to n do\n begin\n y = x;\n while y > 1 do\n y = y/2;\n end",
+          "text": "Code Segment:\nfor x = 1 to n do\n begin\n y = x;\n while y > 1 do\n y = y/2;\n end"
+        }
+      ],
+      "keywords": [
+        "#AnalysisOfAlgorithms"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2022-q1d",
+      "section": "A",
+      "qno": 1,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "What are the differences between performance analysis and performance measurement of an algorithm?",
+      "figures": [],
+      "keywords": [
+        "#AnalysisOfAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2021-q1c",
+      "section": "A",
+      "qno": 1,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "What are the differences between performance analysis and performance measurement of an algorithm?",
+      "figures": [],
+      "keywords": [
+        "#AnalysisOfAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2021-q3a",
+      "section": "A",
+      "qno": 3,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Why is the order of an algorithm generally more important than the speed of the processor?",
+      "figures": [],
+      "keywords": [
+        "#AnalysisOfAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2021-q4d",
+      "section": "A",
+      "qno": 4,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "What is the running time in Θ notation (as function of n) of the following code? Give an explanation.",
+      "figures": [
+        {
+          "src": "",
+          "alt": "Code Segment:\nfor x = 1 to n do\n begin\n y = x;\n while y > 1 do\n y = y/2;\n end",
+          "text": "Code Segment:\nfor x = 1 to n do\n begin\n y = x;\n while y > 1 do\n y = y/2;\n end"
+        }
+      ],
+      "keywords": [
+        "#AnalysisOfAlgorithms"
+      ],
+      "type": "code",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2019-q1a",
+      "section": "A",
+      "qno": 1,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What are the differences between performance analysis and performance measurement of an algorithm.",
+      "figures": [],
+      "keywords": [
+        "#AnalysisOfAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2019-q5b",
+      "section": "B",
+      "qno": 5,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Define running time of an algorithm. Discuss some running time functions of an algorithm.",
+      "figures": [],
+      "keywords": [
+        "#AnalysisOfAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2019-q5c",
+      "section": "B",
+      "qno": 5,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Consider the code segments given in the following figure and calculate time frequency of each of the segments.",
+      "figures": [
+        {
+          "src": "",
+          "alt": "Code Segment:\n(i)\nfor(i=0; i<n; i++)\n{\n for(j=0; j<n; j=j*2)\n { stmnt; }\n}\n\n(ii)\np = 0;\nfor(i=1; i<n; i=i*2)\n { p++; }\nfor(j=1; j<p; j=j*2)\n { stmnt; }\n\n(iii)\ni = 1; k = 1;\nwhile (k < n) {\n stmnt;\n k = k + i;\n i++;\n}",
+          "text": "Code Segment:\n(i)\nfor(i=0; i<n; i++)\n{\n for(j=0; j<n; j=j*2)\n { stmnt; }\n}\n\n(ii)\np = 0;\nfor(i=1; i<n; i=i*2)\n { p++; }\nfor(j=1; j<p; j=j*2)\n { stmnt; }\n\n(iii)\ni = 1; k = 1;\nwhile (k < n) {\n stmnt;\n k = k + i;\n i++;\n}"
+        }
+      ],
+      "keywords": [
+        "#AnalysisOfAlgorithms"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2019-q8c",
+      "section": "B",
+      "qno": 8,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Discuss the basic paradigm to find space complexity of a recursive algorithm.",
+      "figures": [],
+      "keywords": [
+        "#AnalysisOfAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2018-q1b",
+      "section": "A",
+      "qno": 1,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Consider the code segment of addition of two matrices mentioned in the following figure.\nLet int takes 2 bytes in memory. Now, show the step counts of the above program with respect to space and time, where the unit of time is m sec.",
+      "figures": [
+        {
+          "src": "",
+          "alt": "Code Segment:\nint **matrix_sum(int m1[][3], int m2[][3]) {\n int i, j, **m3;\n m3 = malloc(sizeof(int*) * 3);\n for(i = 0; i < 3; i++)\n {\n for(j = 0; j < 3; j++)\n m3[i][j] = m1[i][j] + m2[i][j];\n }\n return m3;\n}",
+          "text": "Code Segment:\nint **matrix_sum(int m1[][3], int m2[][3]) {\n int i, j, **m3;\n m3 = malloc(sizeof(int*) * 3);\n for(i = 0; i < 3; i++)\n {\n for(j = 0; j < 3; j++)\n m3[i][j] = m1[i][j] + m2[i][j];\n }\n return m3;\n}"
+        }
+      ],
+      "keywords": [
+        "#AnalysisOfAlgorithms"
+      ],
+      "type": "code",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2017-q2c",
+      "section": "A",
+      "qno": 2,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "What are the differences between performance analysis and performance measurement of an algorithm?",
+      "figures": [],
+      "keywords": [
+        "#AnalysisOfAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2016-q4a",
+      "section": "A",
+      "qno": 4,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What are the differences between performance analysis and performance measurement of an algorithm?",
+      "figures": [],
+      "keywords": [
+        "#AnalysisOfAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2016-q4b",
+      "section": "A",
+      "qno": 4,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "What is the running time in Θ-notation (as a function of n) of the following code? Give an explanation.",
+      "figures": [
+        {
+          "src": "",
+          "alt": "Code Segment:\nfor x = 1 to n do\n begin\n y = x;\n while (y > 1) do\n y = y/2;\n end",
+          "text": "Code Segment:\nfor x = 1 to n do\n begin\n y = x;\n while (y > 1) do\n y = y/2;\n end"
+        }
+      ],
+      "keywords": [
+        "#AnalysisOfAlgorithms"
+      ],
+      "type": "code",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    }
+  ],
+  "reference_text_snippet": "--- Page 1 ---\nAnalysis of Algorithm\nMd. Sakhawat Hossain\nCSE 2201: Algorithm Analysis and Design\n\n--- Page 2 ---\nTopics\nTime Complexity Analysis\nAsymptotic Notations\nRecurrence Relations\nCSE 2201: ALGORITHM ANALYSIS AND DESIGN 2\n\n--- Page 3 ---\nTwo Analysis\nTime Complexity:\nSpace Complexity:\n3\nThe computational complexity that describes the amount \nof computer time it takes to run an algorithm.\nThe amount of memory space required to solve.\n\n--- Page 4 ---\nWhat is Running Time? (1)\n4\nHow to analyze the running time of an algorithm?\n⮚ We cannot compare the running time of an algorithm on a \nmachine with the running time of another algorithm on \nanother machine.\n⮚ So, we have to measure the running time of every algorithm \non a specific machine, which is impossible.\n⮚ Hence, we count the number of instructions used by the \nalgorithm.\n\n--- Page 5 ---\nWhat is Running Time? (2)\n5\n⮚ The running time of an algorithm grows with the input size.\n⮚ Sorting 10 keys is faster than sorting 1000 keys\n⮚ Input size: depends on the problem being studied. \n⮚ Sorting: Number of items in the input\n⮚ Multiplication: Number of bits\n⮚ Graph: Number of vertices and edges\n⮚ The time also depends on the input itself.\n⮚ Best\n⮚ Average and \n⮚ Worst case So the running time of an algorithm is described as a                  \nfunction of input size n, for example, T(n).\n\n--- Page 6 ---\nKinds of Analysis\n6\n⮚ Worst-case\n⮚ T(n)=max time on any input of size n\n⮚ Average-case\n⮚ T(n)=expected time over all input of size n\n⮚ How do we know the probability of every particular input is? \nMake assumption of statistical distribution of inputs (what is the \ncommon assumption? )\n⮚ Best-Case \n⮚ Some slow algorithms work well on some input, cheating.\n\n--- Page 7 ---\nInsertion Sort Scenario\n7Introduction to Algorithm, Cormen page 18\n\n--- Page 8 ---\nInsertion Sort Algorithm\n8Introduction to Algorithm, Cormen page 27 \nn\nn-1\nn-1\nn-1\nn-1\n\n--- Page 9 ---\n9\n1  ………………… j-1        j     …..\n1  ………………… j-1         j\n1 2 3 6 8\n1  ………………… j-1         j\n1 2 3 6 4\n1  …………………  j-1         j\n1 2 3 6 0\nCase 1:\nCase 2:\nCase 3:\nComp = 1\nSwaps = 0\nComp = 2\nSwaps = 1\nComp = 4\nSwap = 4\n\n--- Page 10 ---\n10\n1  ………………… j-1         j     …..\n1  ………………… j-1        j\n1 2 3 6 8\n1  ………………… j-1         j\n1 2 3 6 4\n1  …………………  j-1         j\n1 2 3 6 0\nCase 1:\nCase 2:\nCase 3:\nComp = 1\nSwaps = 0\nComp = 2\nSwaps = 1\nComp = 4\nSwap = 4\nFor a given j,\nMin comp = 1 & Min Swap = 0\nMax Comp = j-1 &\nMax Swap = j-1\n\n--- Page 11 ---\n11\nComparison i=2 i=3 i=4 ……….. i=n No. of times \nexecuted\nMin 1 1 1 1 n-1\nMax 1 2 3 n-1\nSwaps i=2 i=3 i=4 ……….. i=n No. of times \nexecuted\nMin 0 0 0 0 0\nMax 1 2 3 n-1\n\n--- Page 12 ---\nInsertion Sort Algorithm\n12Introduction to Algorithm, Cormen page 27 \nn\nn-1\nn-1\nn-1\nn-1\n\n--- Page 13 ---\nInsertion Sort Algorithm\n13Introduction to Algorithm, Cormen page 28 \nT(n) = The sum of product of cost and times of each line\n\n--- Page 14 ---\nRunning time of Insertion Sort \n14Introduction to Algorithm, Cormen page 28 \nT(n) = The sum of product of cost and times of each line\ntj: The number of times the while loop test is executed for 𝑗.\nNote that: for, while loop test is executed one time more than the loop body.\n\n--- Page 15 ---\nRunning time of Insertion Sort \n15Introduction to Algorithm, Cormen page 28\n\n--- Page 16 ---\nInsertion Sort Time Complexity (Best Case)\n16Introduction to Algorithm, Cormen page 30\n\n--- Page 17 ---\nInsertion Sort Time Complexity (Worst Case)\n17Introduction to Algorithm, Cormen page 30\n\n--- Page 18 ---\nInsertion Sort Time Complexity (Worst Case)\n18Introduction to Algorithm, Cormen page 30\n\n--- Page 19 ---\nDivide and Conquer\n19\n⮚A problem solving approach / technique / strategy / paradigm\n⮚Recursive in nature\n⮚Involves three steps:\n❖ Divide the problem into a number of subproblems.\n❖ Conquer the subproblems by solving them recursively.\nBase Case: If the subproblem sizes are small enough, just solve them.\n❖ Combine the solutions to the subproblem into the solution for the original problem\n\n--- Page 20 ---\nRunning Time: Divide and Conquer\n20\n\n--- Page 21 ---\nMerge Sort Scenario 1\n21\n6 5 3 1 8 7 2 4\n6 5 3 1 8 7 2 4\n6 5 8 7\n6\n3 1 2 4\n5 3 1 8 7 2 4\n\n--- Page 22 ---\nMerge Sort Scenario 2\n22\n1 2 3 4 5 6 7 8\n1 3 5 6 2 4 7 8\n5 6 7 8\n6\n1 3 2 4\n5 3 1 8 7 2 4\n\n--- Page 23 ---\nMerge Sort Algorithm\n23\nIntroduction to Algorithm, Cormen page 35-43\n\n--- Page 24 ---\nMerge Sort Scenario\n24\n6 5 3 1 8 7 2 4\n6 5 3 1 8 7 2 4\n6 5 8 7\n6\n3 1 2 4\n5 3 1 8 7 2 4\nT(n) \n2 T(n/2) \n4 T(n/4) \n8 T(n/8)\n\n--- Page 25 ---\nMerge Sort Scenario\n▪ T(n) = T(n/2) + T(n/2) + T(merge) + T(divide)\n▪ T(n/2) =  T(n/4) + T(n/4) + T(merge) + T(divide)\n▪ T(n/4) = T(n/8) + T(n/8) + T(merge) + T(divide)\n25\nO(1) \nT(n/2) \nO(n) \nO(1) \nT(n/2)\n\n--- Page 26 ---\nMerge Scenario\n26\n1 2 3 4 5 6 7 8\n1 3 5 6 2 4 7 8\n5 6 7 8\n6\n1 3 2 4\n5 3 1 8 7 2 4\n\n--- Page 27 ---\nMerge Scenario\n27\nConstant Time\nn/2 \nConstant Time\nL \nn\nR n/2n/2\nn\nO(n)\n\n--- Page 28 ---\nMerge Sort Scenario\n▪ T(n) = T(n/2) + T(n/2) + T(merge) + T(divide)\nT(n) = 2 * T(n/2) + O(n) + O(1)\nT(n) = 2 * T(n/2) + O(n) \nThe divide step just computes the middle of the subarray, which takes constant time. \n28\nRecurrence Equation\n\n--- Page 29 ---\nMerge Sort Scenario\n▪ T(n) = T(n/2) + T(n/2) + T(merge) + T(divide)\nT(n) = 2 * T(n/2) + O(n) + O(1)\nT(n) = 2 * T(n/2) + O(n) \nWhere the constant c represents the time required to solve problems of size 1 as well as the time per \narray element of the divide and combine steps.\n29\n\n--- Page 30 ---\nMerge Sort Scenario n=8\n30\n6 5 3 1 8 7 2 4\n6 5 3 1 8 7 2 4\n6 5 8 7\n6\n3 1 2 4\n5 3 1 8 7 2 4\nT(n) \n2 T(n/2) \n4 T(n/4) \n8 T(n/8)\n\n--- Page 31 ---\nRecursion Tree\n31\nT(n) \nO(n) \nT(n/2) T(n/2) + +\nT(n/4) T(n/4)T(n/4) T(n/4)\nT(n/8) T(n/8) T(n/8) T(n/8) T(n/8) T(n/8) T(n/8) T(n/8)\nO(n/2)+  +O(n/2)\n+O(n/4) +O(n/4) +O(n/4)+O(n/4)\n\n--- Page 32 ---\nRecursion Tree\n32\n\n--- Page 33 ---\nRunning Time at each stage\n33\nc.(n) \nc . nc.(n/2) c.(n/2) \nc.(n/4) c.(n/4)c.(n/4) c.(n/4)\nc.(n/8) c.(n/8) c.(n/8) c.(n/8) c.(n/8) c.(n/8) c.(n/8) c.(n/8)\nc.(n/2) + c.(n/2) = c . n simplified\nc.(n/4) + c.(n/4) + c.(n/4) + \nc.(n/4) = c . n simplified\n3 . c . n\n\n--- Page 34 ---\nRunning Time at each stage\n34\nc.(n) \nc . nc.(n/2) c.(n/2) \nc.(n/4) c.(n/4)c.(n/4) c.(n/4)\nc.(n/8) c.(n/8) c.(n/8) c.(n/8) c.(n/8) c.(n/8) c.(n/8) c.(n/8)\nc.(n/2) + c.(n/2) = c . n simplified\nc.(n/4) + c.(n/4) + c.(n/4) + \nc.(n/4) = c . n simplified\n3 . c . n\nlog2n\nlog2n . c. n\n\n--- Page 35 ---\nRunning Time at each stage\n35\n\n--- Page 36 ---\nMerge Sort Complexity\nTime Complexity = O(n log2n) both Best & Worst Case\nSpace Complexity = O(n)\n36\nInsertion Sort Time Complexity:\nBest case: O(n)\nWorst Case: O(n2)\nSpace Complexity O(1)\n\n--- Page 37 ---\nReferences\n• Introduction to Algorithm, 4th ed, Leiserson, Charles Eric, Ronald L. Rivest, Thomas H. \nCormen, and Clifford Stein. Chapter 2\nCSE 2201: ALGORITHM ANALYSIS AND DESIGN 37"
+}

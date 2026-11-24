@@ -1,0 +1,468 @@
+{
+  "topic_id": 15,
+  "keyword": "#Backtracking",
+  "topic_name": "Backtracking (N-Queens, Sum of Subsets & m-Coloring)",
+  "lecture_id": 2,
+  "lecture_title": "Nihal Sir's Lecture",
+  "source_reference": "Algorithm Notes Nihal Sir (Soft Copy with Figures).pdf — Ch. 4",
+  "question_count": 24,
+  "questions": [
+    {
+      "id": "algo-2024-q6b",
+      "section": "B",
+      "qno": 6,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Write the implicit and explicit constraints of the N-Queen Problem. Write a pseudocode to determine the no. of ways to place (n − 3) queen on an n × n chessboard such that no two queens attack each other.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2023-q6b",
+      "section": "B",
+      "qno": 6,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Write the implicit and explicit constraints of the N-Queen problem. Write a pseudo-code to determine the number of ways to place (n − 3) queens on an n × n chessboard such that no two queens attack each other.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "code",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2022-q2b",
+      "section": "A",
+      "qno": 2,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Consider a sum of subset problem with 6 items (n = 6) and sum(m) = 30. The items are w[1:6] = {5, 10, 12, 13, 15, 18}. Now draw a state space tree for the above problem using backtracking approach.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2022-q2d",
+      "section": "A",
+      "qno": 2,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "Derive the relationship between backtracking technique and recursive technique.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2022-q3b",
+      "section": "A",
+      "qno": 3,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Derive the explicit and implicit constraints for Sum of Subset problem. Apply these constraints and then write down the backtracking algorithm to solve it.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2022-q4c",
+      "section": "A",
+      "qno": 4,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "How can you test whether two queens are in the same diagonal or not? Apply backtracking method to solve 4-queen problem.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2021-q2a",
+      "section": "A",
+      "qno": 2,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Consider a sum of subset problem with six items (n = 6) and sum(m) = 30. The items are w[1:6] = {5, 10, 12, 13, 15, 18}. Now draw a state space tree for the above problem using backtracking approach.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2021-q2b",
+      "section": "A",
+      "qno": 2,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Explain how the solution space is reduced from N^N to N! in N-Queen problem.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2021-q3d",
+      "section": "A",
+      "qno": 3,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "What do you mean by backtracking? Write down the recursive backtracking algorithm to solve N-Queen problem.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2020-q2b",
+      "section": "A",
+      "qno": 2,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "What are the implicit and explicit constraints for N-Queen problem? Applying these constraints, write a recursive backtracking algorithm to solve N-Queen problem.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2020"
+    },
+    {
+      "id": "algo-2020-q3b",
+      "section": "A",
+      "qno": 3,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Let w = {6, 7, 11, 12, 15, 19, 20} and m = 36. Find all possible subsets of w that sum to m. Draw the portion of state space tree that is generated.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2020"
+    },
+    {
+      "id": "algo-2019-q3a",
+      "section": "A",
+      "qno": 3,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Define Implicit and Explicit constraints. Write Implicit and Explicit constraints for n-queens and Sum of Subset problems.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2019-q3c",
+      "section": "A",
+      "qno": 3,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Apply backtracking technique to solve the following instance of Subset Sum problem: S = {1, 3, 4, 5, 8} and d = 16.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2019-q4a",
+      "section": "A",
+      "qno": 4,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Draw the State-space tree for 4-queen problem. How is the solution reduced from 4^4 to optimal solution?",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2018-q2c",
+      "section": "A",
+      "qno": 2,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "What is constraint? How the constraints are useful in Backtracking method? Show the constraints of N-Queen Problem and applying these constraints write a recursive backtracking algorithm to solve N-Queen problem.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2017-q2b",
+      "section": "A",
+      "qno": 2,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Write pseudo code for a backtracking algorithm to solve m coloring problem.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "code",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2017-q3b",
+      "section": "A",
+      "qno": 3,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Consider a sum of subset problem with six items (n = 6) and sum(m) = 30. The items are w[1:6] = {5, 10, 12, 13, 15, 18}. Now draw a state space tree for the above problem using backtracking approach.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2017-q3c",
+      "section": "A",
+      "qno": 3,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Explain how the solution space is reduced from N^N to N! in N-Queen problem.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2016-q2a",
+      "section": "A",
+      "qno": 2,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What are Implicit and Explicit constraints? Write Implicit and Explicit constraints for n-queens and sum of subset problems.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2016-q3b",
+      "section": "A",
+      "qno": 3,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Apply backtracking technique to solve the following instance of subset sum problem: S = {1, 4, 5, 6, 8} and d = 18.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2016-q3d",
+      "section": "A",
+      "qno": 3,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "Draw the state space tree for 4-queen problem. How is the solution reduced from 4^4 to optimal solution? Explain.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2015-q4d",
+      "section": "A",
+      "qno": 4,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "Explain how the solution space is reduced from N^N to N! in N-Queen problem.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    },
+    {
+      "id": "algo-2015-q6c",
+      "section": "B",
+      "qno": 6,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Define Implicit and Explicit constraints? Write Implicit and Explicit constraints for n-queen and Sum of Sub Set problems.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    },
+    {
+      "id": "algo-2015-q8c",
+      "section": "B",
+      "qno": 8,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Apply backtracking technique to solve the following instance of sum of subset problem: S = {1, 3, 4, 5, 8} and d = 16.",
+      "figures": [],
+      "keywords": [
+        "#Backtracking"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    }
+  ],
+  "reference_text_snippet": "--- Page 33 ---\nBacktracking, Branch & Bound and Flow Algorithms:\nStudy Notes (Pages 30–46)\nNov 13, 2026 · @Rakib\nBacktracking: try smartly, stop early\nBacktracking builds a solution step by step and abandons a partial solution as soon as it is clear\nthat it cannot lead to a valid complete solution. It explores the solution space systematically and\napplies constraints early, so unnecessary work is avoided.\nBrute force is the straightforward alternative: every possible solution is generated and checked,\nwith no pruning to remove invalid options early.\nBrute force Backtracking\nTries all possible solutions A useless path is not explored\nNo pruning Prunes invalid paths early\nUsually very slow More efficient than brute force\nConstraints are checked at the end Constraints are checked at each step\nIterative or recursive Mostly recursive\nExample: password cracking Example: N-Queens, Sudoku\nIn one line: brute force = try everything; backtracking = try smartly and stop when a path is\nwrong.\nHow the two searches differ\nTake a solution vector X = (x₁, …, xₖ, …, xₙ) in which every xᵢ can take the values 1 to 6.\nBrute force: all the loops run down to the last level, and only then is the condition checked. If\nit fails, the earlier work is wasted, and every path gets explored.\nBacktracking: a condition is tested at every stage (P₁, P₂, …). If it holds, the search goes\ndeeper. If not, that path is dropped immediately. Dropping a path like this is called pruning.\nThe idea behind it is that once a partial choice fails, nothing built on top of it can succeed:\n\n--- Page 34 ---\nPage 2 of 14\nfull search tree vs backtracking tree · same shape, failed branches cut\nBoth trees have the same shape; backtracking drops each failed subtree without visiting it.\nKey terms of backtracking\nThe solution space holds every solution vector that can be written down; the constraints decide\nwhich of them are real answers.\nTerm Meaning\nSolution\nspace\nThe set of all possible candidate solutions (valid and invalid) that can be\ngenerated for a problem.\nExplicit\nconstraints\nRules that define the structure and domain of the candidate solutions.\nCandidate\nsolution\nA solution vector obtained under the explicit constraints.\nImplicit\nconstraints\nRules that define the validity condition of candidate solutions.\nCriterion\nfunction\nMeasures the quality or validity of a solution; it defines what makes a solution\nacceptable or optimal.\nBounding\nfunction\nEstimates the best solution reachable from a partial solution. If the bound shows\nthat the current path cannot give a better or valid solution, that branch is\ndropped.\nPruning Eliminating parts of the search space that cannot lead to a valid or optimal\nsolution.\nFrom vectors to answers:\n\n--- Page 35 ---\nPage 3 of 14\n The solution space is every possible solution vector (x₁, x₂, x₃, …, xₘ).\n The explicit constraints pick out the vectors that are candidate solutions.\n Candidates that also satisfy the implicit constraints (the criterion function) are the actual\nsolutions.\nsolution space ⊃  candidate solutions ⊃  actual solutions\nEach ring is a filter: explicit constraints give the candidates, implicit constraints give the real\nsolutions.\nProblem formulation: Sudoku and N-Queens\nBoth are backtracking problems. Each is defined by explicit constraints (what a candidate looks\nlike) and implicit constraints (when a candidate is valid).\nSudoku is a constraint-satisfaction problem: a 9×9 grid must be filled with the digits 1 to 9 so\nthat each number appears exactly once in every row, every column and every 3×3 subgrid.\nN-Queens is a classical backtracking problem: n queens are placed on an n×n chessboard so\nthat no two queens attack each other. The usual way to solve it is to place one queen in each\nrow and choose a suitable column for every row using backtracking.\nSudoku N-Queens\nExplicit constraints\n(allowed values and\nstructure)\nGrid size 9×9; allowed digits are\n1 to 9; one digit per cell; pre-\nfilled cells can't be changed\nBoard size N×N; exactly one queen\nin each row; every queen inside the\nboard, 1 ≤ row, column ≤ N\nImplicit constraints\n(valid combinations)\nNo repeated digit in any row;\nnone in any column; none in any\n3×3 subgrid\nNo two queens in the same column;\nnone on the same main diagonal;\nnone on the same anti-diagonal\nThe implicit constraints are what cause pruning during backtracking.\n\n--- Page 36 ---\nPage 4 of 14\nWhy pruning makes N-Queens cheap\nPruning cuts the N-Queens search from O(nⁿ) down to O(n!), because queens that clash are\nnever placed side by side.\nBrute force. Each row has n choices and the constraints are ignored. That amounts to choosing\nany n squares from the n×n board. All these possibilities are generated and checked, which gives\na very high running time, O(nⁿ).\nBacktracking. One queen is placed per row.\nThe criterion function checks whether a partial placement satisfies the implicit constraints. If\none is violated, the placement is invalid.\nThe bounding function decides whether a partial solution can still be extended to a complete\none. If a queen lands in an already used column or on a conflicting diagonal, the bound fails\nand the whole branch is pruned.\nBecause each column can be used only once, the number of placements shrinks row by row: n\nchoices for row 1, n−1 for row 2, n−2 for row 3, and so on down to 1 choice for row n.\nExample: 4-Queens\nA 4×4 board and four queens Q₁, Q₂, Q₃, Q₄ are given. Ignoring the rules, four queens can go on\n16 squares in ¹⁶C₄ = 1820 ways. With backtracking the bounding function is simple: no two\nqueens in the same row, column or diagonal. The moment one of these breaks, that branch is\npruned.\nIn the state space tree, level k stands for xₖ, the column chosen for the queen of row k. The tree\nis built by DFS. For example, with Q₁ in column 1, placing Q₂ in column 2 puts both on one\ndiagonal, so the whole subtree below that choice is cut.\nThe search finds exactly two solutions, written as (x₁, x₂, x₃, x₄):\n(2, 4, 1, 3)\n(3, 1, 4, 2), the mirror image of the first\n\n--- Page 37 ---\nPage 5 of 14\n4-Queens boards · one pruned branch, two solutions\nThe left board shows why a branch dies; the other two are the only complete placements,\nreflections of each other.\nSum of Subsets\nGiven a set of positive integers and a target sum S, the goal is to find all subsets whose elements\nadd up exactly to S. In the formulas below the target is written m.\nExplicit constraints Implicit constraints (used for pruning)\nA set of n positive integers is\ngiven\nThe partial sum must not exceed S\nEach element can be chosen at\nmost once\nEven after adding all remaining elements, the sum must still\nbe able to reach S\nThe target sum S is fixed\nThe index must lie within 1 ≤ i ≤ n\nPruning rule\nLet wᵢ be the weights and xᵢ ∈  {0, 1} say whether wᵢ is chosen. At level k the partial sum is s =\nw₁x₁ + … + wₖ₋₁xₖ₋₁ and r is the total weight still available, wₖ + … + wₙ. A branch survives only if\nboth parts of the bounding function hold:\nThe first part stops sums that are already too big; the second stops sums that can no longer\ngrow to m. Written as a recursive procedure SoS(s, k, r):"
+}

@@ -1,0 +1,145 @@
+{
+  "topic_id": 9,
+  "keyword": "#NP_CompleteProblems",
+  "topic_name": "NP-Complete Problems (SAT, 3-CNF-SAT, Clique, Vertex Cover & Reductions)",
+  "lecture_id": 1,
+  "lecture_title": "Shakhawat Sir's Lecture",
+  "source_reference": "Lecture 9 - NP Complete Problems.pdf",
+  "question_count": 7,
+  "questions": [
+    {
+      "id": "algo-2024-q2b",
+      "section": "A",
+      "qno": 2,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Given an undirected graph G and an integer K, explain why the Clique problem belongs to the NP-complete problem class by examining its verification process and its relationship with other known NP-complete problems.",
+      "figures": [],
+      "keywords": [
+        "#NP_CompleteProblems"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2022-q8c",
+      "section": "B",
+      "qno": 8,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Consider F = (x_1 ∨ x_2 ∨ x_3) ∧ (x̄_1 ∨ x̄_2 ∨ x̄_3), be a propositional formula in conjunctive normal form (CNF). Prove that CNF-satisfiability (SAT) ∝ clique decision problem (CDP).",
+      "figures": [],
+      "keywords": [
+        "#NP_CompleteProblems"
+      ],
+      "type": "proof",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2021-q6c",
+      "section": "B",
+      "qno": 6,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Define CNF-SAT. Prove that CDP reduces to CNF-satisfiability by using the propositional formula F = (x_1 ∨ x̄_3) ∧ (x_1 ∨ x̄_2) ∧ (x_2 ∨ x̄_3). Also find the clique.",
+      "figures": [],
+      "keywords": [
+        "#NP_CompleteProblems"
+      ],
+      "type": "proof",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2021-q6d",
+      "section": "B",
+      "qno": 6,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "How can we show the relationship between SAT and exponential problem?",
+      "figures": [],
+      "keywords": [
+        "#NP_CompleteProblems"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2020-q5a",
+      "section": "B",
+      "qno": 5,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Prove that satisfiability of Boolean formulas in 3-CNF is NP-complete.",
+      "figures": [],
+      "keywords": [
+        "#NP_CompleteProblems"
+      ],
+      "type": "proof",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2020"
+    },
+    {
+      "id": "algo-2018-q4b",
+      "section": "A",
+      "qno": 4,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Define NP-hard and NP-complete problems? Prove that clique problem is NP-complete.",
+      "figures": [],
+      "keywords": [
+        "#NP_CompleteProblems"
+      ],
+      "type": "proof",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2016-q7d",
+      "section": "B",
+      "qno": 7,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "Define vertex cover problem with example.",
+      "figures": [],
+      "keywords": [
+        "#NP_CompleteProblems"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    }
+  ],
+  "reference_text_snippet": "--- Page 1 ---\nNP Complete Problems\n\n--- Page 2 ---\n2\nCriteria NP-Complete NP-Hard\nDefinition Problems that are both in NP and as \nhard as any problem in NP.\nProblems that are at least as hard as the \nhardest problems in NP but may not \nnecessarily be in NP.\nBelongs to NP \nClass\nYes, because NP-complete problems \nare verifiable in polynomial time by a \nnon-deterministic Turing machine.\nNot necessarily; NP-hard problems can be \noutside NP, meaning they might not even be \nverifiable in polynomial time.\nVerification Solutions can be verified in polynomial \ntime.\nSolutions are not guaranteed to be verifiable \nin polynomial time.\nExamples Traveling Salesman (Decision Version), \nKnapsack, 3-SAT\nHalting Problem, Traveling Salesman \n(Optimization Version)\nReduction\nAny NP problem can be reduced to any \nNP-complete problem in polynomial \ntime.\nAny NP problem can be reduced to an NP-\nhard problem, but not all NP-hard problems \ncan be reduced to an NP-complete problem.\nImplication\nIf a polynomial-time solution is found for \nany NP-complete problem, all NP \nproblems can be solved in polynomial \ntime.\nFinding a polynomial-time solution for an NP-\nhard problem does not imply a solution for all \nNP problems.\nUse Cases Used as benchmarks to test algorithms \nfor NP problems.\nCommonly found in real-world applications, \noften solved using approximation algorithms.\n\n--- Page 3 ---\nKey Aspects of NP Complete Problems\n3\n1.Decision Problems vs Optimization Problems-\n○ Most problems are optimization problems i.e\nShortest path finding\n○ Decision version of the problem \nCan we find a path of length ‘k’?\nDecision problems are easier than optimization problems\n\n--- Page 4 ---\nRelationship betn Decision and Optimization \nProblems\n4\nDecision problems are easier than optimization problems \nIf we prove a decision problem is NP-complete i.e, does not have an\nefficient solution), then optimization problem will be at least as hard.\n\n--- Page 5 ---\nSome \"Hard\" Problems\n5\n• Travelling Salesman Problem: Given a graph G, a cost C, and vertices \nv1 and vn in that graph, is there a path from v1 to vn which visits each \nvertex exactly once and has cost less than C?\n• Hamiltonian Path Problem: Given a graph G and vertices v1 and vn \nin that graph, is there a path from v1 to vn which visits each vertex \nexactly once?\n• 3-Coloring: Given a graph G, is there a coloring of the vertices with 3 \ncolors so that no two adjacent vertices have the same color?\n\n--- Page 6 ---\nSome \"Hard\" Problems\n6\n• Travelling Salesman Problem: Given a graph G, a cost C, and vertices \nv1 and vn in that graph, is there a path from v1 to vn which visits each \nvertex exactly once and has cost less than C?\n• Hamiltonian Path Problem: Given a graph G and vertices v1 and vn \nin that graph, is there a path from v1 to vn which visits each vertex \nexactly once?\n• 3-Coloring: Given a graph G, is there a coloring of the vertices with 3 \ncolors so that no two adjacent vertices have the same color?\n\n--- Page 7 ---\nSome \"Hard\" Problems\n7\n• Dominating Set: Given a graph G and an integer K is there a set S of \nK vertices in G such that every vertex of G is adjacent (or equals) a \nvertex in S?\n• Longest Simple Path: Given a weighted graph G and a distance D is \nthere a simple path from U1 to Un in G whose distance is greater than \nD?\n• Subgraph Isomorphism:  Given two graphs G and G', is G' a \nsubgraph of G?\n\n--- Page 8 ---\nSome \"Hard\" Problems\n8\n• Boolean Satisfiability: Given a Boolean expression is                   \nthere an assignment of true or false to the variables xi so that the \nexpression is true?\n• Subset Sum: Given a set of positive integers K = {k1, k2, ... , kn} and \nan integer M, is there a subset of K whose sum equals M?\n• Set Cover: Given a set U, a collection S1, S2, ... , Sn of subsets of U, \nand integer K, is there a subcollection of U of size K whose union is \nU?\n\n--- Page 9 ---\nSome \"Hard\" Problems\n9\n• Set Packing: Given a collection C of finite sets and an integer M, \ndoes C contain at least K mutually disjoint sets?\n• Quadratic Diophantine Equations: Given integers a, b, and c, are \nthere positive integers x and y such that ax2 + by = c?\n• Integer Programming: Given a set of linear inequalities of the form \nai,1x1 + ai,2x2 + . . . +ai,nxn ≤ bi, are there integers x1, x2, ... ,xn which \nsatisfy all these inequalities?\n\n--- Page 10 ---\nKey Aspects of NP Complete Problems\n10\n2.Reductions\nTo understand reductions, let us consider a decision problem A that we \nwant to solve in polynomial time.\nWe call this on INSTANCE of the problem.\nTo do this let us consider another decision Problem B that we know we can \nsolve in polynomial time-\nSteps → Transform instance of A to an instance of B in polynomial times\n→Answers are same. yes → yes\nno → no\n\n--- Page 11 ---\nLet us try to use reductions to show no polynomial time algorithm exists  for B\n1. Suppose we know that no polynomial-time solution exists for A\n2. Suppose there is a polynomial- time reduction from A to B\nWe will prove by contradiction, no polynomial time solution exist for B.\n3. The First NP-complete Problem\nTo perform reduction discussed above, we need 'A' → a known NP- complete Problem\nThis is thanks to Cook's Theorem that shows Boolean satisfiability is NP- complete\n11\nInstance 𝜷\nof B\nPoly-time \nreduction\npoly-time \nreduction\nInstance 𝞪\nof A\nYes\nNo\n\n--- Page 12 ---\nHow to prove NP- completeness\n12\n• Let L be the problem we want to show to NP- complete\n• Let L' be a well- known NP- complete Problem.\n• To show L is NP- complete-\n• 1. L∊NP\n• 2. L' ≤p L i.e, L' can be reduced in polynomial time to L\n• Remember both L,L’ are decision problems.\n\n--- Page 13 ---\nThe First NP-Complete Problem\n• Importance: The first NP-complete problem lets us categorize others by conversion\n• Example: Boolean Satisfiability Problem (SAT)\n• Given conditions for Boolean variables, assign values to make all conditions true.\n• k-SAT:\n• 2-SAT is solvable in polynomial time.\n• 3-SAT is NP-complete.\n• k-SAT for fixed k>=3 is NP-complete.\n\n--- Page 14 ---\nCook–Levin Theorem\n• Theorem: Cook and Levin proved that k-SAT is NP-complete, the first of its kind.\n• Impact: Laid the foundation for NP-complete problem classification.\n• Recognition: Cook received the Turing Award for this foundational work.\n\n--- Page 15 ---\nProving the CLIQUE problem is NP Complete\n15\n• To prove CLIQUE Decision Problem (CDP) is NP- complete , we \nwill take help 3-CNF-SAT, one of first problems shown to be NP-\ncomplete\n• 3-CNF-SAT:\n\n--- Page 16 ---\nProving the CLIQUE problem is NP Complete\n16\n• A clique is a subset V' of the vertices of graph G = (V, E) such that if\nu, v ∊ V', then (u, v) ∊ E.\nThe CLIQUE problem is an optimization problem of finding a clique of \nmaximum size in a graph\nDecision Version of CLIQUE problem: Does a CLIQUE of size k exist in a \ngraph?\n\n--- Page 17 ---\nProving the CLIQUE problem is NP Complete\n17\n• BRUTE FORCE ALGORITHM: List all k-subset of V. Then check each\nsubset to see if it is a clique. To check if a subset is a clique, one needs to \ncheck if an edge exists between each pair of vertices in that subset. This \nalgorithm is not polynomial time in nature.\n\n--- Page 18 ---\nProving the CLIQUE problem is NP Complete\n18\n• The CLIQUE Problem is NP-complete\nStep 1: CLIQUE ∊ NP\nIf we are given a certificate , we need to able to verify it in polynomial \ntime. Given a certificate , we can check if it Correct by verifying if for each \npair (u,v) in the certificate , there is an edge.\nStep 2: We need have to prove 3-CNF-SAT ≤ p CLIQUE\n\n--- Page 19 ---\nProving the CLIQUE problem is NP Complete\n19\nStep 2: We need have to prove 3-CNF-SAT ≤ p CLIQUE\nThe reduction algorithm begins with an instance of 3-CNE -SAT\nLet d= C,AC.A ... ACr be a boolean formula in 3- CNF with k clause.\nFor                                   are its three distinct Literals\nWe will construct a graph G such that 𝜙 is satisfiable if and only if G\nhas a clique of size k. if and only if implies we have to Show the \nreduction both ways\n\n--- Page 20 ---\nProving the CLIQUE problem is NP Complete\n20\nStep 1: Create Vertices: Create one vertex for each literal in each clause.\nStep 2: Add an edge between two vertices if:\n→ They come from different clauses (No edges within the same clause)\n→ They are not complementary (not 𝑥 and ¬𝑥)\nStep 3: Find a Clique of Size m\nStep 4: Corresponding Truth Assignment in the boolean expression\nHence, proof Formula is satisfiable and vice-versa\n\n--- Page 21 ---\n21\n\n--- Page 22 ---\nProving the CLIQUE problem is NP Complete\n22\n1. We must show this transformation from 𝜙 to G is a reduction\n● First suppose Ø has a satisfying assignment\n→ Each clause Cr contains at least one literal, ll\nr = 1\n→ Picking one \"true” litenal from each Clause yields a set V’ of k vertices. \nWe claim that V’ is a clique\n\n--- Page 23 ---\nProving the CLIQUE problem is NP Complete\n23\n2. Suppose G has a clique V'of size k, hence proof 𝜙 is satisfiable\n● No edges in G connect vertices in the same tuple, so V' contains exactly one\nvertex per tuple\n● we can assign l to each literal Li\nr such that Vi\nr ∊V. This is possible because G \ncontains no edges between a literal and its complement and so we can assign L i\nr = l \n● Each clause Cr is satisfied hence 𝜙 is satisfied\nThis completes the reduction as we have shown the transformation holds in both \ndirections."
+}

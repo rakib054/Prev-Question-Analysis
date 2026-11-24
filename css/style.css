@@ -1111,6 +1111,40 @@ main.wrap {
   margin: 0;
 }
 
+.fig-text-fallback {
+  background: var(--surface-alt, #f8f9fa);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent, #2563eb);
+  border-radius: 8px;
+  padding: 10px 14px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.fig-fallback-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent, #2563eb);
+  margin-bottom: 6px;
+}
+
+.fig-fallback-content {
+  margin: 0;
+  font-family: inherit;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: var(--ink, #1f2937);
+}
+
+.qfig.fig-text-only {
+  width: 100%;
+}
+
 .repeat {
   margin: 10px 0 0;
   font-size: .9rem;

@@ -1,0 +1,322 @@
+{
+  "topic_id": 20,
+  "keyword": "#ApproximationAndRandomized",
+  "topic_name": "Approximation Algorithms, Task/Job-Shop Scheduling & Randomized Algorithms",
+  "lecture_id": 2,
+  "lecture_title": "Nihal Sir's Lecture",
+  "source_reference": "Algorithm Notes Nihal Sir (Soft Copy with Figures).pdf — Approximation & Scheduling",
+  "question_count": 16,
+  "questions": [
+    {
+      "id": "algo-2024-q5c",
+      "section": "B",
+      "qno": 5,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Though Approximation algorithms and Monte Carlo algorithms produce near optimal results, their working principles are different — Explain.",
+      "figures": [],
+      "keywords": [
+        "#ApproximationAndRandomized"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2024-q7b",
+      "section": "B",
+      "qno": 7,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Prove that LPT based algorithm for Scheduling Independent Tasks problem is an ε-approximation problem.",
+      "figures": [],
+      "keywords": [
+        "#ApproximationAndRandomized"
+      ],
+      "type": "proof",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2023-q5c",
+      "section": "B",
+      "qno": 5,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Is Rabin-Karp algorithm a Las Vegas or Monte Carlo algorithm? Justify your answer with reasoning about its behavior and correctness.",
+      "figures": [],
+      "keywords": [
+        "#ApproximationAndRandomized"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2023-q6c",
+      "section": "B",
+      "qno": 6,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Why do we use approximation algorithms even though they may not always produce the exact answer? Explain the scenarios where approximation algorithms are beneficial.",
+      "figures": [],
+      "keywords": [
+        "#ApproximationAndRandomized"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2022-q7a",
+      "section": "B",
+      "qno": 7,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Define absolute and ε-approximation algorithms. Consider the following instance of a 0/1 knapsack problem: n = 2, (p_1, p_2) = (2, r), (w_1, w_2) = (1, r) and M = r. Can you find any absolute and ε-approximate algorithm of this problem where r > 1 and ε < 1.",
+      "figures": [],
+      "keywords": [
+        "#ApproximationAndRandomized"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2022-q8a",
+      "section": "B",
+      "qno": 8,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Develop a Gantt chart of the following jobs using job shop scheduling and answer the following questions:\nJob0 = [(0, 3), (1, 2), (2, 2)] & Due date = 5\nJob1 = [(0, 2), (2, 1), (1, 4)] & Due date = 7\nJob2 = [(1, 4), (2, 3)] & Due date = 4\nHere, each job has multiple tasks to complete. For Job0, there are 3 tasks. The first (0, 3) task must be processed on machine 0 in 3 units of time. The second (1, 2) task must be processed on machine 1 in 2 units of time and so on. Determine the followings:\n(i) Makespan. (ii) Total completion time. (iii) Total tardiness. (iv) The utilization of the machines.\n[N.B. Use the longest processing time (LPT) as the dispatching rule; for further tie-breaking apply any rule of your choice].",
+      "figures": [],
+      "keywords": [
+        "#ApproximationAndRandomized"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2021-q7a",
+      "section": "B",
+      "qno": 7,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Define approximation algorithm. Explain the different types of approximation algorithm with proper example.",
+      "figures": [],
+      "keywords": [
+        "#ApproximationAndRandomized"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2021-q7c",
+      "section": "B",
+      "qno": 7,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "\"First-fit finds a 2-OPT solution\" — Justify the statement.",
+      "figures": [],
+      "keywords": [
+        "#ApproximationAndRandomized"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2021-q8a",
+      "section": "B",
+      "qno": 8,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Define slack, makespan, utilization and tardiness.",
+      "figures": [],
+      "keywords": [
+        "#ApproximationAndRandomized"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2020-q5c",
+      "section": "B",
+      "qno": 5,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Briefly explain the necessity of approximation algorithm.",
+      "figures": [],
+      "keywords": [
+        "#ApproximationAndRandomized"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2020"
+    },
+    {
+      "id": "algo-2018-q4a",
+      "section": "A",
+      "qno": 4,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What do you mean by approximation algorithm? Why do we need approximation algorithm?",
+      "figures": [],
+      "keywords": [
+        "#ApproximationAndRandomized"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2018-q5c",
+      "section": "B",
+      "qno": 5,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "In scheduling independent tasks problem let the number of processor, m = 3, number of tasks n = 7, where (t_1, t_2, t_3, t_4, t_5, t_6, t_7) = (5, 2, 2, 4, 3, 5, 3). Schedule the tasks by Longest Processing Time (LPT) rule and then find the time difference between LPT scheduling and optimal scheduling.",
+      "figures": [],
+      "keywords": [
+        "#ApproximationAndRandomized"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2017-q3d",
+      "section": "A",
+      "qno": 3,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "What do you mean by approximation algorithm? Why do we need approximation algorithm?",
+      "figures": [],
+      "keywords": [
+        "#ApproximationAndRandomized"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2017-q5b",
+      "section": "B",
+      "qno": 5,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "In scheduling independent tasks problem, let the number of processor, m = 3, number of tasks n = 7, where (t_1, t_2, t_3, t_4, t_5, t_6, t_7) = (5, 2, 2, 4, 3, 5, 3). Schedule the tasks by Longest Processing Time (LPT) rule and then find the time difference between LPT scheduling and optimal scheduling.",
+      "figures": [],
+      "keywords": [
+        "#ApproximationAndRandomized"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2017-q7c",
+      "section": "B",
+      "qno": 7,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Explain bin packing problem. Provide an example. For a bin size, B = 10, pack the bins with the following weighted items.\nFollow: (i) First Fit (ii) Best Fit (iii) Next Fit",
+      "figures": [
+        {
+          "src": "",
+          "alt": "Table:\nItems | 7 | 2 | 5 | 1 | 9 | 4 | 3 | 6",
+          "text": "Table:\nItems | 7 | 2 | 5 | 1 | 9 | 4 | 3 | 6"
+        }
+      ],
+      "keywords": [
+        "#ApproximationAndRandomized"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2016-q5c",
+      "section": "B",
+      "qno": 5,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "In scheduling independent tasks problem, let the number of processor m = 3, number of tasks n = 7, where (t_1, t_2, t_3, t_4, t_5, t_6, t_7) = (5, 2, 2, 4, 3, 5, 3). Schedule the tasks by Longest Processing Time (LPT) rule and then find the time difference between LPT scheduling and optimal scheduling.",
+      "figures": [],
+      "keywords": [
+        "#ApproximationAndRandomized"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    }
+  ],
+  "reference_text_snippet": "--- Page 48 ---\nPage 2 of 16\nCut edge Weight\nb → d 4\nc → z 3\ne → z 6\nTotal 13 = max flow\nAfter the cut the graph falls into two parts: a, b, c, e on one side, and d → z on the other.\nParallel algorithms\nA parallel algorithm solves a problem by dividing it into multiple subproblems that run\nsimultaneously on multiple processors (or processing units), then combines the partial results\ninto the final solution.\nSequential sorting: the best time complexity on one processor is O(n log n).\nParallel sorting: with n processors the optimal complexity works out to the following, so it\nmust be efficient.\nParallel merge sort\nMerge sort was the divide and conquer example earlier; the same logic is reused here, except\nthat the work of each step is spread over several processors. The initial list is split into sublists,\nwhich are sorted at the same time on multiple CPU cores, so the sort finishes sooner and the\noverall time complexity drops.\n\n--- Page 49 ---\nPage 3 of 16\nredrawn from page 48 · 8-element example\nAn unsorted list of 8 elements starts on one processor, P0. P0 splits it into two halves and keeps\none while handing the other to P4. The splitting continues down to single elements; merging then\nruns back up the same tree until P0 outputs the final sorted list.\nProcess allocation (the right-hand tree on the page):\nLevel Sublists Processors used\n0 1 list of 8 P0\n1 2 lists of 4 P0, P4\n2 4 lists of 2 P0, P2, P4, P6\n3 8 single elements P0 to P7\nCase 1: fine-grained parallel merge sort\nConsider a PRAM with n processors sorting N data items, where n ≥ N. Example: 10 items and 12\nprocessors, so each processor holds at most one element. That is why it is called fine-grained.\nTake N = 8 items (3, 6, 12, 15, 17, 35, 42, 63). The tree splits N into N/2, N/4 and finally N/8 (one\nitem per processor). Going back up:\n\n--- Page 50 ---\nPage 4 of 16\nMerge step Processors working Result\n1 4, each on a group of two items four sorted lists of 2\n2 2, each merging two lists two sorted lists of 4\n3 1, merging the last two lists one sorted list of 8\nWith n processors it takes log n time to divide and log n time to merge, so the total is 2 log n, i.e.\nO(log n) time, and O(n) space.\nCase 2: scalable version of parallel merge sort\nFor large N there are not enough processors to give each item its own. Example: 4 processors\nand 8 data items means each processor holds 2 or 3 items, which is not fine-grained. The task\nmust therefore be divided according to the processors actually available (4000 processors are\nnot available).\nLevel Sublist size Number of sublists\n0 4000 1\n1 2000 2\n2 1000 4\n3 500 8 (each block is sorted directly)\nRandomized algorithms\nAn algorithm that uses random numbers to decide what to do next, anywhere in its logic, is a\nrandomized algorithm. Example: in randomized quick sort a random number picks the pivot\nelement. There are two types.\nLas Vegas Monte Carlo\nCorrectness Always terminates with the correct\nanswer\nHas a chance of producing an incorrect\nresult\nRunning\ntime\nExpected running time is not fixed Running time is fixed\n\n--- Page 51 ---\nPage 5 of 16\nLas Vegas Monte Carlo\nExample Randomized quick sort Karger's algorithm\nLas Vegas randomized quick sort\nIt works like ordinary quick sort, except for how the pivot is chosen.\nAlgorithm\n Choose a pivot uniformly at random from the array (from a random number generating\nfunction).\n Partition the array: elements ≤ pivot go to the left, elements > pivot go to the right.\n Recursively apply the same steps to the left and right subarrays.\n Stop when the subarray size is ≤ 1.\nWhy is it Las Vegas?\n The output is always correct.\n Randomness only influences performance, not correctness.\n The expected time complexity is O(n log n) for the best or average case; the worst case is\nO(n2), because each iteration compares (n − 1) elements, n times:\nExample. Sort 10, 7, 8, 9, 1, 5.\nChoose a pivot at random: 8.\nPartition result: [7, 1, 5] 8 [10, 9], with [7, 1, 5] the left subarray and [10, 9] the right subarray.\nA random pivot is chosen again in each subarray and partitioning continues until every\nsubarray holds a single element.\nFinal sorted array: [1, 5, 7, 8, 9, 10].\nKarger's algorithm (Monte Carlo)\nKarger's algorithm is a randomized (Monte Carlo) algorithm that finds the minimum cut of an\nundirected graph by repeatedly contracting randomly chosen edges until only two vertices\nremain.\nAlgorithm\n Start with the original undirected graph.\n Randomly select an edge and contract it (merge its two endpoints).\n Remove the self-loops created by the contraction.\n\n--- Page 52 ---\nPage 6 of 16\n Repeat steps 2–3 until only two vertices remain.\n The edges left between the two vertices represent a cut.\nTime complexity: O(n2).\nWorked example\nThe graph is G(V, E) with V = {a, b, c, d, e, f} and E = {(a,b), (a,d), (b,c), (b,d), (d,e), (c,e), (c,f),\n(e,f)}. The page's edge list repeats (c,e); the sketch shows the last edge as e–f, which is what is\nused here.\nredrawn from pages 51–52 · worked example\nStepCheck Random edge Vertices after contraction\n1 6 vertices > 2: yes (b, d) a, bd, c, e, f\n2 5 > 2: yes (e, f) a, bd, c, ef\n3 4 > 2: yes (a, bd) abd, c, ef\n4 3 > 2: yes (c, ef) abd, cef\n5 2 > 2: no stop and return the number of edges abd, cef\nThe two remaining vertices abd and cef are joined by 2 edges, so the minimum cut = 2.\nNote: contracting a single edge leaves one self-loop; contracting a double edge (like c–ef in step\n4) leaves two self-loops. Both are removed.\n\n--- Page 53 ---\nPage 7 of 16\nApproximation algorithms\nAn approximation algorithm for an optimization problem runs in polynomial time and produces a\nsolution whose value is guaranteed to be close to the optimal solution.\nProperties\n Runs in polynomial time.\n Used mainly for NP-hard optimization problems.\n Produces near-optimal solutions.\n Has a guaranteed approximation ratio.\n The quality of the solution can be mathematically bounded.\nA problem P is called NP-hard if every problem in NP can be reduced to P in polynomial time.\nIn the formulas below, F*(I) is the optimal solution and (I) the approximate solution for an\ninstance I.\nTypes\n1. k-absolute approximation algorithm. An approximation algorithm A is a k-absolute\napproximation algorithm if there is a constant k > 0 such that for every instance I the absolute\nerror is bounded by k:\n2. f(n)-approximation algorithm. A is an f(n)-approximation algorithm if for every instance I the\nrelative error is bounded by f(n), where n is the input size and f(n) is a function of n:\n3. ε-approximation algorithm. An f(n)-approximation algorithm is an ε-approximation algorithm\nif f(n) ≤ ε for some constant ε > 0, equivalently:\nApproximation schemes\nGeneral approximation scheme. A(ε) is an approximation scheme if, for every given ε > 0\nand problem instance I, A(ε) generates a feasible solution with relative error at most ε\n(assuming F*(I) > 0).\nF\n\n--- Page 54 ---\nPage 8 of 16\nPolynomial time approximation scheme (PTAS). An approximation scheme whose\ncomputing time, for every fixed ε > 0, is polynomial in the problem size: O(nk).\nFully polynomial time approximation scheme (FPTAS). An approximation scheme whose\ncomputing time is polynomial both in the problem size and in 1/ε, i.e. a function f(n, 1/ε).\nredrawn from pages 53–54 · scheme hierarchy\nIn a PTAS the exponent k can be 1, 2, 3, …, and ε (the error margin, i.e. the accuracy) can end up\nin it: keeping the error at 10% means ε = 0.1, and the running time becomes n10. In an FPTAS the\nrunning time must be polynomial in both n and 1/ε, and ε appears as n/ε: for 1% error n is\nmultiplied by 100 (n × 100), not raised to a power.\nPlanar graph coloring\nColoring a graph means giving each vertex a color so that adjacent vertices never share one:\nC(u) ≠ C(v) whenever (u, v) ∈  E. The minimum number of colors required is the chromatic\nnumber.\nNo vertices: 0 colors.\nOne vertex: 1 color.\nTwo vertices joined by an edge: 2 colors.\nExamples from the notes: a triangle needs a minimum of 3 colors; a square needs 2 (3 or 4 also\nwork); a square with one diagonal needs 3; a square with both diagonals needs 4; the five-point\nstar needs 3.\n\n--- Page 55 ---\nPage 9 of 16\nredrawn from page 54 · minimum colorings\nPlanar graphs\nA graph is planar if it can be drawn in the plane without edge crossings. The square, the triangle,\nthe square with one diagonal and the “house” shape are planar. A drawing with crossing edges\n(for example the square with both diagonals) is still planar if it can be redrawn without crossings,\nsuch as by moving one diagonal outside the square. The star and the crossed house on the page\nare redrawn this way, with no edge crossings left, so they are planar.\nBipartite graphs\nA bipartite graph has its vertices divided into two independent sets, U and V, such that every\nedge (u, v) joins a vertex of U to a vertex of V (u ∈  U, v ∈  V). No edge connects two vertices of\nthe same set.\nA bipartite graph needs only 2 colors. Deciding whether a given graph is bipartite takes O(V + E)\ntime.\nredrawn from page 55 · bipartite example\n\n--- Page 56 ---\nPage 10 of 16\nFour color theorem\nEvery planar graph is 4-colorable: at most four colors are required. Deciding whether a planar\ngraph is 3-colorable is NP-hard, so the algorithm settles for 4 in the hard case.\nAlgorithm Acolor(V, E)\nif V = 0 then return 0          // O(1)\nelse if E = 0 then return 1     // O(1)\nelse if G is bipartite then return 2   // O(V + E)\nelse return 4                   // O(1)\nThe total time is O(V + E). The possible exact answers are 0, 1, 2, 3, 4, but the algorithm never\nreturns 3, because 3-coloring is an NP-hard problem; it uses 4 instead.\nPerformance guarantee. With F* the optimal number of colors and  the number returned:\nCondition  (returned) F* (optimal) Absolute error\nNo vertices 0 0 0\nE = 0, e.g. a single vertex 1 1 0\nG is bipartite 2 2 0\nOther cases 4 3 or 4 1 or 0\nThe maximum difference is 1, so this is a 1-absolute approximation algorithm.\nAbsolute approximation of knapsack is NP-hard\nClaim. The 0/1 knapsack problem has no polynomial-time absolute approximation algorithm\nunless P = NP. The proof is by contradiction.\nLet F*(I) be the optimal profit of a knapsack instance I, and (I) the profit returned by an\nalgorithm.\nAssumption. There is a polynomial-time absolute approximation algorithm A such that, for some\nconstant K:\nStep 1: build a new instance. Form I′ from I by multiplying every profit by (K + 1). Then:\nF\nF\nF\n\n--- Page 57 ---\nPage 11 of 16\nStep 2: apply A to I′. By the absolute approximation guarantee:\nStep 3: compare. Both F*(I′) and (I′) are multiples of (K + 1). Two distinct multiples of (K + 1)\ndiffer by at least (K + 1), which is greater than K, so the inequality can hold only if:\nSo A computes the exact optimal solution (dividing by K + 1 gives the optimum of I). Then 0/1\nknapsack could be solved optimally in polynomial time, which contradicts the fact that 0/1\nknapsack is NP-hard.\nConclusion. The 0/1 knapsack problem does not have an absolute approximation algorithm\nunless P = NP.\nScheduling independent tasks (ε-approximation)\nThe scheduling independent tasks problem assigns a set of independent tasks to one or more\nmachines so as to optimize a given objective: here, minimizing the total completion time. The\nstart time is not a concern; the completion time is what counts.\nGiven tasks {T1, T2, …, Tn}, each task Ti has a processing time Pi. The tasks are independent and\nthere may be one machine or several.\nAlgorithm (longest processing time first)\n Sort the tasks by processing time, from largest to smallest.\n Give the largest task to the first machine, the next to the second machine, and so on.\n Once every machine has one task, give the next task to the machine with the smallest current\ntotal.\n If two machines have the same total, the next task goes to the upper one (the lower-\nnumbered machine).\nExample 1\nSeven independent tasks with processing times 1, 4, 5, 7, 8, 9, 10 on 2 processors, P1 and P2.\nSorted: 10, "
+}

@@ -1,0 +1,183 @@
+{
+  "topic_id": 1,
+  "keyword": "#IntroAndParadigms",
+  "topic_name": "Introduction to Algorithms and Algorithmic Paradigms",
+  "lecture_id": 1,
+  "lecture_title": "Shakhawat Sir's Lecture",
+  "source_reference": "Lecture 1 - Intro: Algorithmic Paradigms.pdf",
+  "question_count": 9,
+  "questions": [
+    {
+      "id": "algo-2023-q1a",
+      "section": "A",
+      "qno": 1,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What is an algorithm? What are the basic criteria that an algorithm must satisfy?",
+      "figures": [],
+      "keywords": [
+        "#IntroAndParadigms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2022-q1a",
+      "section": "A",
+      "qno": 1,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What is an algorithm? What are the basic criteria that an algorithm must satisfy?",
+      "figures": [],
+      "keywords": [
+        "#IntroAndParadigms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2021-q1a",
+      "section": "A",
+      "qno": 1,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Define Algorithm. What are the basic criteria that an algorithm must satisfy?",
+      "figures": [],
+      "keywords": [
+        "#IntroAndParadigms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2020-q1a",
+      "section": "A",
+      "qno": 1,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What is an algorithm? Why is the order of an algorithm generally more important than the speed of the processor?",
+      "figures": [],
+      "keywords": [
+        "#IntroAndParadigms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2020"
+    },
+    {
+      "id": "algo-2019-q5a",
+      "section": "B",
+      "qno": 5,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What do you mean by algorithm? Write down the basic characteristics of an algorithm.",
+      "figures": [],
+      "keywords": [
+        "#IntroAndParadigms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2018-q1a",
+      "section": "A",
+      "qno": 1,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What do you mean by Algorithm? What are the basic criteria that an algorithm must satisfy?",
+      "figures": [],
+      "keywords": [
+        "#IntroAndParadigms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2017-q1a",
+      "section": "A",
+      "qno": 1,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What is an algorithm? What are the basic criteria that an algorithm must satisfy?",
+      "figures": [],
+      "keywords": [
+        "#IntroAndParadigms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2016-q1a",
+      "section": "A",
+      "qno": 1,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "How an algorithm can be devised? Explain with example.",
+      "figures": [],
+      "keywords": [
+        "#IntroAndParadigms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2015-q1a",
+      "section": "A",
+      "qno": 1,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What is an algorithm? Explain the criterion that an algorithm must have, using example(s).",
+      "figures": [],
+      "keywords": [
+        "#IntroAndParadigms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    }
+  ],
+  "reference_text_snippet": "--- Page 1 ---\nAlgorithmic Paradigms\n\n--- Page 2 ---\nCovered in Previous Semester \n· Sorting Algorithms : Bubble , Selection, Insertion,  Quick, Merge\n· Heap, Heapify, Heapsort\n· Priority Queue \n· Linear Search, Binary Search\n· Tree, Binary Search Tree\n· Graph, BFS, DFS\n2\n\n--- Page 3 ---\nTextbooks\n· Introduction to Algorithms\nThird Edition\nby Thomas H. Cormen, Leiserson, Rivest & Stein\n· Fundamentals of Computer Algorithms\nSecond Edition\nby Horowitz, Sartaj Sahni, & Rajasekaran\n3\n\n--- Page 4 ---\nAlgorithm\nAn algorithm is a finite set of instructions that, if followed, \naccomplishes a particular task.\n4\n\n--- Page 5 ---\nInput (x, y)\nz =x+y\nOutput (z)\nAlgorithm\nInput (x, y)\nOutput (z)\nz =x+y\n5\nz =x+y\nInput (x, y)\nOutput (z)\n\n--- Page 6 ---\n• Input \n✔0 or more quantities are externally supplied\n• Output\n✔At least 1 quantity is produced\n• Definiteness\n✔Each instruction is clear and ambiguous\n• Finiteness\n✔Terminates at a finite number of states\n• Effectiveness\n✔Instruction must be basic to carry out principle\n6\nCriteria of an Algorithm\n\n--- Page 7 ---\nAlgorithm  vs Program\nAlgorithm \n· Written at Design time\n· He who has Domain Knowledge\n· Written in any language\n· H/W and S/W independent\n· Can Analyze\nProgram\n· Written at Implementation time\n· Programmer\n· Written in Programming Language\n· H/W and S/W dependent\n· Can Test\n7\n\n--- Page 8 ---\nAlgorithm: Effectiveness/ Why efficient algorithm \nneeded (1)\nSuppose, Time complexity of Insertion sort: c₁n²\nMerge sort: c₂n lg n [lg n= Ig2n]\n➤ Insertion sort requires 2n² [c₁=2] instructions\n Merge sort requires 50n lg n [c₂=50] instructions\n➤Computer A executes 10 billion (1010 ) instructions/sec [Insertion]\nComputer B executes 10 million(107) instructions/sec [Merge]\n So, A is 1000 times faster than B\nSort n=10 million (107) numbers\n8\n\n--- Page 9 ---\nAlgorithm: Effectiveness/ Why efficient algorithm \nneeded (2)\nTo sort 10 million numbers, computer A takes = 20,000 seconds (more than 5.5 hours) ;\nwhile computer B takes = 1163 seconds (under 20 minutes) approx.\nBy using an algorithm whose running time grows more slowly, even with a poor \ncompiler, computer B runs more than 17 times faster than computer A! \n9\n\n--- Page 10 ---\nPractice\n· Exercise \nBook- Cormen(pg 14) 1.2-2, 1.2-3\n· Problem\nBook- Cormen(pg 14) 1-1\n10"
+}

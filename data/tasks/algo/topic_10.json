@@ -1,0 +1,107 @@
+{
+  "topic_id": 10,
+  "keyword": "#AlgorithmCorrectness",
+  "topic_name": "Algorithm Correctness, Pre-conditions & Loop Invariants",
+  "lecture_id": 1,
+  "lecture_title": "Shakhawat Sir's Lecture",
+  "source_reference": "Lecture 10 - Correctness & Invariant.pdf",
+  "question_count": 5,
+  "questions": [
+    {
+      "id": "algo-2023-q2a",
+      "section": "A",
+      "qno": 2,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What are the main types of mathematical proofs for algorithm correctness, and explain each type with example?",
+      "figures": [],
+      "keywords": [
+        "#AlgorithmCorrectness"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2023-q2c",
+      "section": "A",
+      "qno": 2,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "How can you identify errors in the implementation of any algorithm and prove the correctness of binary search using a proof by contradiction?",
+      "figures": [],
+      "keywords": [
+        "#AlgorithmCorrectness"
+      ],
+      "type": "proof",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2020-q1c",
+      "section": "A",
+      "qno": 1,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "What is a pre-condition? Write down the pre-conditions of Bellman-Ford algorithm.",
+      "figures": [],
+      "keywords": [
+        "#AlgorithmCorrectness"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2020"
+    },
+    {
+      "id": "algo-2017-q5a",
+      "section": "B",
+      "qno": 5,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What is the pre-condition? Write down the pre-condition of Bellman-Ford algorithm and explain.",
+      "figures": [],
+      "keywords": [
+        "#AlgorithmCorrectness"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2016-q5a",
+      "section": "B",
+      "qno": 5,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What is pre-condition? Write down the pre-condition of Bellman-Ford algorithm and explain.",
+      "figures": [],
+      "keywords": [
+        "#AlgorithmCorrectness"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    }
+  ],
+  "reference_text_snippet": "--- Page 1 ---\nAlgorithm Correctness\n\n--- Page 2 ---\nAlgorithm Correctness\n2\n\n--- Page 3 ---\nAlgorithm Correctness\n3\n\n--- Page 4 ---\nAlgorithm Correctness\n4\n\n--- Page 5 ---\nAlgorithm Correctness\n5\n\n--- Page 6 ---\nAlgorithm Correctness\n The code you being stack is the (not so) infamous Microsoft \nZune bug.\n In December 31,2008, every single 1st Gen Microsoft Zune \nstopped working\n6\n\n--- Page 7 ---\nAlgorithm Correctness\n7\n\n--- Page 8 ---\nAlgorithm Correctness\nHow do you find errors?\n Don’t make the errors in the first place(seriously).\nTry to write simple and clear program\nBreak down the program into different parts(e.g. functions)\n Unit tests\nTest different parts of the code, not just the code as a whole\n Code review\nSit down with a fellow developer and explain your code\n8\n\n--- Page 9 ---\nAlgorithm Correctness\nProving correctness\n An algorithm is correct if for every input instance it halts with \nthe correct output\nUnit testing cannot test every possible input, because there’s an \ninfinite amount of possibilities, you can’t use it\nYou also can’t use unit testing to determine stopping conditions, \nyou have to work it out yourself\n9\n\n--- Page 10 ---\nAlgorithm Correctness\nProving correctness\n Mathematical proof\nLoop invariants (for loops)\nInduction(for recursive functions)\n10\n\n--- Page 11 ---\nAlgorithm Correctness\nProving correctness\n Here is a code that will find divisors of n\n How do you know that it’s correct?\n Does it stop?\n Does it produce the right answer?\n11\n\n--- Page 12 ---\nAlgorithm Correctness\nProving correctness\n Here is a code that will find divisors of n\n How do you know that it’s correct?\n Does it stop?\n Does it produce the right answer?\n12\n\n--- Page 13 ---\nAlgorithm Correctness\nProof by contradiction for binary search\n Assume the target is present in the array, but the algorithm fails \nto find it.\n At each step, the algorithm eliminates half of the search \nspace based on the comparison with the middle element\n Since the array is sorted, each comparison is correct in \nidentifying which half of the array to search next.\n Eventually, the search interval must shrink to a single element, \nwhich should be the target\n If the algorithm eliminates all possible intervals, this contradicts \nthe assumption that the target is in the array?\n13\n\n--- Page 14 ---\nLoop invariant\n\n--- Page 15 ---\nLoop invariant\nInformal Definition\n A statement that is true:\nBefore the first iteration\nAt the end of any iteration, if it’s true at the start of that iteration\nAt the very end of the loop\n15\n\n--- Page 16 ---\nLoop invariant\nExponentiation\n➢ What is the code doing?\n➢ If you don’t understand what the loop is doing, then you wouldn’t be \nable to work out  what loop invariant is\n➢ Conversely, if you know what loop is doing, then you probably what \nloop invariant is\n16\n\n--- Page 17 ---\nLoop invariant\nExponentiation\n➢ What is the loop invariant?\n➢ The loop invariant is i<n’                     \n➢ I is always between 0 and n               \n➢ Loop computes xn                               \n➢ Ans is xn \n17\nno, that’s the loop guard\nhow is this relevant to what loop is doing\nthis is what loop is doing\n\n--- Page 18 ---\nLoop invariant\nExponentiation\n➢ There really is only one line in the loop: Line 5\n➢ What is the loop doing?\n➢ Computes xn\n➢ Why is that not a loop invariant?\n➢ It’s not true at the start of the loop\n18\n\n--- Page 19 ---\nLoop invariant\nExponentiation\n➢ Loop invariant is x i\n➢ Is this true at the start of the loop?\n➢ If this is true at the start od an iteration, is it true at the end of \nthat iteration?\n19\n\n--- Page 20 ---\nLoop invariant\nExponentiation\n➢ Loop invariant is x i\n➢ Before the first iteration i=0, ans=1   so ans = x i\n20\n\n--- Page 21 ---\nLoop invariant\nSelection Sort\n➢ What is Loop invariant\n➢ Which loop?\n21\n\n--- Page 22 ---\nLoop invariant\nFind Max\n➢ What are we doing in this Loop?\n➢ Where do we put the result?\n➢  how about this?\n➢ Min_index is the index of the smallest element in arr\n➢  how about this?\n➢ Min_index is the index of the smallest element in arr[i ..n-1]\n22\n\n--- Page 23 ---\nLoop invariant\nFind Max\n➢ how about this?\n➢ Min_index is the index of the smallest element in arr[I ..n-1]\n➢  how about this?\n➢ Min_index is the index of the smallest element in arr[I ..j-1]\n23\n\n--- Page 24 ---\nLoop invariant\nFind Max\n➢ Min_index is the index of the smallest element in arr[i ..j-1]\n➢  is this true before the loop starts?\n➢ J= i+1, Min_index is the index of the smallest element in arr[i ..i]\n24\n\n--- Page 25 ---\nLoop invariant\nFind Max\n➢ Min_index is the index of the smallest element in arr[i ..j-1]\n➢  assume true at the start of loop(j=k)\n➢ Assume Min_index is the index of the smallest element in arr[i ..k-1]\n➢ Is that true at the end of the iteration?\n➢ In that iteration, we look at arr[k], see if it’s smaller than \narr[min_index], and if it is, we set min_index =k\n25\n\n--- Page 26 ---\nLoop invariant\n➢  What is the loop invariant?\n➢ Again, we want to say something relevant, so we should have at least \nthe words sort and array\n➢ How about “the array is sorted”\n➢ How about “the array is sorted up to index i”\n26\n\n--- Page 27 ---\nLoop invariant\n➢ loop invariant: The array arr[0 ..i-1] is sorted\n➢ At beginning: The array arr[0 ..-1] is sorted\n➢ At start of iteration: The array arr[0 ..k-1] is sorted\n➢ At end of iteration: The array arr[0 ..k] is sorted\n➢ At end: The array arr[0 ..n-2] is sorted (still missing something)\n27"
+}

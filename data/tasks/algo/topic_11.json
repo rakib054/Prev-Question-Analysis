@@ -1,0 +1,132 @@
+{
+  "topic_id": 11,
+  "keyword": "#ParallelAlgorithms",
+  "topic_name": "Introduction to Parallel Algorithms (Speedup, Process Mapping & Prefix Computation)",
+  "lecture_id": 1,
+  "lecture_title": "Shakhawat Sir's Lecture",
+  "source_reference": "Lecture 11 - Intro Parallel Algo.pdf",
+  "question_count": 6,
+  "questions": [
+    {
+      "id": "algo-2023-q7b",
+      "section": "B",
+      "qno": 7,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Develop a parallel algorithm for merge-sort. Show how the divide-and-conquer approach can be parallelized and explain how the algorithm performs with multiple processors.",
+      "figures": [],
+      "keywords": [
+        "#ParallelAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2021-q2c",
+      "section": "A",
+      "qno": 2,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "What do you mean by parallel algorithm? Why do we need parallel algorithm?",
+      "figures": [],
+      "keywords": [
+        "#ParallelAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2020-q6a",
+      "section": "B",
+      "qno": 6,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Briefly explain (with example) the work-optimal logarithmic time prefix computation algorithm.",
+      "figures": [],
+      "keywords": [
+        "#ParallelAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2020"
+    },
+    {
+      "id": "algo-2018-q4c",
+      "section": "A",
+      "qno": 4,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Why do we need process mapping in parallel algorithm? Map processes using intermediate data decomposition for the following operation:",
+      "figures": [
+        {
+          "src": "images/algo/algo-2018-q4c.png",
+          "alt": "Block matrix operation equation: [ ( [[A_{1,1}, A_{1,2}], [A_{2,1}, A_{2,2}]] x [[B_{1,1}, B_{1,2}], [B_{2,1}, B_{2,2}]] ) + [[C_{1,1}, C_{1,2}], [C_{2,1}, C_{2,2}]] ]^T = [[D_{1,1}, D_{1,2}], [D_{2,1}, D_{2,2}]].",
+          "text": "Block matrix operation equation: [ ( [[A_{1,1}, A_{1,2}], [A_{2,1}, A_{2,2}]] x [[B_{1,1}, B_{1,2}], [B_{2,1}, B_{2,2}]] ) + [[C_{1,1}, C_{1,2}], [C_{2,1}, C_{2,2}]] ]^T = [[D_{1,1}, D_{1,2}], [D_{2,1}, D_{2,2}]]."
+        }
+      ],
+      "keywords": [
+        "#ParallelAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2016-q2c",
+      "section": "A",
+      "qno": 2,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Define parallel algorithms. Explain Speedup and Efficiency of parallel algorithms.",
+      "figures": [],
+      "keywords": [
+        "#ParallelAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2015-q7d",
+      "section": "B",
+      "qno": 7,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "Define parallel algorithms. Explain speedup and efficiency of parallel algorithms.",
+      "figures": [],
+      "keywords": [
+        "#ParallelAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    }
+  ],
+  "reference_text_snippet": "--- Page 1 ---\nINTRODUCTION TO \nPARALLEL ALGORITHMS\n\n--- Page 2 ---\nObjective\n Introduction to Parallel Algorithms\n◼ Tasks and Decomposition\n◼ Processes and Mapping\n◼ Processes Versus Processors\n Characteristics of Tasks and Interactions\n Parallel Algorithm Design Models\n\n--- Page 3 ---\nWhat is a Parallel Algorithm?\n Imagine you needed to find a lost child in\nthe woods.\n Even in a small area, searching by yourself\nwould be very time consuming\n Now if you gathered some friends and\nfamily to help you, you could cover the\nwoods in much faster manner…\n\n--- Page 4 ---\nDefinition\n In computer science, a parallel\nalgorithm or concurrent\nalgorithm, as opposed to a\ntraditional sequential (or serial)\nalgorithm, is an algorithm which can\nbe executed a piece at a time on\nmany different processing devices,\nand then put back together again at\nthe end to get the correct result.\n\n--- Page 5 ---\nElements of a Parallel \nAlgorithm\n Pieces of work that can be done concurrently\ntasks\n Mapping of the tasks onto multiple processors-\nprocesses vs processors.\n Distribution of input/output & intermediate data\nacross the different processors\n Management the access of shared data either\ninput or intermediate\n Synchronization of the processors at various\npoints of the parallel execution\n\n--- Page 6 ---\nDecomposition, Tasks, and \nDependency Graphs\n The first step in developing a parallel algorithm is to\ndecompose the problem into tasks that can be\nexecuted concurrently\n A given problem may be docomposed into tasks in\nmany different ways.\n Tasks may be of same, different, or even\nindetermined sizes.\n A decomposition can be illustrated in the form of a\ndirected graph with nodes corresponding to tasks and\nedges indicating that the result of one task is required\nfor processing the next. Such a graph is called a task\ndependency graph.\n\n--- Page 7 ---\nGranularity of Task Decompositions \n The number of tasks into which a problem is decomposed determines \nits granularity. \n Decomposition into a large number of tasks results in fine-grained \ndecomposition and that into a small number of tasks results in a coarse \ngrained decomposition. \nA coarse grained\n A fine grained\n\n--- Page 8 ---\nExample: Multiplying a Dense \nMatrix with a Vector\nComputation of each element of output vector y is independent \nof other elements. Based on this, a dense matrix-vector product \ncan be decomposed into n tasks. The figure highlights the \nportion of the matrix and vector accessed by Task 1.\n\n--- Page 9 ---\nExample: Database Query Processing \nConsider the execution of the query:\nMODEL = ``CIVIC'' AND YEAR = 2001 AND\n (COLOR = ``GREEN'' OR COLOR = ``WHITE) \non the following database: \nID# Model Year Color Dealer Price \n4523 Civic 2002 Blue MN $18,000 \n3476 Corolla 1999 White IL $15,000 \n7623 Camry 2001 Green NY $21,000 \n9834 Prius 2001 Green CA $18,000 \n6734 Civic 2001 White OR $17,000 \n5342 Altima 2001 Green FL $19,000 \n3845 Maxima 2001 Blue NY $22,000 \n8354 Accord 2000 Green VT $18,000 \n4395 Civic 2001 Red CA $17,000 \n7352 Civic 2002 Red WA $18,000\n\n--- Page 10 ---\nExample: Database Query Processing\nThe execution of the query can be divided into subtasks in various\nways. Each task can be thought of as generating an intermediate\ntable of entries that satisfy a particular clause. \nDecomposing the given query into a number of tasks.\nEdges in this graph denote that the output of one task\nis needed to accomplish the next.\n\n--- Page 12 ---\nTask-Dependency Graph\n Key Concepts Derived from the Task \nDependency Graph\n Degree of Concurrency\n The number of tasks that can be concurrently \nexecuted\n Critical Path\n The longest vertex-weighted path in the graph\n The weights represent task size\n Task granularity affects both of the above \ncharacteristics\n\n--- Page 13 ---\nCritical Path Length \n A directed path in the task dependency graph \nrepresents a sequence of tasks that must be \nprocessed one after the other. \n The longest such path determines the shortest \ntime in which the program can be executed in \nparallel. \n The length of the longest path in a task \ndependency graph is called the critical path \nlength.\n\n--- Page 14 ---\nDegree of Concurrency \n The average degree of concurrency is the average number of \ntasks that can be processed in parallel over the execution of \nthe program.\n14\nAverage degree of concurrency = \n                                     total amount of work / critical path length\n\n--- Page 15 ---\nQ1: What the average degree of concurrency in each \ndecomposition? \n15\n(a) Critical path length = 27, total amount of work = 63\nAverage degree of concurrency = 63/27 =  2.33\n(b) Critical path length = 34, total amount of work = 64\nAverage degree of concurrency = 64/34 =  1.88\n\n--- Page 16 ---\nCritical Path Length \nConsider the task dependency graphs of the two database \nquery decompositions:\n\n--- Page 17 ---\nTask-Interaction Graph\n Captures the pattern of interaction between tasks\n … This graph usually contains the task-dependency graph as a \nsubgraph\n◼ „  i.e., there may be interactions between tasks even if there \nare no dependencies\n …  these interactions usually occur due to accesses on shared \ndata\n\n--- Page 18 ---\nAttributes of parallel algorithms\n concurrency \n scalability\n locality\n and modularity\n\n--- Page 19 ---\nContd…\n Concurrency refers to the ability to perform many \nactions simultaneously; this is essential if a program \nis to execute on many processors.\n Scalability indicates resilience to increasing \nprocessor counts and is equally important, as \nprocessor counts appear likely to grow in most \nenvironments.\n Locality means a high ratio of local memory accesses \nto remote memory accesses (communication); this is \nthe key to high performance on multicomputer \narchitectures.\n Modularity the decomposition of complex entities \ninto simpler components---is an essential aspect of \nsoftware engineering, in parallel computing as well as \nsequential computing.\n\n--- Page 20 ---\nDesign Process of Parallel \nAlgorithms\n Partitioning. The computation that is to be performed and the \ndata operated on by this computation are decomposed into small \ntasks. Practical issues such as the number of processors in the \ntarget computer are ignored, and attention is focused on \nrecognizing opportunities for parallel execution.\n Communication. The communication required to coordinate task \nexecution is determined, and appropriate communication \nstructures and algorithms are defined.\n Agglomeration. The task and communication structures defined \nin the first two stages of a design are evaluated with respect to \nperformance requirements and implementation costs. If \nnecessary, tasks are combined into larger tasks to improve \nperformance or to reduce development costs.\n Mapping. Each task is assigned to a processor in a manner that \nattempts to satisfy the competing goals of maximizing processor \nutilization and minimizing communication costs. Mapping can be \nspecified statically or determined at runtime by load-balancing \nalgorithms.\n\n--- Page 21 ---\nContd…\n\n--- Page 22 ---\nCommunication\n  Static\n◼ Each processor is hard-wired to every other \nprocessor\nCompletely\n    Connected            Star Connected       Bounded Degree\n Dynamic \n◼ Processors are connected to a series of switches\n\n--- Page 23 ---\nAgglomeration\n\n--- Page 24 ---\nTask Interaction Graphs\n Tasks generally share input, output or intermediate data\n◼ Ex. Matrix-vector multiplication: originally there is only \none copy of b, tasks will have to communicate b.\n Task-interaction graph\n◼ To capture interactions among tasks\n◼ Node = task\n◼ Edge(undirected/directed) = interaction or data exchange\n Task-dependency graph vs. task-interaction graph\n◼ Task-dependency graph represents control dependency\n◼ Task-interaction graph represents data dependency\n◼ The edge-set of a task-interaction graph is usually a \nsuperset of the edge-set of the task-dependency graph\n\n--- Page 25 ---\nProcesses and Mapping \n In general, the number of tasks in a decomposition \nexceeds the number of processing elements available. \n For this reason, a parallel algorithm must also provide \na mapping of tasks to processes. \n \nNote: We refer to the mapping as being from tasks to \nprocesses, as opposed to processors. This is because \ntypical programming do not allow easy binding of \ntasks to physical processors. Rather, we aggregate \ntasks into processes and rely on the system to map \nthese processes to physical processors. We use \nprocesses, not in the UNIX sense of a process, rather, \nsimply as a collection of tasks and associated data.\n\n--- Page 26 ---\nProcesses and Mapping (Cont..) \n Appropriate mapping of tasks to processes is \ncritical to the parallel performance of an algorithm. \n Mappings are determined by both the task \ndependency and task interaction graphs. \n Task dependency graphs can be used to ensure \nthat work is equally spread across all \nprocesses at any point (minimum idling and \noptimal load balance). \n Task interaction graphs can be used to make \nsure that processes need minimum interaction \nwith other processes (minimum communication).\n\n--- Page 27 ---\nCriteria of Mapping\n Maximize the use of concurrency by \nmapping independent tasks onto different \nprocesses. \n Minimize the total completion time by \nmaking sure that processes are available to \nexecute the tasks on critical path as soon as \nsuch tasks become executable. \n Minimize interaction among processes by \nmapping tasks with a high degree of mutual \ninteraction onto the same process..\n\n--- Page 28 ---\nBasis for Choosing Mapping\n Task-dependency graph\n Makes sure the max. concurrency\n Task-interaction graph\n Minimum communication\n\n--- Page 29 ---\nExample: Mapping Database Query \nto Processes\n• 4 processes can be used in total since the max. \nconcurrency is 4.\n• Assign all tasks within a level to different processes.\nP3 P2 P1 P0\nP2\nP0\nP0\nP0\nP0\nP0\nP0\nP1P2P3\n\n--- Page 30 ---\nDecomposition Techniques\nHow to decompose a computation into a \nset of tasks?\n Recursive decomposition\n Data decomposition \n Exploratory decomposition\n Speculative decomposition\n\n--- Page 31 ---\nRecursive Decomposition\n Ideal for problems to be solved by \ndivide-and-conquer method.\n Steps\n◼ Decompose a problem into a set of \nindependent sub-problems.\n◼ Recursively decompose each sub-problem.\n◼ Stop decomposition when minimum \ndesired granularity is achieved or (partial) \nresult is obtained.\n\n--- Page 32 ---\nQuicksort Example\n Select a pivot.\n Partition the sequence around the pivot.\n Recursively sort each sub-sequence\nTask: the work of partitioning a given sub-sequence\n\n--- Page 33 ---\nRecursive Decomposition for \nFinding Min\n\n--- Page 34 ---\nTask-Dependency Graph for \nRecursive_MIN\n Let the task be finding the minimum of two \nnumbers.\n Example. Find min. from {4,9,1,7,8,11,2,12}\n\n--- Page 35 ---\nData Decomposition\n Ideal for problems that operate on large data \nstructures.\n Steps \n◼ The data on which the computations are performed \nare partitioned\n◼ Data partition is used to induce a partitioning of the \ncomputations into tasks.\n Data Partitioning\n◼ Partition output data\n◼ Partition input data\n◼ Partition input + output data\n◼ Partition intermediate data\n\n--- Page 36 ---\nData Decomposition Based on \nPartitioning Output Data\n If each element of the output can be \ncomputed independently of others as a \nfunction of the input.\n Partitioning computations into tasks is natural. \nEach task is assigned with the work of \ncomputing a portion of the output.\n Example. Dense matrix-vector multiplication.\n\n--- Page 37 ---\nExample: Output Data \nDecomposition\n Matrix-matrix multiplication: 𝐶=𝐴×𝐵\n Partition matrix C into 2×2 submatrices\n Computation of C then can be partitioned into 4 \ntasks.\n\n--- Page 39 ---\nData Decomposition Based on \nPartitioning Input Data\n Ideal if output is a single unknown \nvalue or the individual elements of \nthe output can not be efficiently \ndetermined in isolation.\n Example. Finding th"
+}

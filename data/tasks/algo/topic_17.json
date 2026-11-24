@@ -1,0 +1,344 @@
+{
+  "topic_id": 17,
+  "keyword": "#GraphTraversalAndSCC",
+  "topic_name": "Graph Representations, BFS/DFS, Topological Sort & Strongly Connected Components (SCC)",
+  "lecture_id": 2,
+  "lecture_title": "Nihal Sir's Lecture",
+  "source_reference": "Algorithm Notes & Graph Algorithms Syllabus",
+  "question_count": 14,
+  "questions": [
+    {
+      "id": "algo-2022-q5a",
+      "section": "B",
+      "qno": 5,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Define the edge and forward edge. What is the difference between them? Illustrate with an example.",
+      "figures": [],
+      "keywords": [
+        "#GraphTraversalAndSCC"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2022-q5b",
+      "section": "B",
+      "qno": 5,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Consider the following DAG (for equipping a sportsman) where the number next to the vertex indicates the required time for performing the task corresponding to the vertex.\nNow,\n(i) Find the valid order of putting the equipments using the proper algorithm.\n(ii) Find the minimum required time for getting him ready if the sportsman can perform parallel tasks by designing proper algorithm.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2022-q5b.png",
+          "alt": "Directed Acyclic Graph (DAG) for equipping a sportsman with 14 tasks (Task [Time] -> Dependent Tasks): undershorts [10] -> compression shorts; socks [2] -> hose; compression shorts [12] -> hose, cup; hose [5] -> pants; cup [3] -> pants; pants [7] -> skates, sweater; skates [6] -> leg pads; leg pads [10] -> catch glove; T-Shirt [11] -> chest pad; chest pad [10] -> sweater; sweater [12] -> mask; mask [15] -> catch glove; catch glove [13] -> blocker; blocker [14] -> (none).",
+          "text": "Directed Acyclic Graph (DAG) for equipping a sportsman with 14 tasks (Task [Time] -> Dependent Tasks): undershorts [10] -> compression shorts; socks [2] -> hose; compression shorts [12] -> hose, cup; hose [5] -> pants; cup [3] -> pants; pants [7] -> skates, sweater; skates [6] -> leg pads; leg pads [10] -> catch glove; T-Shirt [11] -> chest pad; chest pad [10] -> sweater; sweater [12] -> mask; mask [15] -> catch glove; catch glove [13] -> blocker; blocker [14] -> (none)."
+        }
+      ],
+      "keywords": [
+        "#GraphTraversalAndSCC"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2021-q5a",
+      "section": "B",
+      "qno": 5,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Define SCC. Find the acyclic component graph of the following directed graph.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2021-q5a.png",
+          "alt": "Directed graph with 8 vertices: a, b, c, d, e, f, g, h. Directed edges: a -> b, a -> e, a -> f, b -> c, b -> f, c -> d, e -> f, g -> f, g -> c, h -> c, h -> d, h -> g, h -> h (self-loop).",
+          "text": "Directed graph with 8 vertices: a, b, c, d, e, f, g, h. Directed edges: a -> b, a -> e, a -> f, b -> c, b -> f, c -> d, e -> f, g -> f, g -> c, h -> c, h -> d, h -> g, h -> h (self-loop)."
+        }
+      ],
+      "keywords": [
+        "#GraphTraversalAndSCC"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2020-q4b",
+      "section": "B",
+      "qno": 4,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "What is topological sort? Give a linear ordering of nodes of the following graph showing visiting time and finishing time for each node.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2020-q4b.png",
+          "alt": "Directed Acyclic Graph (DAG) with 6 vertices: 1, 2, 3, 4, 5, 6. Directed edges: 1 -> 2, 1 -> 3, 2 -> 5, 2 -> 4, 3 -> 4, 3 -> 6, 4 -> 5, 4 -> 6.",
+          "text": "Directed Acyclic Graph (DAG) with 6 vertices: 1, 2, 3, 4, 5, 6. Directed edges: 1 -> 2, 1 -> 3, 2 -> 5, 2 -> 4, 3 -> 4, 3 -> 6, 4 -> 5, 4 -> 6."
+        }
+      ],
+      "keywords": [
+        "#GraphTraversalAndSCC"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2020"
+    },
+    {
+      "id": "algo-2019-q2a",
+      "section": "A",
+      "qno": 2,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Define BFS and DFS. What are the time complexity of BFS and DFS of a graph?",
+      "figures": [],
+      "keywords": [
+        "#GraphTraversalAndSCC"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2019-q7d",
+      "section": "B",
+      "qno": 7,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "Consider the following graph and determine whether the graph has a cycle using DFS.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2019-q7d.png",
+          "alt": "Undirected graph with 9 vertices: a, b, c, d, e, f, g, h, i. Undirected edges: i - a, a - b, a - f, b - c, b - e, c - e, c - d, c - h, d - h, d - g, e - g, f - g.",
+          "text": "Undirected graph with 9 vertices: a, b, c, d, e, f, g, h, i. Undirected edges: i - a, a - b, a - f, b - c, b - e, c - e, c - d, c - h, d - h, d - g, e - g, f - g."
+        }
+      ],
+      "keywords": [
+        "#GraphTraversalAndSCC"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2019-q8d",
+      "section": "B",
+      "qno": 8,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "Apply Topological sort in Lexicographical order of the graph mentioned in the following figure. If the graph has multiple answer, then mention all of them.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2019-q8d.png",
+          "alt": "Directed Acyclic Graph (DAG) with 8 vertices: A, B, C, D, E, F, G, H. Directed edges: B -> A, B -> C, A -> E, E -> F, F -> G, C -> D, D -> H, G -> H.",
+          "text": "Directed Acyclic Graph (DAG) with 8 vertices: A, B, C, D, E, F, G, H. Directed edges: B -> A, B -> C, A -> E, E -> F, F -> G, C -> D, D -> H, G -> H."
+        }
+      ],
+      "keywords": [
+        "#GraphTraversalAndSCC"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2018-q5a",
+      "section": "B",
+      "qno": 5,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Graphs can be represented using adjacency Lists or adjacency matrices. What are the memory requirements of each representation? Discuss some advantages and disadvantages for each representation.",
+      "figures": [],
+      "keywords": [
+        "#GraphTraversalAndSCC"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2018-q5b",
+      "section": "B",
+      "qno": 5,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "In the following graphs, starting from the node A at the top, which algorithm will visit the least number of nodes before visiting the node F: Breadth First Search or Depth First Search? Briefly explain the process to visit F node from node A.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2018-q5b.png",
+          "alt": "Undirected tree rooted at A with 14 vertices. Parent -> Children relationships: A -> (B, C); B -> (D, E); C -> (F, G); D -> (H, I); E -> (J); G -> (K); H -> (L); J -> (M); K -> (P).",
+          "text": "Undirected tree rooted at A with 14 vertices. Parent -> Children relationships: A -> (B, C); B -> (D, E); C -> (F, G); D -> (H, I); E -> (J); G -> (K); H -> (L); J -> (M); K -> (P)."
+        }
+      ],
+      "keywords": [
+        "#GraphTraversalAndSCC"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2018-q6b",
+      "section": "B",
+      "qno": 6,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Apply Topological sort in Lexicographical order of the following graph. If the graph has multiple answer then mention all of them.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2018-q6b.png",
+          "alt": "Directed Acyclic Graph (DAG) with 8 vertices: A, B, C, D, E, F, G, H. Directed edges: A -> E, E -> F, F -> G, A -> B, B -> C, C -> D, D -> H.",
+          "text": "Directed Acyclic Graph (DAG) with 8 vertices: A, B, C, D, E, F, G, H. Directed edges: A -> E, E -> F, F -> G, A -> B, B -> C, C -> D, D -> H."
+        }
+      ],
+      "keywords": [
+        "#GraphTraversalAndSCC"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2018-q7b",
+      "section": "B",
+      "qno": 7,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "What are the strongly connected components of the graph below?",
+      "figures": [
+        {
+          "src": "images/algo/algo-2018-q7b.png",
+          "alt": "Directed graph with 10 vertices: A, B, C, D, E, F, G, H, I, J. Directed edges: C -> G, C -> B, G -> F, E -> G, E -> J, J -> G, F -> D, D -> C, D -> B, B -> F, B -> A, B -> H, F -> I, I -> E, F -> A, F -> H, A -> E, A -> H, H -> J.",
+          "text": "Directed graph with 10 vertices: A, B, C, D, E, F, G, H, I, J. Directed edges: C -> G, C -> B, G -> F, E -> G, E -> J, J -> G, F -> D, D -> C, D -> B, B -> F, B -> A, B -> H, F -> I, I -> E, F -> A, F -> H, A -> E, A -> H, H -> J."
+        }
+      ],
+      "keywords": [
+        "#GraphTraversalAndSCC"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2017-q5c",
+      "section": "B",
+      "qno": 5,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "What is topological sort? The directed graph given in Fig. 5(c) shows the prerequisite relation among courses of different semesters. Give a linear ordering of nodes of the graph showing visiting time and finishing time for each node. Draw your own opinion about whether it is possible to give a linear ordering of nodes if a new directed edge is inserted in the graph from the node CSE 4205 to CSE 2173.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2017-q5c.png",
+          "alt": "Fig. 5(c): Directed course prerequisite graph (DAG) with 6 vertices: CSE 1107, CSE 1203, CSE 2251, CSE 2173, CSE 3201, CSE 4205. Directed edges: CSE 1107 -> CSE 2251, CSE 1107 -> CSE 2173, CSE 1203 -> CSE 2173, CSE 2251 -> CSE 4205, CSE 2173 -> CSE 3201, CSE 3201 -> CSE 4205.",
+          "text": "Fig. 5(c): Directed course prerequisite graph (DAG) with 6 vertices: CSE 1107, CSE 1203, CSE 2251, CSE 2173, CSE 3201, CSE 4205. Directed edges: CSE 1107 -> CSE 2251, CSE 1107 -> CSE 2173, CSE 1203 -> CSE 2173, CSE 2251 -> CSE 4205, CSE 2173 -> CSE 3201, CSE 3201 -> CSE 4205."
+        }
+      ],
+      "keywords": [
+        "#GraphTraversalAndSCC"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2016-q5b",
+      "section": "B",
+      "qno": 5,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "What is topological sort? The directed graph given below shows the prerequisite relation among courses of different semesters (e.g. CSE 1203 is a prerequisite of CSE 2173). Give a linear ordering of nodes of the graph showing visiting time and finishing time for each node. Draw your own opinion about whether it is possible to give a linear ordering of nodes if a new directed edge is inserted in the graph from the node CSE 4205 to CSE 2173.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2016-q5b.png",
+          "alt": "Directed course prerequisite graph (DAG) with 6 vertices: CSE 1107, CSE 1203, CSE 2251, CSE 2173, CSE 3201, CSE 4205. Directed edges: CSE 1107 -> CSE 2251, CSE 1107 -> CSE 2173, CSE 1203 -> CSE 2173, CSE 2173 -> CSE 2251, CSE 2251 -> CSE 4205, CSE 2173 -> CSE 3201, CSE 3201 -> CSE 4205.",
+          "text": "Directed course prerequisite graph (DAG) with 6 vertices: CSE 1107, CSE 1203, CSE 2251, CSE 2173, CSE 3201, CSE 4205. Directed edges: CSE 1107 -> CSE 2251, CSE 1107 -> CSE 2173, CSE 1203 -> CSE 2173, CSE 2173 -> CSE 2251, CSE 2251 -> CSE 4205, CSE 2173 -> CSE 3201, CSE 3201 -> CSE 4205."
+        }
+      ],
+      "keywords": [
+        "#GraphTraversalAndSCC"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2016-q7c",
+      "section": "B",
+      "qno": 7,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Find the strongly connected components from the following graph.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2016-q7c.png",
+          "alt": "Directed graph with 8 vertices: a, b, c, d, e, f, g, h. Directed edges: a -> b, e -> a, b -> c, b -> f, e -> f, c -> d, d -> c, d -> h, f -> g, g -> f, g -> h, h -> h (self-loop).",
+          "text": "Directed graph with 8 vertices: a, b, c, d, e, f, g, h. Directed edges: a -> b, e -> a, b -> c, b -> f, e -> f, c -> d, d -> c, d -> h, f -> g, g -> f, g -> h, h -> h (self-loop)."
+        }
+      ],
+      "keywords": [
+        "#GraphTraversalAndSCC"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    }
+  ],
+  "reference_text_snippet": "--- Page 43 ---\nPage 11 of 14\nIn the worst case the result is 2 × TSP, which is why this is called a 2-approximation algorithm.\nBacktracking vs Branch and Bound\nBacktracking Branch and Bound\nProblem type Decision / feasibility Optimization\nGoal Find any or all valid solutions Find the best (optimal) solution\nPruning uses Implicit constraints Bounding function\nCriterion\nfunction\nChecks whether a partial solution\nis valid\nEvaluates the quality (cost or profit) of\nsolutions\nBounding\nfunction\nNot mandatory Mandatory\nExplored using DFS BFS / DFS\nExamples N-Queens, Sudoku TSP, 0/1 knapsack\nFlow algorithms and the Ford–Fulkerson method\nA flow algorithm computes the maximum feasible flow from a source s to a sink t in a flow\nnetwork. The flow must respect the capacity of every edge, and flow must be conserved at\nintermediate vertices.\nThe Ford–Fulkerson method is built on augmenting paths. It repeatedly finds an augmenting path\nin the residual graph and increases the flow along that path by its bottleneck capacity, until no\naugmenting path exists.\nTerm Meaning\nSource The vertex with all outward edges and no inward edge\nSink The vertex with all inward edges and no outward edge\nFlow Written f/c: the calculated flow over the capacity, for example 4/5\nAugmenting pathAny path from the source to the sink, for example 1→2→5→7\nBottleneck\ncapacity\nThe minimum capacity of any edge on the path. For 1→2→5→7 the capacities\nare 7, 5, 10, so the bottleneck is 5\nResidual\ncapacity\nOriginal capacity minus current flow. For an edge with 4/5 it is 5 − 4 = 1\nTwo rules every flow must obey: stay within capacity, and what enters an intermediate vertex\nmust leave it.\n\n--- Page 44 ---\nPage 12 of 14\nWorked example\nThe network has source 1 and sink 7. Capacities: 1→2 = 7, 1→3 = 10, 2→3 = 1, 2→4 = 3, 2→5 = 5,\n3→4 = 2, 3→6 = 7, 4→5 = 3, 4→6 = 2, 5→6 = 2, 5→7 = 10, 6→7 = 4.\nStep 1: start with all flows at 0. Step 2: choose a path from source to sink and compute its\nbottleneck. Step 3: add that bottleneck to the flow on every edge of the path, then recompute\nthe residual capacities. An edge whose residual capacity reaches 0 is blocked and cannot be\nused by later paths.\nRound Augmenting path Bottleneck Total flow Newly blocked edge\n1 1→2→5→7 5 5 2→5 (5/5)\n2 1→3→6→7 4 5 + 4 = 9 6→7 (4/4)\n3 1→2→4→5→7 2 9 + 2 = 11 1→2 (7/7), since 5 + 2 = 7\n4 1→3→4→5→7 1 11 + 1 = 12 4→5 (3/3)\nIn round 3 the edge 1→2 already carries 5 of its 7, so only 2 more units fit and the bottleneck is 2.\nAfter step 4 no unblocked path leads from the source to the sink, so the maximum flow is 5 + 4 +\n2 + 1 = 12.\nEdmonds–Karp algorithm\nEdmonds–Karp is a specific implementation of Ford–Fulkerson in which the augmenting path\nfrom source to sink is always the shortest path in the residual graph, found with BFS.\nFord–Fulkerson repeatedly finds an augmenting path from s to t, augments the flow, and stops\nwhen no path is left, but it does not say how to find the paths. Using DFS takes O(F·E) time,\nwhere E is the number of edges and F is the maximum flow. Edmonds–Karp uses BFS and gets a\nbetter bound that no longer depends on the capacity of any edge.\nEach round works like this:\n Run a BFS that starts at the source and ends at the sink. Add every reachable neighbour to\nthe queue and proceed.\n Push the bottleneck capacity of the path found along it. Edges that become full are blocked.\n Repeat until no augmenting path is left.\n\n--- Page 45 ---\nPage 13 of 14\nWorked example\nIn the notes' network the source S has three neighbours, so the search explores them one after\nanother. Each round finds one path and fills the edge that leaves S: capacities 5, 10 and 5 end up\nas 5/5, 10/10 and 5/5.\nRound Flow added (bottleneck) Total flow\n1 5 5\n2 10 15\n3 5 20\nNo augmenting paths are left, so Edmonds–Karp stops. The maximum flow is the sum of the\nbottleneck values:\nMax-Flow Min-Cut theorem\nThe largest flow a network can carry equals the capacity of its cheapest cut. A cut is a set of\nedges whose removal splits the network into two halves X and Y, with the source s in X and the\nsink t in Y. The minimum cut is the cut with the smallest total capacity, and that capacity equals\nthe maximum flow.\nTheorem. For a flow f in a network G with its residual graph, the following three statements are\nequivalent:\n f is a maximum flow in G.\n The residual graph has no augmenting path.\n |f| = c(S, T) for some cut (S, T) of G.\nThe proof goes around the cycle 1 ⇒ 2 ⇒ 3 ⇒ 1. In a residual graph an edge (u, v) carrying 20/20\nhas forward residual capacity 0, and a backward edge of capacity 20 appears, because that flow\ncan be undone.\nProof\n(1) ⇒ (2). Assume f is a maximum flow. If the residual graph had an augmenting path P, the flow\ncould be increased by its bottleneck capacity δ > 0. That gives a flow f′ with |f′| = |f| + δ > |f|,\nwhich contradicts the maximality of f. So the residual graph has no augmenting path.\n(2) ⇒ (3). Assume the residual graph has no augmenting path. Let S be every vertex reachable\nfrom s in the residual graph, and let T = V − S. Then s ∈  S and t ∈  T, so (S, T) is a cut. Take any\nedge (u, v) with u ∈  S and v ∈  T. Since v is not reachable, its residual capacity is zero, so the\nedge is full:\n\n--- Page 46 ---\nPage 14 of 14\nIn the other direction, every edge (v, u) with v ∈  T and u ∈  S carries f(v, u) = 0, otherwise a\nresidual edge would make v reachable. Using flow conservation, the flow leaving S equals the\nflow across the cut:\n(3) ⇒ (1). Assume |f| = c(S, T) for some cut (S, T). For any flow f′ we have |f′| ≤ c(S, T) = |f|, so no\nflow can exceed f. Hence f is a maximum flow.\nSince (1) ⇔ (2) ⇔ (3), the maximum flow equals the minimum cut. This proves the theorem.\nExample\nThe network has source s = a and sink t = z, and its maximum flow is 13. The method is to run a\nflow algorithm first to get the maximum flow, then find the minimum cut. Separating s from t\ntakes a minimum of three cut edges:\nCut edge Capacity\nb→d 4\nc→z 3\ne→z 6\nTotal 13 = maximum flow\nAfter the cut, a, b, c and e stay on one side and d and z on the other."
+}

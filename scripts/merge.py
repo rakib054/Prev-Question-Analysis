@@ -230,6 +230,8 @@ def main():
             warn(f'question "{q["id"]}" has no keywords')
         for fig in q.get("figures") or []:
             src = (fig.get("src") or "").lstrip("/")
+            if fig.get("text") and not src:
+                continue
             if not src or not (ROOT / src).is_file():
                 warn(f'question "{q["id"]}": figure file not found: {fig.get("src")!r}')
             if not fig.get("alt"):

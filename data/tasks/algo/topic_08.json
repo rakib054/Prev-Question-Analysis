@@ -1,0 +1,240 @@
+{
+  "topic_id": 8,
+  "keyword": "#P_NP_Nondeterministic",
+  "topic_name": "P, NP, NP-Hard, Nondeterministic Algorithms & Turing Machine",
+  "lecture_id": 1,
+  "lecture_title": "Shakhawat Sir's Lecture",
+  "source_reference": "Lecture 8 - Introduction to P-NP Problems and Turing Machine.pdf",
+  "question_count": 12,
+  "questions": [
+    {
+      "id": "algo-2024-q2a",
+      "section": "A",
+      "qno": 2,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Explain the relation among P, NP, NP-hard and NP-complete. Also explain why Boolean Satisfiability Problem is considered fundamental in the study of NP-complete problems.",
+      "figures": [],
+      "keywords": [
+        "#P_NP_Nondeterministic"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2023-q1c",
+      "section": "A",
+      "qno": 1,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Define NP-hard and NP-complete problems using examples.",
+      "figures": [],
+      "keywords": [
+        "#P_NP_Nondeterministic"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2023-q2d",
+      "section": "A",
+      "qno": 2,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "Explain whether every NP problem is also in P, and discuss the significance of the P vs NP question with examples.",
+      "figures": [],
+      "keywords": [
+        "#P_NP_Nondeterministic"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2022-q7b",
+      "section": "B",
+      "qno": 7,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Develop a non-deterministic polynomial time algorithm for sorting a list of numbers. Also, find the time complexity of it.",
+      "figures": [],
+      "keywords": [
+        "#P_NP_Nondeterministic"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2021-q6a",
+      "section": "B",
+      "qno": 6,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Establish the relation among P, NP, NP-hard and NP-complete.",
+      "figures": [],
+      "keywords": [
+        "#P_NP_Nondeterministic"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2021-q6b",
+      "section": "B",
+      "qno": 6,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Develop a nondeterministic polynomial time algorithm for sum of subset problem. Also, find the time complexity of it.",
+      "figures": [],
+      "keywords": [
+        "#P_NP_Nondeterministic"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2021-q8c",
+      "section": "B",
+      "qno": 8,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Is there any problem in NP such that if we showed it to be in P, then that would imply that P = NP? If yes, prove that.",
+      "figures": [],
+      "keywords": [
+        "#P_NP_Nondeterministic"
+      ],
+      "type": "proof",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2019-q8a",
+      "section": "B",
+      "qno": 8,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Why do we need non-deterministic algorithm? Convert a deterministic search into a non-deterministic search.",
+      "figures": [],
+      "keywords": [
+        "#P_NP_Nondeterministic"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2019-q8b",
+      "section": "B",
+      "qno": 8,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Justify the statement — \"the Halting Problem is a NP-hard problem that is not NP.\"",
+      "figures": [],
+      "keywords": [
+        "#P_NP_Nondeterministic"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2017-q7a",
+      "section": "B",
+      "qno": 7,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Define NP-hard and NP-Complete problems using example(s).",
+      "figures": [],
+      "keywords": [
+        "#P_NP_Nondeterministic"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2017-q7b",
+      "section": "B",
+      "qno": 7,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Justify the statement — \"All P problems are always NP\".",
+      "figures": [],
+      "keywords": [
+        "#P_NP_Nondeterministic"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2016-q5d",
+      "section": "B",
+      "qno": 5,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "What do you mean by P, NP and NP-hard and NP-complete problems?",
+      "figures": [],
+      "keywords": [
+        "#P_NP_Nondeterministic"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    }
+  ],
+  "reference_text_snippet": "--- Page 1 ---\nIntroduction to P-NP Problems \nand Turing machine\n\n--- Page 2 ---\nThe Complexity of NP Problems\n• Some problems are so complex that even the most powerful \ncomputers would take thousands of years to solve.\n• Top computer scientists couldn’t solve these problems efficiently, \neven with relentless effort.\n• Current computational limitations and time requirements (thousands \nof years even for powerful computers).\n• Announcement of million-dollar prizes for solving NP problems.\n\n--- Page 3 ---\nThe Categorization of NP Problems\n• Due to their difficulty, these problems were categorized into groups \nlike NP-complete and NP-hard.\n• The aim is to understand that these problem types remain unsolved \nin polynomial time.\n\n--- Page 4 ---\nExamples and Significance of Solving NP \nProblems\n• Finding the longest path in a graph.\n• Coloring a graph with only three colors.\n• These problems can't currently be solved efficiently with larger \ninputs.\n• If we find a polynomial-time algorithm for any NP-complete problem, \nthen every problem in NP can be solved in polynomial time.\n• This would transform computer science, making seemingly impossible \ntasks solvable instantly.\n\n--- Page 5 ---\nWhat is a Turing Machine?\n• Proposed by Alan Turing in 1936.\n• A “hypothetical” machine; theoretical only, never built.\n• Capable of simulating algorithms to solve problems.\n\n--- Page 6 ---\nThe Concept of Computability\n• Turing wanted to understand what it means for a problem to be \n“computable.”\n• Computable problem: A problem with instructions (algorithm) that a \nmachine can follow to complete a task.\n• Whether a machine can follow an algorithm depends on its \ncapabilities.\n\n--- Page 7 ---\nTuring-Computable Problems\n• Problems solvable by a Turing machine are “Turing-computable.”\n• If a problem isn’t Turing-computable, it’s unsolvable by computers.\n\n--- Page 8 ---\nHow a Turing Machine Works\n• Has an infinitely long tape.\n• A “head” that points to a position on the tape, representing the \nproblem’s “state.”\n• Transitions between states depend on the “transition diagram” of the \nproblem.\n• A diagram that shows the rules for moving between states.\n• Determines which state to go to for each input condition.\n• Guides the Turing machine in solving a problem step-by-step.\n\n--- Page 9 ---\nRelevance to Modern Computers\n• Modern computers are Turing-computable.\n• If a problem can’t be solved by a Turing machine, it’s unsolvable by a \ncomputer.\n\n--- Page 10 ---\nNon-Deterministic Turing Machine (NDTM)\n• NDTM allows conflicting instructions for the same input and state.\n• Example: “If in state 10 with ‘A’, go left” and “If in state 10 with ‘A’, \ngo right” simultaneously.\n• In such cases, the machine relies on guesses, choosing a random \npath.\n\n--- Page 11 ---\nHow NDTM Makes Decisions\n• NDTM might select a path that leads to an incorrect outcome due to \nrandom guessing.\n• The objective is to identify if any correct sequence of decisions can \nlead to a solution.\n• If the outcome is positive, a solution exists. However, a negative \noutcome doesn’t rule out the possibility of a solution.\n\n--- Page 12 ---\nWhy It’s Called Non-Deterministic\n• NDTMs are “non-deterministic” because they don’t have a set, \npredictable path.\n• This lack of certainty differentiates NDTMs from deterministic \nmachines.\n• NDTMs may or may not give correct results every time.\n\n--- Page 13 ---\nDeterministic Turing Machine (DTM)\n• In DTMs, each situation has a specific instruction with no conflicting \npaths.\n• There is a predefined direction for every input-state combination.\n• DTMs ensure a clear, consistent path in computation.\n\n--- Page 14 ---\nModern Computers and Determinism\n• Modern computers are equivalent to DTMs.\n• They do not operate with non-deterministic instruction sets.\n• Determinism is essential for reliable computation in today’s \ncomputers.\n\n--- Page 15 ---\nPolynomial Complexity\n• Polynomial complexity describes problems whose growth rate is a \npower of the input size.\n• Examples include O(n), O(n log n), and O(n^3).\n• Polynomial complexity is essential in evaluating algorithm efficiency.\n\n--- Page 16 ---\nP (Polynomial) Problems\n• Solvable in polynomial time using a deterministic Turing machine.\n• Examples: Shortest path problem, minimum spanning tree related \ndecisions.\n• If provided with a “certificate,” solutions can also be verified in \npolynomial time.\n\n--- Page 17 ---\nWhat is a Certificate?\n• A certificate is a sequence or path that allows easy verification of a \nsolution.\n• Example: In the Euler path problem, the certificate is an edge \nsequence (e_1, e_2,…, e_K).\n• Verifying a certificate can be done in O(E) time, where E is the \nnumber of edges.\n\n--- Page 18 ---\nCharacteristics of P Problems\n• P problems can be solved in polynomial time.\n• Solutions, or certificates, can be verified in polynomial time.\n• These problems are computationally efficient to solve and verify.\n\n--- Page 19 ---\nNP (Non-deterministic Polynomial) Problems\n• NP problems can be verified in polynomial time.\n• Example: Hamiltonian path problem, where each node in a graph is \nvisited only once.\n• However, no polynomial algorithm is known for solving NP problems.\n\n--- Page 20 ---\nVerification vs. Solution in NP Problems\n• NP solutions can be verified in polynomial time but not necessarily \nsolved in polynomial time.\n• Hamiltonian path sequence can be verified easily, but finding such a \npath is complex.\n\n--- Page 21 ---\nExponential Complexity in NP Problems\n• Without a polynomial solution, we use exponential algorithms, such \nas O(2^n) or (k^n).\n• These complexities suggest checking all possibilities, often via brute-\nforce.\n• Common approach: backtracking to explore possible solutions.\n\n--- Page 22 ---\nRecape NP Problems\n• Definition: Problems verifiable in polynomial time using a \ndeterministic Turing machine.\n• Example: Hamiltonian Path Problem - visiting all nodes in a graph \nwithout revisiting any.\n• Challenge: No known polynomial algorithm for solving all NP \nproblems.\n\n--- Page 23 ---\nExponential Complexity in NP Problems\n• Explanation: Without polynomial solutions, NP problems use \nexponential algorithms.\n• Complexity: O(2^n) or (k^n) - suggesting brute-force search.\n• Solution Method: Often solved using backtracking to explore possible \nsolutions.\n\n--- Page 24 ---\nThe Question of P = NP\n• P vs. NP: All P problems are within NP since they’re verifiable in polynomial time.\n• Key Question: Can every NP problem be solved in polynomial time, \nmaking it a P problem?\n• Uncertainty: We don’t yet know if P = NP or P ≠ NP.\n\n--- Page 25 ---\nP = NP is an Open Problem\n• Significance: It’s one of the most famous open problems in computer \nscience.\n• Millennium Prize: Listed by the Clay Mathematics Institute, with a $1 \nmillion reward for solving it.\n• Current Belief: Many believe P ≠ NP, but this is not yet to be proven \nscientifically.\n\n--- Page 26 ---\nNP-Hard Problems\n• Definition: Problems that are at least as challenging as NP problems.\n• Conversion Method: If we can convert an NP problem (A) into \nanother problem (B) in polynomial time, then B is at least as hard as \nA.\n• Verification: NP-hard problems might not be verifiable in polynomial \ntime, unlike NP problems.\n\n--- Page 27 ---\nComparison Between NP and NP-Hard\n• NP Problems: Can’t be solved in polynomial time but can be verified.\n• NP-Hard Problems: Can’t be solved in polynomial time, and \nverification may or may not be possible.\n\n--- Page 28 ---\nNP-Complete Problems\n• Definition: A problem is NP-complete if it is both NP-hard and within \nthe NP category.\n• Conversion and Verification:\n• Every problem in NP can be reduced to an NP-complete problem in \npolynomial time.\n• Their solutions (certificates) can be verified in polynomial time.\n\n--- Page 29 ---\nVisual Representation\n• Diagram:\n• Yellow circle for NP problems.\n• Blue area for NP-complete problems (intersection of NP and NP-hard).\n• NP-hard problems outside NP, which can’t be verified in polynomial time.\n\n--- Page 30 ---\nProving a Problem is NP-Hard\n• Definition: Convert a problem into a well-known NP-complete \nproblem.\n• Example: \n• Longest Path Problem: Find the longest path in a graph without revisiting \nnodes.\n• Conversion: Hamiltonian Path(NP-complete problem) to Longest Path \n(find path with k edges where k = n – 1).\n• Implication: If Hamiltonian Path is unsolvable in polynomial time, so \nsame as Longest Path.\n\n--- Page 31 ---\nDecision vs. Optimization Problems\n• Decision Problems: Require a yes/no answer.\n• Example: “Can A reach B in 10 seconds?”\n• Optimization Problems: Aim to minimize or maximize the result.\n• Example: “What’s the minimum time to reach B from A?”\n• Conversion: Optimization problems can be rephrased as decision problems.\n\n--- Page 32 ---\nThe First NP-Complete Problem\n• Importance: The first NP-complete problem lets us categorize others \nby conversion\n• Example: Boolean Satisfiability Problem (SAT)\n• Given conditions for Boolean variables, assign values to make all \nconditions true.\n• k-SAT:\n• 2-SAT is solvable in polynomial time.\n• 3-SAT is NP-complete.\n• k-SAT for fixed k>=3 is NP-complete.\n\n--- Page 33 ---\nCook–Levin Theorem\n• Theorem: Cook and Levin proved that k-SAT is NP-complete, the first \nof its kind.\n• Impact: Laid the foundation for NP-complete problem classification.\n• Recognition: Cook received the Turing Award for this foundational \nwork.\n\n--- Page 34 ---\nP = NP?\n• Open Question: Solving k-SAT in polynomial time would demonstrate \nP = NP.\n• Significance: Solving this would place a researcher among the ranks \nof Einstein and Newton.\n\n--- Page 35 ---\nCriteria NP-Complete NP-Hard\nDefinition Problems that are both in NP and \nas hard as any problem in NP.\nProblems that are at least as hard as the \nhardest problems in NP but may not \nnecessarily be in NP.\nBelongs to NP Class\nYes, because NP-complete \nproblems are verifiable in \npolynomial time by a non-\ndeterministic Turing machine.\nNot necessarily; NP-hard problems can be \noutside NP, meaning they might not even be \nverifiable in polynomial time.\nVerification Solutions can be verified in \npolynomial time.\nSolutions are not guaranteed to be verifiable in \npolynomial time.\nExamples Traveling Salesman (Decision \nVersion), Knapsack, 3-SAT\nHalting Problem, Traveling Salesman \n(Optimization Version)\nReduction\nAny NP problem can be reduced to \nany NP-complete problem in \npolynomial time.\nAny NP problem can be reduced to an NP-hard \nproblem, but not all NP-hard problems can be \nreduced to an NP-complete problem.\nImplication\nIf a polynomial-time solution is \nfound for any NP-complete \nproblem, all NP problems can be \nsolved in polynomial time.\nFinding a polynomial-time solution for an NP-\nhard problem does not imply a solution for all \nNP problems.\nUse Cases Used as benchmarks to test \nalgorithms for NP problems.\nCommonly found in real-world applications, \noften solved using approximation algorithms.\n\n--- Page 36 ---\nTuring’s Halting Problem\n• Definition: Determine if a given program will ever stop or run \nindefinitely.\n• Complexity: NP-hard, not solvable or verifiable in polynomial time.\n• Remains one of the foundational problems in computational theory.\n\n--- Page 37 ---\nNP Problems in Programming Contests\n• Common Strategy: Use reduced input sizes or special conditions.\n• Allows backtracking solutions within 3-10 seconds.\n• Example: Handling complex NP problems in time-limited contest \nenvironments.\n\n--- Page 38 ---\nChallenges in Real-Life NP Problems\n• Lack of Polynomial Solutions: Many real-life problems lack efficient, \npolynomial-time solutions.\n• Scientific Focus: Enhancing exponential-time solutions to make them \nmore practical."
+}

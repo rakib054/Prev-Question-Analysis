@@ -1,0 +1,363 @@
+{
+  "topic_id": 18,
+  "keyword": "#ShortestPathAlgorithms",
+  "topic_name": "Shortest Path Algorithms (Dijkstra, Bellman-Ford, Floyd-Warshall & Johnson's)",
+  "lecture_id": 2,
+  "lecture_title": "Nihal Sir's Lecture",
+  "source_reference": "Algorithm Notes & Graph Algorithms Syllabus",
+  "question_count": 15,
+  "questions": [
+    {
+      "id": "algo-2024-q1b",
+      "section": "A",
+      "qno": 1,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "A city traffic management authority wants to design a navigation system to compute the shortest travel time between intersections. The road network is represented as a weighted directed graph, where some roads may have negative weights due to traffic incentives, but no negative cycle exists. Apply the appropriate algorithm on the given graph to compute the shortest path from S vertex as the source.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2024-q1b.png",
+          "alt": "Weighted directed graph with 5 vertices: S, B, C, D, E (Source = S). Directed edges (u -> v : weight): S -> B (5), S -> C (1), S -> D (2), C -> D (4), D -> C (-1), B -> D (2), B -> E (-2), E -> B (3), D -> E (4), E -> C (3).",
+          "text": "Weighted directed graph with 5 vertices: S, B, C, D, E (Source = S). Directed edges (u -> v : weight): S -> B (5), S -> C (1), S -> D (2), C -> D (4), D -> C (-1), B -> D (2), B -> E (-2), E -> B (3), D -> E (4), E -> C (3)."
+        }
+      ],
+      "keywords": [
+        "#ShortestPathAlgorithms"
+      ],
+      "type": "design",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2024-q3c",
+      "section": "A",
+      "qno": 3,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Apply the Floyd-Warshall algorithm on the weighted directed graph shown in the following figure. Show the matrix (all pair) D^k that results for each iteration of the outer loop.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2024-q3c.png",
+          "alt": "Weighted directed graph with 6 vertices: 1, 2, 3, 4, 5, 6. Directed edges (u -> v : weight): 2 -> 1 (1), 4 -> 1 (-4), 1 -> 5 (-1), 2 -> 4 (2), 4 -> 5 (3), 5 -> 2 (7), 3 -> 2 (2), 6 -> 2 (5), 6 -> 3 (10), 3 -> 6 (-8).",
+          "text": "Weighted directed graph with 6 vertices: 1, 2, 3, 4, 5, 6. Directed edges (u -> v : weight): 2 -> 1 (1), 4 -> 1 (-4), 1 -> 5 (-1), 2 -> 4 (2), 4 -> 5 (3), 5 -> 2 (7), 3 -> 2 (2), 6 -> 2 (5), 6 -> 3 (10), 3 -> 6 (-8)."
+        }
+      ],
+      "keywords": [
+        "#ShortestPathAlgorithms"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2023-q4d",
+      "section": "A",
+      "qno": 4,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "Find the shortest path from the following graph by using Bellman-Ford algorithm. Consider A is the source node.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2023-q4d.png",
+          "alt": "Weighted directed graph with 5 vertices: A, B, C, D, E (Source = A). Directed edges (u -> v : weight): A -> B (5), A -> C (1), A -> D (2), C -> D (4), D -> C (-1), B -> D (2), B -> E (-2), E -> B (3), D -> E (4), E -> C (3).",
+          "text": "Weighted directed graph with 5 vertices: A, B, C, D, E (Source = A). Directed edges (u -> v : weight): A -> B (5), A -> C (1), A -> D (2), C -> D (4), D -> C (-1), B -> D (2), B -> E (-2), E -> B (3), D -> E (4), E -> C (3)."
+        }
+      ],
+      "keywords": [
+        "#ShortestPathAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2023-q6a",
+      "section": "B",
+      "qno": 6,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Find the shortest path between all pair of nodes using Johnson's algorithm in the following graph. Explain how the Bellman-Ford and Dijkstra's algorithm are applied.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2023-q6a.png",
+          "alt": "Weighted directed graph with 4 vertices: A, B, C, D. Directed edges (u -> v : weight): A -> B (4), A -> D (2), B -> C (1), B -> D (3), C -> D (-5).",
+          "text": "Weighted directed graph with 4 vertices: A, B, C, D. Directed edges (u -> v : weight): A -> B (4), A -> D (2), B -> C (1), B -> D (3), C -> D (-5)."
+        }
+      ],
+      "keywords": [
+        "#ShortestPathAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2022-q2c",
+      "section": "A",
+      "qno": 2,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Apply the Floyd-Warshall algorithm on the weighted directed graph shown in the following figure. Show the matrix (all pair) D^k that results for each iteration of the outer loop.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2022-q2c.png",
+          "alt": "Weighted directed graph with 6 vertices: 1, 2, 3, 4, 5, 6. Directed edges (u -> v : weight): 2 -> 1 (1), 4 -> 1 (-4), 1 -> 5 (-1), 2 -> 4 (2), 4 -> 5 (3), 5 -> 2 (7), 3 -> 2 (2), 6 -> 2 (5), 6 -> 3 (10), 3 -> 6 (-8).",
+          "text": "Weighted directed graph with 6 vertices: 1, 2, 3, 4, 5, 6. Directed edges (u -> v : weight): 2 -> 1 (1), 4 -> 1 (-4), 1 -> 5 (-1), 2 -> 4 (2), 4 -> 5 (3), 5 -> 2 (7), 3 -> 2 (2), 6 -> 2 (5), 6 -> 3 (10), 3 -> 6 (-8)."
+        }
+      ],
+      "keywords": [
+        "#ShortestPathAlgorithms"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2021-q2d",
+      "section": "A",
+      "qno": 2,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "Run the Floyd-Warshall algorithm on the weighted directed graph shown in the following figure. Show the matrix (All pair) D^k that results for each iteration of the outer loop.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2021-q2d.png",
+          "alt": "Weighted directed graph with 5 vertices: 1, 2, 3, 4, 5. Directed edges (u -> v : weight): 1 -> 2 (3), 1 -> 3 (8), 1 -> 5 (-4), 2 -> 4 (1), 2 -> 5 (7), 3 -> 2 (4), 4 -> 1 (2), 4 -> 3 (-5), 5 -> 4 (6).",
+          "text": "Weighted directed graph with 5 vertices: 1, 2, 3, 4, 5. Directed edges (u -> v : weight): 1 -> 2 (3), 1 -> 3 (8), 1 -> 5 (-4), 2 -> 4 (1), 2 -> 5 (7), 3 -> 2 (4), 4 -> 1 (2), 4 -> 3 (-5), 5 -> 4 (6)."
+        }
+      ],
+      "keywords": [
+        "#ShortestPathAlgorithms"
+      ],
+      "type": "code",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2020-q6c",
+      "section": "B",
+      "qno": 6,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "What is Negative Weight cycle? How does Bellman-Ford solve the negative cycle's problem?",
+      "figures": [],
+      "keywords": [
+        "#ShortestPathAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2020"
+    },
+    {
+      "id": "algo-2019-q2d",
+      "section": "A",
+      "qno": 2,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "Run the Floyd-Warshall algorithm on the weighted directed graph shown in the following figure. Show the Matrix (All pair) D^k that results for each iteration of the outer loop.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2019-q2d.png",
+          "alt": "Weighted directed graph with 6 vertices: 1, 2, 3, 4, 5, 6. Directed edges (u -> v : weight): 2 -> 1 (1), 4 -> 1 (-4), 1 -> 5 (-1), 2 -> 4 (2), 4 -> 5 (3), 5 -> 2 (7), 3 -> 2 (2), 6 -> 2 (5), 6 -> 3 (10), 3 -> 6 (-8).",
+          "text": "Weighted directed graph with 6 vertices: 1, 2, 3, 4, 5, 6. Directed edges (u -> v : weight): 2 -> 1 (1), 4 -> 1 (-4), 1 -> 5 (-1), 2 -> 4 (2), 4 -> 5 (3), 5 -> 2 (7), 3 -> 2 (2), 6 -> 2 (5), 6 -> 3 (10), 3 -> 6 (-8)."
+        }
+      ],
+      "keywords": [
+        "#ShortestPathAlgorithms"
+      ],
+      "type": "code",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2019"
+    },
+    {
+      "id": "algo-2018-q6a",
+      "section": "B",
+      "qno": 6,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Consider the following directed, weighted graph.\n(i) Even though the graph has negative weight edges, step through Dijkstra's algorithm to calculate shortest paths from A to every other vertex.\n(ii) Dijkstra's algorithm found the wrong path to some of the vertices. For just the vertices where the wrong path was computed, indicate both the path that was computed and the correct path.\n(iii) What single edge could be removed from the graph such that Dijkstra's algorithm would happen to compute correct answers for all vertices in the remaining graph.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2018-q6a.png",
+          "alt": "Weighted directed graph with 7 vertices: A, B, C, D, E, F, G (contains negative weights). Directed edges (u -> v : weight): A -> B (2), A -> C (7), A -> E (12), E -> A (-4), B -> C (3), B -> D (2), C -> D (-1), C -> E (2), E -> G (-7), D -> F (2), D -> G (3), F -> G (2).",
+          "text": "Weighted directed graph with 7 vertices: A, B, C, D, E, F, G (contains negative weights). Directed edges (u -> v : weight): A -> B (2), A -> C (7), A -> E (12), E -> A (-4), B -> C (3), B -> D (2), C -> D (-1), C -> E (2), E -> G (-7), D -> F (2), D -> G (3), F -> G (2)."
+        }
+      ],
+      "keywords": [
+        "#ShortestPathAlgorithms"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2017-q8c",
+      "section": "B",
+      "qno": 8,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Find the shortest path from the following graph in Fig. 8(c) by using Bellman-Ford algorithm. (Consider A as source).",
+      "figures": [
+        {
+          "src": "images/algo/algo-2017-q8c.png",
+          "alt": "Fig. 8(c): Weighted directed graph with 5 vertices: A, B, C, D, E (Source = A). Directed edges (u -> v : weight): A -> B (5), A -> C (1), A -> D (2), C -> D (4), D -> C (-1), B -> D (2), B -> E (-2), E -> B (3), D -> E (4), E -> C (3).",
+          "text": "Fig. 8(c): Weighted directed graph with 5 vertices: A, B, C, D, E (Source = A). Directed edges (u -> v : weight): A -> B (5), A -> C (1), A -> D (2), C -> D (4), D -> C (-1), B -> D (2), B -> E (-2), E -> B (3), D -> E (4), E -> C (3)."
+        }
+      ],
+      "keywords": [
+        "#ShortestPathAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2016-q2d",
+      "section": "A",
+      "qno": 2,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "In the Floyd-Warshall all-pairs shortest algorithm, there are three nested loops. There are six possible permutations of these three loops. Which ones provide a correct algorithm?",
+      "figures": [],
+      "keywords": [
+        "#ShortestPathAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2016-q6a",
+      "section": "B",
+      "qno": 6,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Write down the relaxation condition of single source shortest path algorithm. Find the shortest path between A to C for the following graph. Consider node A as source vertex. If the weight between B to A changed to −2, then what will happen?",
+      "figures": [
+        {
+          "src": "images/algo/algo-2016-q6a.png",
+          "alt": "Weighted directed graph with 5 vertices: A, B, C, D, E (Source = A). Directed edges (u -> v : weight): B -> A (-1), A -> B (2), A -> C (2), A -> D (1), B -> C (3), B -> E (-3), C -> D (-1), D -> C (5), C -> E (3), E -> D (4).",
+          "text": "Weighted directed graph with 5 vertices: A, B, C, D, E (Source = A). Directed edges (u -> v : weight): B -> A (-1), A -> B (2), A -> C (2), A -> D (1), B -> C (3), B -> E (-3), C -> D (-1), D -> C (5), C -> E (3), E -> D (4)."
+        }
+      ],
+      "keywords": [
+        "#ShortestPathAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2015-q1c",
+      "section": "A",
+      "qno": 1,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Write the Dijkstra's algorithm to find the shortest path from a source node to all other nodes in a weighted graph.",
+      "figures": [],
+      "keywords": [
+        "#ShortestPathAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    },
+    {
+      "id": "algo-2015-q7a",
+      "section": "B",
+      "qno": 7,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What is Negative Weight Cycle? How is Bellman-Ford solving the Negative Cycle problem?",
+      "figures": [],
+      "keywords": [
+        "#ShortestPathAlgorithms"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    },
+    {
+      "id": "algo-2015-q7b",
+      "section": "B",
+      "qno": 7,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Consider the instance of the shortest path problem shown below. The number labeling an arc indicates the length of the arc. The table below lists the y_v^(i) values obtained by running the first one iteration of the Bellman-Ford algorithm with s = 1. Continue the algorithm from this point to compute y(3), y(4), y(5), and y(6). Does the final vector y(6) give the feasible potentials?",
+      "figures": [
+        {
+          "src": "images/algo/algo-2015-q7b.png",
+          "alt": "Weighted directed graph with 6 vertices: 1, 2, 3, 4, 5, 6 (Source s = 1). Directed edges (u -> v : weight): 1 -> 3 (2), 1 -> 5 (4), 1 -> 6 (1), 6 -> 1 (1), 3 -> 2 (0), 3 -> 4 (4), 4 -> 1 (-4), 4 -> 2 (-2), 5 -> 4 (0), 6 -> 3 (5), 2 -> 6 (-2), 5 -> 6 (5), 6 -> 4 (4).\n\nTable:\ni \\ v | 1 | 2 | 3 | 4 | 5 | 6\n0 | 0 | ∞ | ∞ | ∞ | ∞ | ∞\n1 | 0 | ∞ | 2 | ∞ | 4 | 1",
+          "text": "Weighted directed graph with 6 vertices: 1, 2, 3, 4, 5, 6 (Source s = 1). Directed edges (u -> v : weight): 1 -> 3 (2), 1 -> 5 (4), 1 -> 6 (1), 6 -> 1 (1), 3 -> 2 (0), 3 -> 4 (4), 4 -> 1 (-4), 4 -> 2 (-2), 5 -> 4 (0), 6 -> 3 (5), 2 -> 6 (-2), 5 -> 6 (5), 6 -> 4 (4).\n\nTable:\ni \\ v | 1 | 2 | 3 | 4 | 5 | 6\n0 | 0 | ∞ | ∞ | ∞ | ∞ | ∞\n1 | 0 | ∞ | 2 | ∞ | 4 | 1"
+        }
+      ],
+      "keywords": [
+        "#ShortestPathAlgorithms"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    }
+  ],
+  "reference_text_snippet": "--- Page 43 ---\nPage 11 of 14\nIn the worst case the result is 2 × TSP, which is why this is called a 2-approximation algorithm.\nBacktracking vs Branch and Bound\nBacktracking Branch and Bound\nProblem type Decision / feasibility Optimization\nGoal Find any or all valid solutions Find the best (optimal) solution\nPruning uses Implicit constraints Bounding function\nCriterion\nfunction\nChecks whether a partial solution\nis valid\nEvaluates the quality (cost or profit) of\nsolutions\nBounding\nfunction\nNot mandatory Mandatory\nExplored using DFS BFS / DFS\nExamples N-Queens, Sudoku TSP, 0/1 knapsack\nFlow algorithms and the Ford–Fulkerson method\nA flow algorithm computes the maximum feasible flow from a source s to a sink t in a flow\nnetwork. The flow must respect the capacity of every edge, and flow must be conserved at\nintermediate vertices.\nThe Ford–Fulkerson method is built on augmenting paths. It repeatedly finds an augmenting path\nin the residual graph and increases the flow along that path by its bottleneck capacity, until no\naugmenting path exists.\nTerm Meaning\nSource The vertex with all outward edges and no inward edge\nSink The vertex with all inward edges and no outward edge\nFlow Written f/c: the calculated flow over the capacity, for example 4/5\nAugmenting pathAny path from the source to the sink, for example 1→2→5→7\nBottleneck\ncapacity\nThe minimum capacity of any edge on the path. For 1→2→5→7 the capacities\nare 7, 5, 10, so the bottleneck is 5\nResidual\ncapacity\nOriginal capacity minus current flow. For an edge with 4/5 it is 5 − 4 = 1\nTwo rules every flow must obey: stay within capacity, and what enters an intermediate vertex\nmust leave it.\n\n--- Page 44 ---\nPage 12 of 14\nWorked example\nThe network has source 1 and sink 7. Capacities: 1→2 = 7, 1→3 = 10, 2→3 = 1, 2→4 = 3, 2→5 = 5,\n3→4 = 2, 3→6 = 7, 4→5 = 3, 4→6 = 2, 5→6 = 2, 5→7 = 10, 6→7 = 4.\nStep 1: start with all flows at 0. Step 2: choose a path from source to sink and compute its\nbottleneck. Step 3: add that bottleneck to the flow on every edge of the path, then recompute\nthe residual capacities. An edge whose residual capacity reaches 0 is blocked and cannot be\nused by later paths.\nRound Augmenting path Bottleneck Total flow Newly blocked edge\n1 1→2→5→7 5 5 2→5 (5/5)\n2 1→3→6→7 4 5 + 4 = 9 6→7 (4/4)\n3 1→2→4→5→7 2 9 + 2 = 11 1→2 (7/7), since 5 + 2 = 7\n4 1→3→4→5→7 1 11 + 1 = 12 4→5 (3/3)\nIn round 3 the edge 1→2 already carries 5 of its 7, so only 2 more units fit and the bottleneck is 2.\nAfter step 4 no unblocked path leads from the source to the sink, so the maximum flow is 5 + 4 +\n2 + 1 = 12.\nEdmonds–Karp algorithm\nEdmonds–Karp is a specific implementation of Ford–Fulkerson in which the augmenting path\nfrom source to sink is always the shortest path in the residual graph, found with BFS.\nFord–Fulkerson repeatedly finds an augmenting path from s to t, augments the flow, and stops\nwhen no path is left, but it does not say how to find the paths. Using DFS takes O(F·E) time,\nwhere E is the number of edges and F is the maximum flow. Edmonds–Karp uses BFS and gets a\nbetter bound that no longer depends on the capacity of any edge.\nEach round works like this:\n Run a BFS that starts at the source and ends at the sink. Add every reachable neighbour to\nthe queue and proceed.\n Push the bottleneck capacity of the path found along it. Edges that become full are blocked.\n Repeat until no augmenting path is left.\n\n--- Page 45 ---\nPage 13 of 14\nWorked example\nIn the notes' network the source S has three neighbours, so the search explores them one after\nanother. Each round finds one path and fills the edge that leaves S: capacities 5, 10 and 5 end up\nas 5/5, 10/10 and 5/5.\nRound Flow added (bottleneck) Total flow\n1 5 5\n2 10 15\n3 5 20\nNo augmenting paths are left, so Edmonds–Karp stops. The maximum flow is the sum of the\nbottleneck values:\nMax-Flow Min-Cut theorem\nThe largest flow a network can carry equals the capacity of its cheapest cut. A cut is a set of\nedges whose removal splits the network into two halves X and Y, with the source s in X and the\nsink t in Y. The minimum cut is the cut with the smallest total capacity, and that capacity equals\nthe maximum flow.\nTheorem. For a flow f in a network G with its residual graph, the following three statements are\nequivalent:\n f is a maximum flow in G.\n The residual graph has no augmenting path.\n |f| = c(S, T) for some cut (S, T) of G.\nThe proof goes around the cycle 1 ⇒ 2 ⇒ 3 ⇒ 1. In a residual graph an edge (u, v) carrying 20/20\nhas forward residual capacity 0, and a backward edge of capacity 20 appears, because that flow\ncan be undone.\nProof\n(1) ⇒ (2). Assume f is a maximum flow. If the residual graph had an augmenting path P, the flow\ncould be increased by its bottleneck capacity δ > 0. That gives a flow f′ with |f′| = |f| + δ > |f|,\nwhich contradicts the maximality of f. So the residual graph has no augmenting path.\n(2) ⇒ (3). Assume the residual graph has no augmenting path. Let S be every vertex reachable\nfrom s in the residual graph, and let T = V − S. Then s ∈  S and t ∈  T, so (S, T) is a cut. Take any\nedge (u, v) with u ∈  S and v ∈  T. Since v is not reachable, its residual capacity is zero, so the\nedge is full:\n\n--- Page 46 ---\nPage 14 of 14\nIn the other direction, every edge (v, u) with v ∈  T and u ∈  S carries f(v, u) = 0, otherwise a\nresidual edge would make v reachable. Using flow conservation, the flow leaving S equals the\nflow across the cut:\n(3) ⇒ (1). Assume |f| = c(S, T) for some cut (S, T). For any flow f′ we have |f′| ≤ c(S, T) = |f|, so no\nflow can exceed f. Hence f is a maximum flow.\nSince (1) ⇔ (2) ⇔ (3), the maximum flow equals the minimum cut. This proves the theorem.\nExample\nThe network has source s = a and sink t = z, and its maximum flow is 13. The method is to run a\nflow algorithm first to get the maximum flow, then find the minimum cut. Separating s from t\ntakes a minimum of three cut edges:\nCut edge Capacity\nb→d 4\nc→z 3\ne→z 6\nTotal 13 = maximum flow\nAfter the cut, a, b, c and e stay on one side and d and z on the other."
+}

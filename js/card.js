@@ -39,7 +39,7 @@ function zoom(fig) {
   const dlg = getLightbox();
   dlg.img.src = fig.src;
   dlg.img.alt = fig.alt || '';
-  dlg.caption.textContent = fig.alt || '';
+  dlg.caption.textContent = fig.alt || fig.text || '';
   if (typeof dlg.showModal === 'function') dlg.showModal(); else window.open(fig.src, '_blank');
 }
 
@@ -149,11 +149,32 @@ export function renderCard(q, ctx) {
   const body = h('div', { class: 'qtext md', html: renderMarkdown(q.text) });
 
   const figs = q.figures.length ? h('div', { class: 'qfigs' }, q.figures.map((f) => {
+    const descText = f.text || f.alt || '';
+    if (!f.src && descText) {
+      const isCode = descText.toLowerCase().includes('code segment') || descText.includes('{');
+      const isTable = descText.toLowerCase().includes('table') || descText.includes('|');
+      const badgeTitle = isCode ? 'Code Segment / Specification' : isTable ? 'Table / Matrix' : 'Figure (Text Description)';
+      return h('figure', { class: 'qfig fig-text-only' },
+        h('div', { class: 'fig-text-fallback' },
+          h('div', { class: 'fig-fallback-badge' }, badgeTitle),
+          h('pre', { class: 'fig-fallback-content' }, descText)
+        )
+      );
+    }
+
     const img = h('img', { src: f.src, alt: f.alt || '', loading: 'lazy', decoding: 'async' });
-    img.addEventListener('error', () => {
-      btn.replaceWith(h('p', { class: 'fig-missing' }, `Figure not found: ${f.src}`));
-    });
     const btn = h('button', { type: 'button', class: 'fig-btn', 'aria-label': `Zoom figure${f.alt ? ': ' + f.alt : ''}`, onclick: () => zoom(f) }, img);
+    img.addEventListener('error', () => {
+      if (descText) {
+        const fallback = h('div', { class: 'fig-text-fallback' },
+          h('div', { class: 'fig-fallback-badge' }, 'Figure (Text Description)'),
+          h('pre', { class: 'fig-fallback-content' }, descText)
+        );
+        btn.replaceWith(fallback);
+      } else {
+        btn.replaceWith(h('p', { class: 'fig-missing' }, `Figure not found: ${f.src}`));
+      }
+    });
     return h('figure', { class: 'qfig' }, btn);
   })) : null;
 

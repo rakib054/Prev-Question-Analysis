@@ -1,0 +1,490 @@
+{
+  "topic_id": 19,
+  "keyword": "#NetworkFlowAndMatching",
+  "topic_name": "Network Flow (Ford-Fulkerson, Edmonds-Karp, Relabel-to-Front) & Matching",
+  "lecture_id": 2,
+  "lecture_title": "Nihal Sir's Lecture",
+  "source_reference": "Algorithm Notes Nihal Sir (Soft Copy with Figures).pdf — Flow Algorithms & Matching",
+  "question_count": 22,
+  "questions": [
+    {
+      "id": "algo-2024-q6a",
+      "section": "B",
+      "qno": 6,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "At node X, there is a text file containing all the dates (01012026...31122026) of the year 2026, written sequentially with no spaces or any other symbols within dates or between the dates. Is it possible to encode the information in the text file in such a way that the information can be transmitted through the network to node Y within 5 minutes?",
+      "figures": [
+        {
+          "src": "images/algo/algo-2024-q6a.png",
+          "alt": "Directed flow network with 6 vertices: source X, sink Y, and intermediate nodes V1, V2, V3, V4. Directed edges (u -> v : capacity): X -> V1 (16), X -> V2 (13), V1 -> V2 (10), V2 -> V1 (4), V1 -> V3 (12), V3 -> V2 (9), V2 -> V4 (14), V4 -> V3 (7), V3 -> Y (20), V4 -> Y (4).",
+          "text": "Directed flow network with 6 vertices: source X, sink Y, and intermediate nodes V1, V2, V3, V4. Directed edges (u -> v : capacity): X -> V1 (16), X -> V2 (13), V1 -> V2 (10), V2 -> V1 (4), V1 -> V3 (12), V3 -> V2 (9), V2 -> V4 (14), V4 -> V3 (7), V3 -> Y (20), V4 -> Y (4)."
+        }
+      ],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2024"
+    },
+    {
+      "id": "algo-2023-q1b",
+      "section": "A",
+      "qno": 1,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Write down the differences between Ford-Fulkerson and Edmond-Karp algorithms. Apply Ford-Fulkerson algorithm for the network in following figure.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2023-q1b.png",
+          "alt": "Directed flow network with 6 vertices: A, B, C, D, E, S (Source = A, Sink = S). Directed edges (u -> v : capacity): A -> B (16), A -> D (13), B -> D (8), D -> B (4), B -> C (12), D -> C (9), D -> E (12), E -> C (6), C -> S (25), E -> S (3).",
+          "text": "Directed flow network with 6 vertices: A, B, C, D, E, S (Source = A, Sink = S). Directed edges (u -> v : capacity): A -> B (16), A -> D (13), B -> D (8), D -> B (4), B -> C (12), D -> C (9), D -> E (12), E -> C (6), C -> S (25), E -> S (3)."
+        }
+      ],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2023"
+    },
+    {
+      "id": "algo-2022-q6b",
+      "section": "B",
+      "qno": 6,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Identify the limitation of Ford-Fulkerson algorithm. How can it be resolved? Demonstrate with proper illustration.",
+      "figures": [],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2022-q7c",
+      "section": "B",
+      "qno": 7,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "How does the network flow problem help you to solve the maximum bipartite matching problem? Illustrate with an example.",
+      "figures": [],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2022-q8b",
+      "section": "B",
+      "qno": 8,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Prove the equality between the minimum cut capacity and the maximum flow value in a flow network with proper example.",
+      "figures": [],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "proof",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2022"
+    },
+    {
+      "id": "algo-2021-q5b",
+      "section": "B",
+      "qno": 5,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Describe the properties of network flow.",
+      "figures": [],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2021-q5c",
+      "section": "B",
+      "qno": 5,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Apply Edmonds-Karp algorithm to find the maximum flow of the following network. Specify the augmenting path, flow-network and residual network after each step.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2021-q5c.png",
+          "alt": "Directed flow network with 6 vertices: s (source), v1, v2, v3, v4, t (sink). Directed edges (u -> v : capacity): s -> v1 (16), s -> v3 (13), v1 -> v3 (10), v3 -> v1 (4), v1 -> v2 (12), v2 -> v3 (9), v3 -> v4 (14), v4 -> v2 (7), v2 -> t (20), v4 -> t (4).",
+          "text": "Directed flow network with 6 vertices: s (source), v1, v2, v3, v4, t (sink). Directed edges (u -> v : capacity): s -> v1 (16), s -> v3 (13), v1 -> v3 (10), v3 -> v1 (4), v1 -> v2 (12), v2 -> v3 (9), v3 -> v4 (14), v4 -> v2 (7), v2 -> t (20), v4 -> t (4)."
+        }
+      ],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2021-q7b",
+      "section": "B",
+      "qno": 7,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Let there are 5 jobs and 5 machines. Each job needs to be executed only one unit and can be completed by different machines. Each machine can execute only one job and a job can be appointed for only one machine. Find an assignment of machines for the following jobs in such that as many jobs as possible are executed.\n• J1(M2, M3) • J2(M2) • J3(M1, M4, M5) • J4(M3) • J5(M3, M4)\n[N.B. J1(M2, M3) denotes J1 can be executed either M2 or M3]",
+      "figures": [],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2021"
+    },
+    {
+      "id": "algo-2020-q4a",
+      "section": "B",
+      "qno": 4,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Apply Relabel-to-Front algorithm for the following network. Show each step of changing height and flow changing.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2020-q4a.png",
+          "alt": "Directed flow network with 6 vertices: 0, 1, 2, 3, 4, 5 (Source = 0, Sink = 5). Directed edges (u -> v : capacity): 0 -> 1 (16), 0 -> 2 (13), 1 -> 2 (10), 2 -> 1 (4), 1 -> 3 (12), 3 -> 2 (9), 2 -> 4 (14), 4 -> 3 (7), 3 -> 5 (20), 4 -> 5 (4).",
+          "text": "Directed flow network with 6 vertices: 0, 1, 2, 3, 4, 5 (Source = 0, Sink = 5). Directed edges (u -> v : capacity): 0 -> 1 (16), 0 -> 2 (13), 1 -> 2 (10), 2 -> 1 (4), 1 -> 3 (12), 3 -> 2 (9), 2 -> 4 (14), 4 -> 3 (7), 3 -> 5 (20), 4 -> 5 (4)."
+        }
+      ],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2020"
+    },
+    {
+      "id": "algo-2018-q6c",
+      "section": "B",
+      "qno": 6,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Describe in steps how the Ford-Fulkerson algorithm finds the maximum flow.",
+      "figures": [],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2018-q7c",
+      "section": "B",
+      "qno": 7,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "Define bipartite graph. Find the maximum matching using khokho idea of the following bipartite graph.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2018-q7c.png",
+          "alt": "Bipartite graph with two disjoint sets: Person = {1, 2, 3, 4, 5} and Job = {6, 7, 8, 9}. Undirected edges (Person - Job): 1 - 6, 1 - 7, 2 - 6, 3 - 7, 3 - 9, 4 - 7, 5 - 8, 5 - 9.",
+          "text": "Bipartite graph with two disjoint sets: Person = {1, 2, 3, 4, 5} and Job = {6, 7, 8, 9}. Undirected edges (Person - Job): 1 - 6, 1 - 7, 2 - 6, 3 - 7, 3 - 9, 4 - 7, 5 - 8, 5 - 9."
+        }
+      ],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2018-q8a",
+      "section": "B",
+      "qno": 8,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Consider the following max flow problem given by the push relabel algorithm. The distance labels are given at left, the numbers above or below the nodes are excesses, the numbers on the arcs are the residual capacities.\n(i) Is the labeling of the nodes valid? (ii) What are the admissible arcs? (iii) Which nodes are active? (iv) A potential method was used to prove the O(V^2E) time bound — what was the potential method? Apply the potential method to calculate the max flow of the following network.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2018-q8a.png",
+          "alt": "Push-Relabel max-flow distance-label height diagram with vertical height axis 0 to 5 on the left. Node heights: Height 5 = s; Height 2 = nodes 4 and 2; Height 1 = nodes 5 and 3; Height 0 = t. Directed residual arcs shown: s -> 4, s -> 2, 4 -> 5, 4 -> 2, 2 -> 3, 5 -> 3, 5 -> t, 3 -> t. (Note: specific numeric node excesses and arc residual capacities were faint/unreadable in the original 2018 exam scan.)",
+          "text": "Push-Relabel max-flow distance-label height diagram with vertical height axis 0 to 5 on the left. Node heights: Height 5 = s; Height 2 = nodes 4 and 2; Height 1 = nodes 5 and 3; Height 0 = t. Directed residual arcs shown: s -> 4, s -> 2, 4 -> 5, 4 -> 2, 2 -> 3, 5 -> 3, 5 -> t, 3 -> t. (Note: specific numeric node excesses and arc residual capacities were faint/unreadable in the original 2018 exam scan.)"
+        }
+      ],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "proof",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2018-q8b",
+      "section": "B",
+      "qno": 8,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Write down the differences between Ford-Fulkerson and Edmonds-Karp algorithm. Apply Ford-Fulkerson algorithm for the network in following figure.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2018-q8b.png",
+          "alt": "Directed flow network with 6 vertices: A, B, C, D, E, S (Source = A, Sink = S). Directed edges (u -> v : capacity): A -> B (16), A -> D (13), B -> D (8), D -> B (4), B -> C (12), D -> C (9), D -> E (12), E -> C (6), C -> S (25), E -> S (3).",
+          "text": "Directed flow network with 6 vertices: A, B, C, D, E, S (Source = A, Sink = S). Directed edges (u -> v : capacity): A -> B (16), A -> D (13), B -> D (8), D -> B (4), B -> C (12), D -> C (9), D -> E (12), E -> C (6), C -> S (25), E -> S (3)."
+        }
+      ],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2018"
+    },
+    {
+      "id": "algo-2017-q8a",
+      "section": "B",
+      "qno": 8,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What do you understand by max-flow network?",
+      "figures": [],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2017-q8b",
+      "section": "B",
+      "qno": 8,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "What are the differences between Ford-Fulkerson and Edmonds-Karp algorithm? Apply Ford-Fulkerson algorithm for the network in Fig. 8(b). Find (i) Max flow (ii) Min cut.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2017-q8b.png",
+          "alt": "Fig. 8(b): Directed flow network with 6 vertices: A, B, C, D, E, S (Source = A, Sink = S). Directed edges (u -> v : capacity): A -> B (16), A -> D (13), B -> D (8), D -> B (4), B -> C (12), D -> C (9), D -> E (12), E -> C (6), C -> S (25), E -> S (3).",
+          "text": "Fig. 8(b): Directed flow network with 6 vertices: A, B, C, D, E, S (Source = A, Sink = S). Directed edges (u -> v : capacity): A -> B (16), A -> D (13), B -> D (8), D -> B (4), B -> C (12), D -> C (9), D -> E (12), E -> C (6), C -> S (25), E -> S (3)."
+        }
+      ],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2017"
+    },
+    {
+      "id": "algo-2016-q6d",
+      "section": "B",
+      "qno": 6,
+      "part": "d",
+      "marks": null,
+      "co": null,
+      "text": "What is admissible edge in Relabel-to-Front algorithm? What do you mean by max flow network?",
+      "figures": [],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2016-q7a",
+      "section": "B",
+      "qno": 7,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "Write down the difference between Ford-Fulkerson and Edmonds-Karp algorithm for maximum network flow problem with example.",
+      "figures": [],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2016-q7b",
+      "section": "B",
+      "qno": 7,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Apply Relabel-to-Front algorithm for the following network. Show each steps of changing height and arcs flow changing.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2016-q7b.png",
+          "alt": "Directed flow network with 6 vertices: 0, 1, 2, 3, 4, 5 (Source = 0, Sink = 5). Directed edges (u -> v : capacity): 0 -> 1 (16), 0 -> 2 (13), 1 -> 2 (10), 2 -> 1 (4), 1 -> 3 (12), 3 -> 2 (9), 2 -> 4 (14), 4 -> 3 (7), 3 -> 5 (20; note: printed as 70 in the original 2016 scan), 4 -> 5 (4).",
+          "text": "Directed flow network with 6 vertices: 0, 1, 2, 3, 4, 5 (Source = 0, Sink = 5). Directed edges (u -> v : capacity): 0 -> 1 (16), 0 -> 2 (13), 1 -> 2 (10), 2 -> 1 (4), 1 -> 3 (12), 3 -> 2 (9), 2 -> 4 (14), 4 -> 3 (7), 3 -> 5 (20; note: printed as 70 in the original 2016 scan), 4 -> 5 (4)."
+        }
+      ],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "calculation",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2016-q8a",
+      "section": "B",
+      "qno": 8,
+      "part": "a",
+      "marks": null,
+      "co": null,
+      "text": "What is Augmenting path and maximum bipartite matching? Discuss with suitable example.",
+      "figures": [],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2016-q8b",
+      "section": "B",
+      "qno": 8,
+      "part": "b",
+      "marks": null,
+      "co": null,
+      "text": "Define bipartite graph. Find the maximum matching using khokho idea and Berge's theorem of the following bipartite graph.",
+      "figures": [
+        {
+          "src": "images/algo/algo-2016-q8b.png",
+          "alt": "Bipartite graph with two disjoint sets: Person = {1, 2, 3, 4, 5} and Job = {6, 7, 8, 9}. Undirected edges (Person - Job): 1 - 6, 1 - 7, 2 - 6, 3 - 7, 3 - 9, 4 - 7, 5 - 8, 5 - 9.",
+          "text": "Bipartite graph with two disjoint sets: Person = {1, 2, 3, 4, 5} and Job = {6, 7, 8, 9}. Undirected edges (Person - Job): 1 - 6, 1 - 7, 2 - 6, 3 - 7, 3 - 9, 4 - 7, 5 - 8, 5 - 9."
+        }
+      ],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2016"
+    },
+    {
+      "id": "algo-2015-q2c",
+      "section": "A",
+      "qno": 2,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "What is flow network? Explain the properties of a flow network using example(s).",
+      "figures": [],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    },
+    {
+      "id": "algo-2015-q3c",
+      "section": "A",
+      "qno": 3,
+      "part": "c",
+      "marks": null,
+      "co": null,
+      "text": "What is stable matching problem? Explain the Gale-Shapley algorithm to solve the stable matching problem using an example.",
+      "figures": [],
+      "keywords": [
+        "#NetworkFlowAndMatching"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": null,
+      "solution": "",
+      "exam_id": "algo-2015"
+    }
+  ],
+  "reference_text_snippet": "--- Page 43 ---\nPage 11 of 14\nIn the worst case the result is 2 × TSP, which is why this is called a 2-approximation algorithm.\nBacktracking vs Branch and Bound\nBacktracking Branch and Bound\nProblem type Decision / feasibility Optimization\nGoal Find any or all valid solutions Find the best (optimal) solution\nPruning uses Implicit constraints Bounding function\nCriterion\nfunction\nChecks whether a partial solution\nis valid\nEvaluates the quality (cost or profit) of\nsolutions\nBounding\nfunction\nNot mandatory Mandatory\nExplored using DFS BFS / DFS\nExamples N-Queens, Sudoku TSP, 0/1 knapsack\nFlow algorithms and the Ford–Fulkerson method\nA flow algorithm computes the maximum feasible flow from a source s to a sink t in a flow\nnetwork. The flow must respect the capacity of every edge, and flow must be conserved at\nintermediate vertices.\nThe Ford–Fulkerson method is built on augmenting paths. It repeatedly finds an augmenting path\nin the residual graph and increases the flow along that path by its bottleneck capacity, until no\naugmenting path exists.\nTerm Meaning\nSource The vertex with all outward edges and no inward edge\nSink The vertex with all inward edges and no outward edge\nFlow Written f/c: the calculated flow over the capacity, for example 4/5\nAugmenting pathAny path from the source to the sink, for example 1→2→5→7\nBottleneck\ncapacity\nThe minimum capacity of any edge on the path. For 1→2→5→7 the capacities\nare 7, 5, 10, so the bottleneck is 5\nResidual\ncapacity\nOriginal capacity minus current flow. For an edge with 4/5 it is 5 − 4 = 1\nTwo rules every flow must obey: stay within capacity, and what enters an intermediate vertex\nmust leave it.\n\n--- Page 44 ---\nPage 12 of 14\nWorked example\nThe network has source 1 and sink 7. Capacities: 1→2 = 7, 1→3 = 10, 2→3 = 1, 2→4 = 3, 2→5 = 5,\n3→4 = 2, 3→6 = 7, 4→5 = 3, 4→6 = 2, 5→6 = 2, 5→7 = 10, 6→7 = 4.\nStep 1: start with all flows at 0. Step 2: choose a path from source to sink and compute its\nbottleneck. Step 3: add that bottleneck to the flow on every edge of the path, then recompute\nthe residual capacities. An edge whose residual capacity reaches 0 is blocked and cannot be\nused by later paths.\nRound Augmenting path Bottleneck Total flow Newly blocked edge\n1 1→2→5→7 5 5 2→5 (5/5)\n2 1→3→6→7 4 5 + 4 = 9 6→7 (4/4)\n3 1→2→4→5→7 2 9 + 2 = 11 1→2 (7/7), since 5 + 2 = 7\n4 1→3→4→5→7 1 11 + 1 = 12 4→5 (3/3)\nIn round 3 the edge 1→2 already carries 5 of its 7, so only 2 more units fit and the bottleneck is 2.\nAfter step 4 no unblocked path leads from the source to the sink, so the maximum flow is 5 + 4 +\n2 + 1 = 12.\nEdmonds–Karp algorithm\nEdmonds–Karp is a specific implementation of Ford–Fulkerson in which the augmenting path\nfrom source to sink is always the shortest path in the residual graph, found with BFS.\nFord–Fulkerson repeatedly finds an augmenting path from s to t, augments the flow, and stops\nwhen no path is left, but it does not say how to find the paths. Using DFS takes O(F·E) time,\nwhere E is the number of edges and F is the maximum flow. Edmonds–Karp uses BFS and gets a\nbetter bound that no longer depends on the capacity of any edge.\nEach round works like this:\n Run a BFS that starts at the source and ends at the sink. Add every reachable neighbour to\nthe queue and proceed.\n Push the bottleneck capacity of the path found along it. Edges that become full are blocked.\n Repeat until no augmenting path is left.\n\n--- Page 45 ---\nPage 13 of 14\nWorked example\nIn the notes' network the source S has three neighbours, so the search explores them one after\nanother. Each round finds one path and fills the edge that leaves S: capacities 5, 10 and 5 end up\nas 5/5, 10/10 and 5/5.\nRound Flow added (bottleneck) Total flow\n1 5 5\n2 10 15\n3 5 20\nNo augmenting paths are left, so Edmonds–Karp stops. The maximum flow is the sum of the\nbottleneck values:\nMax-Flow Min-Cut theorem\nThe largest flow a network can carry equals the capacity of its cheapest cut. A cut is a set of\nedges whose removal splits the network into two halves X and Y, with the source s in X and the\nsink t in Y. The minimum cut is the cut with the smallest total capacity, and that capacity equals\nthe maximum flow.\nTheorem. For a flow f in a network G with its residual graph, the following three statements are\nequivalent:\n f is a maximum flow in G.\n The residual graph has no augmenting path.\n |f| = c(S, T) for some cut (S, T) of G.\nThe proof goes around the cycle 1 ⇒ 2 ⇒ 3 ⇒ 1. In a residual graph an edge (u, v) carrying 20/20\nhas forward residual capacity 0, and a backward edge of capacity 20 appears, because that flow\ncan be undone.\nProof\n(1) ⇒ (2). Assume f is a maximum flow. If the residual graph had an augmenting path P, the flow\ncould be increased by its bottleneck capacity δ > 0. That gives a flow f′ with |f′| = |f| + δ > |f|,\nwhich contradicts the maximality of f. So the residual graph has no augmenting path.\n(2) ⇒ (3). Assume the residual graph has no augmenting path. Let S be every vertex reachable\nfrom s in the residual graph, and let T = V − S. Then s ∈  S and t ∈  T, so (S, T) is a cut. Take any\nedge (u, v) with u ∈  S and v ∈  T. Since v is not reachable, its residual capacity is zero, so the\nedge is full:\n\n--- Page 46 ---\nPage 14 of 14\nIn the other direction, every edge (v, u) with v ∈  T and u ∈  S carries f(v, u) = 0, otherwise a\nresidual edge would make v reachable. Using flow conservation, the flow leaving S equals the\nflow across the cut:\n(3) ⇒ (1). Assume |f| = c(S, T) for some cut (S, T). For any flow f′ we have |f′| ≤ c(S, T) = |f|, so no\nflow can exceed f. Hence f is a maximum flow.\nSince (1) ⇔ (2) ⇔ (3), the maximum flow equals the minimum cut. This proves the theorem.\nExample\nThe network has source s = a and sink t = z, and its maximum flow is 13. The method is to run a\nflow algorithm first to get the maximum flow, then find the minimum cut. Separating s from t\ntakes a minimum of three cut edges:\nCut edge Capacity\nb→d 4\nc→z 3\ne→z 6\nTotal 13 = maximum flow\nAfter the cut, a, b, c and e stay on one side and d and z on the other.\n\n--- Page 47 ---\nPage 1 of 16\nAlgorithm Notes: Pages 47 to 61\nNov 13, 2026 · @Rakib\nTyped version of handwritten pages 47–61, from the max-flow min-cut proof to the FPTAS for 0/1\nknapsack, with the figures redrawn.\nMax-flow min-cut: (iii) ⇒ (i) and the example\nPart (iii) ⇒ (i). Assume |f| = c(S, T) for some cut (S, T). For any flow f′, the value of the flow\ncannot exceed the capacity of that cut:\nSo no flow can exceed f, and f is a maximum flow.\nSince (i) ⇔ (ii) ⇔ (iii), the theorem is proved:\nExample\nThe network has source s = a and sink t = z. First run a max-flow algorithm to get the maximum\nflow (here 13); only then can the minimum cut be read off.\nredrawn from page 47 · only the cut-edge weights are shown\nTo separate s from t we must cut at least 3 edges. Their weights add up to the maximum flow:"
+}

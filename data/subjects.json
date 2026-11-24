@@ -10,5 +10,15 @@
     ],
     "topics_file": "data/topics/toc.json",
     "questions_file": "data/questions/toc.json"
+  },
+  {
+    "id": "algo",
+    "name": "Algorithm Analysis & Design",
+    "codes": [
+      "CSE 2201"
+    ],
+    "former_codes": [],
+    "topics_file": "data/topics/algo.json",
+    "questions_file": "data/questions/algo.json"
   }
 ]
