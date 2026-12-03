@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 165" width="310" height="165">
+  <rect width="310" height="165" fill="#ffffff" rx="6"/>
+  <style>
+    .wire { stroke: #1e293b; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.4; fill: none; }
+    .dash { stroke: #94a3b8; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .comp { stroke: #1e293b; stroke-width: 2; fill: #ffffff; stroke-linejoin: round; }
+    .fill-dark { fill: #1e293b; }
+    .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #0f172a; }
+    .lbl-b { font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: bold; fill: #0f172a; }
+    .lbl-sm { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; fill: #334155; }
+    .wave { stroke: #2563eb; stroke-width: 2; fill: none; stroke-linejoin: round; }
+    .accent { stroke: #dc2626; stroke-width: 1.8; fill: none; }
+  </style>
+  <text x="155.0" y="18" text-anchor="middle" class="lbl-b">Output Waveform (ii)</text>
+  <line x1="40" y1="115" x2="280" y2="115" class="thin"/><line x1="50" y1="30" x2="50" y2="155" class="thin"/><text x="44" y="92" text-anchor="end" class="lbl-sm">+3V</text><text x="44" y="119" text-anchor="end" class="lbl-sm">0</text><line x1="50" y1="88" x2="265" y2="88" class="dash"/><path d="M 50,88 Q 85,35 120,88 L 195,88 Q 230,35 265,88" class="wave"/><text x="160" y="145" text-anchor="middle" class="lbl-sm">Vo clamped/clipped at +3V floor</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 190" width="280" height="190">
+  <rect width="280" height="190" fill="#ffffff" rx="6"/>
+  <style>
+    .wire { stroke: #1e293b; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.4; fill: none; }
+    .dash { stroke: #94a3b8; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .comp { stroke: #1e293b; stroke-width: 2; fill: #ffffff; stroke-linejoin: round; }
+    .fill-dark { fill: #1e293b; }
+    .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #0f172a; }
+    .lbl-b { font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: bold; fill: #0f172a; }
+    .lbl-sm { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; fill: #334155; }
+    .wave { stroke: #2563eb; stroke-width: 2; fill: none; stroke-linejoin: round; }
+    .accent { stroke: #dc2626; stroke-width: 1.8; fill: none; }
+  </style>
+  <text x="140.0" y="18" text-anchor="middle" class="lbl-b">RC High-Pass Filter</text>
+  <text x="38" y="72" class="lbl-b">Vi</text><circle cx="60" cy="68" r="3.5" class="comp"/><line x1="60" y1="68" x2="100" y2="68" class="wire"/><line x1="100" y1="68" x2="111" y2="68" class="wire"/><line x1="111" y1="57" x2="111" y2="79" class="wire"/><line x1="117" y1="57" x2="117" y2="79" class="wire"/><line x1="117" y1="68" x2="128" y2="68" class="wire"/><text x="114" y="53" text-anchor="middle" class="lbl">C</text><line x1="128" y1="68" x2="210" y2="68" class="wire"/><circle cx="170" cy="68" r="3" class="fill-dark"/><line x1="170" y1="68" x2="170" y2="86" class="wire"/><path d="M 170,86 l 0,6 l -6,3 l 12,5 l -12,5 l 12,5 l -12,5 l 12,5 l -6,3 l 0,7" class="wire"/><text x="182" y="112" text-anchor="start" class="lbl">R</text><line x1="170" y1="130" x2="170" y2="148" class="wire"/><circle cx="170" cy="148" r="3" class="fill-dark"/><line x1="60" y1="148" x2="210" y2="148" class="wire"/><circle cx="60" cy="148" r="3.5" class="comp"/><circle cx="210" cy="68" r="3.5" class="comp"/><circle cx="210" cy="148" r="3.5" class="comp"/><text x="220" y="112" class="lbl-b">Vo</text><text x="135" y="170" text-anchor="middle" class="lbl-sm">25 Hz Square Wave (fL = 0.2 Hz / 20 Hz)</text>
+</svg>

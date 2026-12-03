@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 165" width="300" height="165">
+  <rect width="300" height="165" fill="#ffffff" rx="6"/>
+  <style>
+    .wire { stroke: #1e293b; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.4; fill: none; }
+    .dash { stroke: #94a3b8; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .comp { stroke: #1e293b; stroke-width: 2; fill: #ffffff; stroke-linejoin: round; }
+    .fill-dark { fill: #1e293b; }
+    .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #0f172a; }
+    .lbl-b { font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: bold; fill: #0f172a; }
+    .lbl-sm { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; fill: #334155; }
+    .wave { stroke: #2563eb; stroke-width: 2; fill: none; stroke-linejoin: round; }
+    .accent { stroke: #dc2626; stroke-width: 1.8; fill: none; }
+  </style>
+  <text x="150.0" y="18" text-anchor="middle" class="lbl-b">Input Waveform (Fig. 6(d)(ii))</text>
+  <line x1="40" y1="125" x2="270" y2="125" class="thin"/><line x1="50" y1="35" x2="50" y2="140" class="thin"/><text x="44" y="52" text-anchor="end" class="lbl-sm">Vcc</text><text x="44" y="129" text-anchor="end" class="lbl-sm">0</text><path d="M 50,125 L 100,48 L 150,125 L 200,48 L 250,125" class="wave"/><text x="150" y="150" text-anchor="middle" class="lbl-sm">Vi (Triangular Wave, 0 to Vcc = 15V)</text>
+</svg>

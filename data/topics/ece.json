@@ -1,0 +1,317 @@
+{
+  "course": "Digital Electronics (ECE 2213)",
+  "lectures": [
+    {
+      "lecture": 1,
+      "title": "Digital Systems, Codes & Boolean Minimization",
+      "topics": [
+        {
+          "keyword": "#DigitalElectronicsIntro",
+          "name": "Importance & Overview of Digital Electronics"
+        },
+        {
+          "keyword": "#SelfComplementaryCodes",
+          "name": "Self-Complementary Codes & Excess-3 Code"
+        },
+        {
+          "keyword": "#TabulationMethod",
+          "name": "Tabulation (Quine-McCluskey) Method & Prime Implicants"
+        }
+      ]
+    },
+    {
+      "lecture": 2,
+      "title": "Combinational, Sequential Logic & Display/Op-Amp Circuits",
+      "topics": [
+        {
+          "keyword": "#MultiplexerImplementation",
+          "name": "Boolean Function Implementation Using Multiplexers (8:1, 4:1)"
+        },
+        {
+          "keyword": "#FlipFlops",
+          "name": "RS, JK, D and T Flip-Flops (Characteristic & Excitation Tables)"
+        },
+        {
+          "keyword": "#StateTablesDiagrams",
+          "name": "State Table, State Diagram & State Equations"
+        },
+        {
+          "keyword": "#StaticDynamicFF",
+          "name": "Static vs Dynamic Flip-Flops & NMOS SR Flip-Flop"
+        },
+        {
+          "keyword": "#CountersAndRegisters",
+          "name": "Counters, Shift Registers & Operational Registers"
+        },
+        {
+          "keyword": "#OpAmpIntegratorDifferentiator",
+          "name": "Op-Amp Summing Integrator & Differentiator"
+        },
+        {
+          "keyword": "#LEDOscillator",
+          "name": "LED Oscillator Circuit"
+        },
+        {
+          "keyword": "#LCDDisplay",
+          "name": "Liquid Crystal Display (LCD) Operation"
+        }
+      ]
+    },
+    {
+      "lecture": 3,
+      "title": "Digital Logic Families & Gate Parameters",
+      "topics": [
+        {
+          "keyword": "#LogicFamilyClassification",
+          "name": "Classification of Digital Logic Families & Digital ICs"
+        },
+        {
+          "keyword": "#LogicGateParameters",
+          "name": "Fan-Out, Propagation Delay, Noise Margin & Figure of Merit"
+        },
+        {
+          "keyword": "#LogicFamilyComparison",
+          "name": "Comparison of TTL, CMOS, ECL & IIL Logic Families"
+        },
+        {
+          "keyword": "#DiodeLogic",
+          "name": "Diode AND/OR Gates & IC Implementation Limitations"
+        },
+        {
+          "keyword": "#RTL",
+          "name": "RTL NOR Gate (Output Voltage & Noise Margin)"
+        },
+        {
+          "keyword": "#DTL",
+          "name": "DTL NAND Gate & Fan-Out Calculation"
+        },
+        {
+          "keyword": "#TTL",
+          "name": "TTL NAND Gate, Totem-Pole & Open-Collector Output"
+        },
+        {
+          "keyword": "#TriStateTTL",
+          "name": "Tri-State Logic (TSL) / Tri-State TTL"
+        },
+        {
+          "keyword": "#CMOS",
+          "name": "CMOS Gates & Boolean Expression Implementation"
+        },
+        {
+          "keyword": "#ECL",
+          "name": "Emitter Coupled Logic (ECL) Gate & Output Voltage Estimation"
+        },
+        {
+          "keyword": "#I2L",
+          "name": "Integrated Injection Logic (I2L / IIL) Inverter & Comparison"
+        },
+        {
+          "keyword": "#HTL",
+          "name": "High Threshold Logic (HTL) NAND Gate"
+        }
+      ]
+    },
+    {
+      "lecture": 4,
+      "title": "Semiconductor Memories & Programmable Logic (PLDs)",
+      "topics": [
+        {
+          "keyword": "#MemoryUnit",
+          "name": "Memory Classification, ROM/RAM & Static Bipolar RAM Cell"
+        },
+        {
+          "keyword": "#SRAMCell",
+          "name": "6-Transistor (6T) CMOS SRAM Cell & 4x4 RAM"
+        },
+        {
+          "keyword": "#DRAMCell",
+          "name": "DRAM Cell Read and Write Operations"
+        },
+        {
+          "keyword": "#PROMAndFlash",
+          "name": "PROM, EPROM, EEPROM & Flash Memory"
+        },
+        {
+          "keyword": "#PLAAndPAL",
+          "name": "PLA and PAL Architecture & Boolean Implementation"
+        },
+        {
+          "keyword": "#CPLDAndFPGA",
+          "name": "PLDs, CPLD & FPGA Architecture"
+        },
+        {
+          "keyword": "#FullAdderPLD",
+          "name": "Binary Full Adder Using PROM and PLA"
+        },
+        {
+          "keyword": "#CodeConversionPLD",
+          "name": "Code Conversion & Combinational Circuits Using PLA/ROM"
+        }
+      ]
+    },
+    {
+      "lecture": 5,
+      "title": "D/A and A/D Converters",
+      "topics": [
+        {
+          "keyword": "#BinaryLadderDAC",
+          "name": "Binary Ladder & 1's-Complement D/A Converter"
+        },
+        {
+          "keyword": "#DACWeightedAndR2R",
+          "name": "Binary-Weighted & R-2R Ladder D/A Converters"
+        },
+        {
+          "keyword": "#DACSpecifications",
+          "name": "ADC/DAC Specifications (Resolution, Linearity, Settling Time, Quantization Error)"
+        },
+        {
+          "keyword": "#SampleAndHold",
+          "name": "Sample and Hold Circuit in A/D Conversion"
+        },
+        {
+          "keyword": "#SuccessiveApproximationADC",
+          "name": "Successive Approximation A/D Converter"
+        },
+        {
+          "keyword": "#DualSlopeADC",
+          "name": "Dual-Slope & Single-Slope A/D Converters"
+        }
+      ]
+    },
+    {
+      "lecture": 6,
+      "title": "Wave-Shaping Circuits (RC Filters, Clippers, Clampers & Switch)",
+      "topics": [
+        {
+          "keyword": "#LinearWaveShaping",
+          "name": "Pulse Waveforms, Duty Cycle & Linear vs Non-Linear Wave Shaping"
+        },
+        {
+          "keyword": "#RCHighPassLowPassFilter",
+          "name": "RC High-Pass & Low-Pass Filter Response (Step, Pulse & Square Wave)"
+        },
+        {
+          "keyword": "#ClipperCircuits",
+          "name": "Diode Clipper Circuits & Output Waveforms"
+        },
+        {
+          "keyword": "#ClamperCircuits",
+          "name": "Diode Clamper Circuits & Output Waveforms"
+        },
+        {
+          "keyword": "#TransistorSwitch",
+          "name": "Transistor as a Switch"
+        }
+      ]
+    },
+    {
+      "lecture": 7,
+      "title": "Comparators & Schmitt Trigger",
+      "topics": [
+        {
+          "keyword": "#ComparatorClassification",
+          "name": "Definition & Classification of Comparators"
+        },
+        {
+          "keyword": "#InvertingComparator",
+          "name": "Inverting Comparator Operation & Design"
+        },
+        {
+          "keyword": "#NonInvertingComparator",
+          "name": "Non-Inverting Comparator Design"
+        },
+        {
+          "keyword": "#WindowComparator",
+          "name": "Window Comparator & Break-Away Diode Comparator"
+        },
+        {
+          "keyword": "#SchmittTrigger",
+          "name": "Schmitt Trigger Operation, Thresholds, Hysteresis & Design"
+        }
+      ]
+    },
+    {
+      "lecture": 8,
+      "title": "Multivibrators, 555 Timer, Oscillators & Pulse Transformers",
+      "topics": [
+        {
+          "keyword": "#MultivibratorTypes",
+          "name": "Types of Multivibrators & Commutating Capacitors"
+        },
+        {
+          "keyword": "#AstableMultivibrator",
+          "name": "Astable Multivibrator & Duty Cycle Derivation"
+        },
+        {
+          "keyword": "#BistableMonostableMultivibrator",
+          "name": "Bistable & Monostable Multivibrators (Triggering & Design)"
+        },
+        {
+          "keyword": "#IC555Timer",
+          "name": "555 Timer Block Diagram, Astable, Monostable & Bistable Operation"
+        },
+        {
+          "keyword": "#BlockingOscillator",
+          "name": "Transistor Triggered Monostable Blocking Oscillator"
+        },
+        {
+          "keyword": "#RCPhaseShiftOscillator",
+          "name": "RC Phase-Shift Oscillator"
+        },
+        {
+          "keyword": "#PulseTransformer",
+          "name": "Pulse Transformer, Equivalent Circuit & T-Network"
+        }
+      ]
+    },
+    {
+      "lecture": 9,
+      "title": "Sweep Circuits & Function Generators",
+      "topics": [
+        {
+          "keyword": "#LinearCurrentSweep",
+          "name": "Linear Current Sweep Working Principle"
+        },
+        {
+          "keyword": "#UJTVoltageSweep",
+          "name": "UJT Relaxation Oscillator as a Voltage Sweep"
+        },
+        {
+          "keyword": "#VoltageSweepCircuits",
+          "name": "Sweep/Restoration Time, Constant Current/Voltage & Bootstrap Sweep"
+        },
+        {
+          "keyword": "#FunctionGenerator",
+          "name": "Op-Amp Function Generator & 555 Linear Ramp Generator"
+        }
+      ]
+    },
+    {
+      "lecture": 10,
+      "title": "Electronic Measuring Instruments (DMM, VTVM & Q-Meter)",
+      "topics": [
+        {
+          "keyword": "#DigitalMultimeter",
+          "name": "Digital Multimeter (DMM) Parts & Applications"
+        },
+        {
+          "keyword": "#VTVM",
+          "name": "Vacuum Tube Voltmeter (VTVM) Operating Principle"
+        },
+        {
+          "keyword": "#QMeterTheory",
+          "name": "Q-Meter Proof (Ec = QE)"
+        },
+        {
+          "keyword": "#QMeterCalculation",
+          "name": "Q-Factor Calculation of a Series Coil"
+        },
+        {
+          "keyword": "#MeasurementTerminology",
+          "name": "Measurand, Accuracy, Precision, Error & Calibration"
+        }
+      ]
+    }
+  ]
+}

@@ -20,5 +20,18 @@
     "former_codes": [],
     "topics_file": "data/topics/algo.json",
     "questions_file": "data/questions/algo.json"
+  },
+  {
+    "id": "ece",
+    "name": "ECE 2213",
+    "codes": [
+      "ECE 2207",
+      "ECE 2213"
+    ],
+    "former_codes": [
+      "EEE 2113"
+    ],
+    "topics_file": "data/topics/ece.json",
+    "questions_file": "data/questions/ece.json"
   }
 ]
