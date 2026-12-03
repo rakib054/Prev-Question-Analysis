@@ -1,5 +1,13 @@
 // Small helpers shared by all modules.
 
+// Polyfill Element.replaceChildren for older iOS (<14) / Android WebView (<86)
+if (typeof Element !== 'undefined' && !Element.prototype.replaceChildren) {
+  Element.prototype.replaceChildren = function (...nodes) {
+    while (this.firstChild) this.removeChild(this.firstChild);
+    this.append(...nodes);
+  };
+}
+
 /** Create an element: h('div', {class:'x', onclick: fn}, 'text', childNode, ...) */
 export function h(tag, attrs, ...children) {
   const node = document.createElement(tag);
