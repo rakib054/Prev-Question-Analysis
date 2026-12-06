@@ -1936,3 +1936,22 @@ main.wrap {
 .auth-sync-note { font-size: .88rem; margin: 0 0 14px; }
 .auth-sync-note.is-err { color: #ef4444; }
 .auth-modal-actions { display: flex; justify-content: flex-end; gap: 10px; }
+
+.cloud-sync-bar[hidden] { display: none; }
+
+@media (max-width: 560px) {
+  .brand > span:not(.brand-mark),
+  .profile-text,
+  .auth-label {
+    display: none;
+  }
+  .profile-link,
+  .auth-btn {
+    padding: 0 10px;
+    min-width: 36px;
+    justify-content: center;
+  }
+  .profile-stats-grid {
+    display: none;
+  }
+}

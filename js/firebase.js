@@ -14,6 +14,7 @@ const authListeners = new Set();
 const statusListeners = new Set();
 const pendingTimers = new Map();
 let cloudSyncHook = null; // { getLocalAll, applyCloudSubject }
+let unsubscribeSnapshot = null;
 
 export function registerCloudSyncHook(hook) {
   cloudSyncHook = hook;
@@ -61,10 +62,15 @@ export async function initFirebase() {
       sdk = { app, auth, db, authMod, fsMod };
 
       authMod.onAuthStateChanged(auth, async (user) => {
+        if (unsubscribeSnapshot) {
+          unsubscribeSnapshot();
+          unsubscribeSnapshot = null;
+        }
         currentUser = user || null;
         authListeners.forEach((fn) => fn(currentUser));
         if (currentUser) {
           await syncOnSignIn(currentUser.uid);
+          startRealtimeSync(currentUser.uid);
         } else {
           setSyncState('idle', '');
         }
@@ -162,8 +168,31 @@ export function scheduleSubjectSync(subjectId, getPayloadFn) {
       console.error(`Firestore sync failed for ${subjectId}:`, err);
       setSyncState('error', friendlyFirebaseError(err));
     }
-  }, 450);
+  }, 150);
   pendingTimers.set(subjectId, timer);
+}
+
+function startRealtimeSync(uid) {
+  if (!sdk || !cloudSyncHook) return;
+  const { db, fsMod } = sdk;
+  const colRef = fsMod.collection(db, 'users', uid, 'archive');
+  unsubscribeSnapshot = fsMod.onSnapshot(colRef, (snap) => {
+    if (snap.metadata.hasPendingWrites) return;
+    snap.docChanges().forEach((change) => {
+      if (change.type === 'added' || change.type === 'modified') {
+        const d = change.doc.data() || {};
+        cloudSyncHook.applyMergedSubject(change.doc.id, {
+          solved: d.solved || [],
+          favorites: d.favorites || [],
+          solutions: d.solutions || {},
+        });
+      }
+    });
+    setSyncState('synced', '');
+  }, (err) => {
+    console.error('Realtime Firestore sync error:', err);
+    setSyncState('error', friendlyFirebaseError(err));
+  });
 }
 
 export async function signInWithGoogle() {

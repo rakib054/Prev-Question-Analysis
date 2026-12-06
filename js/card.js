@@ -2,7 +2,7 @@
 import { SHOW_REVIEW_FLAGS, PAGE_SIZE } from './config.js';
 import { h, prettyType, hashUrl } from './util.js';
 import { renderMarkdown } from './render.js';
-import { isSolved, setSolved, getSolution, hasSolution, setSolution, deleteSolution, isFavorite, setFavorite } from './store.js';
+import { isSolved, setSolved, getSolution, hasSolution, setSolution, deleteSolution, isFavorite, setFavorite } from './store.js?v=6';
 
 // ---- helpers ---------------------------------------------------------------
 

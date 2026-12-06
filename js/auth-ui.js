@@ -10,7 +10,7 @@ import {
   resetPassword,
   signOutUser,
   friendlyFirebaseError,
-} from './firebase.js?v=3';
+} from './firebase.js?v=6';
 import { isFirebaseConfigured } from './firebase-config.js';
 
 let modalEl = null;

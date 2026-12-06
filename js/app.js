@@ -6,8 +6,8 @@
 //   /<subject>/search       search (e.g. /toc/search?q=…&k=#Keyword)
 //   /<subject>/archive      archive for subject (e.g. /toc/archive)
 import { h, scrollToTop } from './util.js';
-import { homePage, subjectPage, lecturePage, searchPage, profilePage, notFoundPage } from './pages.js';
-import { mountAuthUI } from './auth-ui.js?v=3';
+import { homePage, subjectPage, lecturePage, searchPage, profilePage, notFoundPage } from './pages.js?v=6';
+import { mountAuthUI } from './auth-ui.js?v=6';
 
 const app = document.getElementById('app');
 const profileLink = document.querySelector('.profile-link');

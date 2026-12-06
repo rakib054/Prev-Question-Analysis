@@ -3,10 +3,10 @@ import { h, plural, prettyType, hashUrl, replaceHash, kwKey, cmpQuestions, cmpQu
 import { loadSubjects, loadSubject } from './data.js';
 import { search, popularKeywords } from './search.js';
 import { renderSearchBar, searchUrl } from './searchbar.js';
-import { mountCardList } from './card.js';
-import { solvedCount, isSolved, hasSolution, solutionCount, isFavorite, favoriteCount, isStorageAvailable, exportBackup, importBackup } from './store.js';
-import { getCurrentUser, onAuthChange, onSyncStatusChange } from './firebase.js?v=3';
-import { openAuthModal } from './auth-ui.js?v=3';
+import { mountCardList } from './card.js?v=6';
+import { solvedCount, isSolved, hasSolution, solutionCount, isFavorite, favoriteCount, isStorageAvailable, exportBackup, importBackup, onFavoriteChange, onSolvedChange, onSolutionChange } from './store.js?v=6';
+import { getCurrentUser, getSyncState, onAuthChange, onSyncStatusChange } from './firebase.js?v=6';
+import { openAuthModal } from './auth-ui.js?v=6';
 
 const SUBJECT_TITLE = 'Question Bank';
 
@@ -542,12 +542,7 @@ export async function profilePage(root, subjectId, params) {
     onclick: () => setTab('solved'),
   });
 
-  const tabSol = h('button', {
-    type: 'button', class: 'profile-tab-btn',
-    onclick: () => setTab('solutions'),
-  });
-
-  const tabsNav = h('div', { class: 'profile-tabs', role: 'tablist' }, tabFav, tabSolved, tabSol);
+  const tabsNav = h('div', { class: 'profile-tabs', role: 'tablist' }, tabFav, tabSolved);
 
   function setTab(tab) {
     state.tab = tab;
@@ -566,8 +561,6 @@ export async function profilePage(root, subjectId, params) {
   // Stats cards
   const statFavVal = h('span', { class: 'stat-num' });
   const statSolvedVal = h('span', { class: 'stat-num' });
-  const statSolVal = h('span', { class: 'stat-num' });
-  const statTotalVal = h('span', { class: 'stat-num' }, String(ds.questions.length));
 
   const statsGrid = h('div', { class: 'profile-stats-grid' },
     h('div', { class: 'stat-card', onclick: () => setTab('favorites'), role: 'button', tabindex: 0 },
@@ -575,23 +568,16 @@ export async function profilePage(root, subjectId, params) {
       h('div', null, statFavVal, h('span', { class: 'stat-label' }, 'Favorites'))),
     h('div', { class: 'stat-card', onclick: () => setTab('solved'), role: 'button', tabindex: 0 },
       h('span', { class: 'stat-icon' }, '✅'),
-      h('div', null, statSolvedVal, h('span', { class: 'stat-label' }, 'Solved'))),
-    h('div', { class: 'stat-card', onclick: () => setTab('solutions'), role: 'button', tabindex: 0 },
-      h('span', { class: 'stat-icon' }, '📚'),
-      h('div', null, statSolVal, h('span', { class: 'stat-label' }, 'With Solution'))),
-    h('div', { class: 'stat-card total' },
-      h('span', { class: 'stat-icon' }, '📋'),
-      h('div', null, statTotalVal, h('span', { class: 'stat-label' }, 'Total Questions'))));
+      h('div', null, statSolvedVal, h('span', { class: 'stat-label' }, 'Solved'))));
 
   function update() {
+    if (state.tab !== 'favorites' && state.tab !== 'solved') state.tab = 'favorites';
     const total = ds.questions.length;
     const favs = ds.questions.filter((q) => isFavorite(sid, q.id));
     const solved = ds.questions.filter((q) => isSolved(sid, q.id));
-    const withSol = ds.questions.filter((q) => hasSolution(sid, q));
 
     statFavVal.textContent = String(favs.length);
     statSolvedVal.textContent = `${solved.length} (${Math.round((solved.length / (total || 1)) * 100)}%)`;
-    statSolVal.textContent = `${withSol.length} (${Math.round((withSol.length / (total || 1)) * 100)}%)`;
 
     tabFav.replaceChildren(h('span', null, '⭐ Favorites'), h('span', { class: 'count' }, String(favs.length)));
     tabFav.classList.toggle('active', state.tab === 'favorites');
@@ -600,10 +586,6 @@ export async function profilePage(root, subjectId, params) {
     tabSolved.replaceChildren(h('span', null, '✅ Solved'), h('span', { class: 'count' }, String(solved.length)));
     tabSolved.classList.toggle('active', state.tab === 'solved');
     tabSolved.setAttribute('aria-selected', String(state.tab === 'solved'));
-
-    tabSol.replaceChildren(h('span', null, '📚 Has Solution'), h('span', { class: 'count' }, String(withSol.length)));
-    tabSol.classList.toggle('active', state.tab === 'solutions');
-    tabSol.setAttribute('aria-selected', String(state.tab === 'solutions'));
 
     orderBtn.textContent = state.oldest ? 'Oldest first ↑' : 'Newest first ↓';
     toggleAllSolBtn.textContent = state.showAllSol ? 'Hide solutions 📚' : 'Show solutions 📚';
@@ -616,14 +598,10 @@ export async function profilePage(root, subjectId, params) {
       listItems = [...favs];
       emptyTitle = 'No favorite questions yet';
       emptySub = 'Click the ☆ Save icon on any question to bookmark it here for quick revision.';
-    } else if (state.tab === 'solved') {
+    } else {
       listItems = [...solved];
       emptyTitle = 'No solved questions yet';
       emptySub = 'Check the "Solved" box on questions as you complete them to track your progress.';
-    } else {
-      listItems = [...withSol];
-      emptyTitle = 'No questions with solutions yet';
-      emptySub = 'Click the 📚 Solution button on any question to view or write a solution.';
     }
 
     listItems.sort(state.oldest ? cmpQuestionsOldestFirst : cmpQuestions);
@@ -654,19 +632,37 @@ export async function profilePage(root, subjectId, params) {
   const cloudBar = h('div', { class: 'cloud-sync-bar' });
   function renderCloudBar() {
     const u = getCurrentUser();
+    const st = getSyncState();
     if (u) {
-      cloudBar.replaceChildren(
-        h('span', { class: 'cloud-sync-text' }, `☁️ Synced to Firebase as ${u.displayName || u.email}`),
-        h('button', { type: 'button', class: 'btn btn-sm', onclick: () => openAuthModal() }, 'Account'));
+      if (st.status === 'error' && st.error) {
+        cloudBar.hidden = false;
+        cloudBar.replaceChildren(
+          h('span', { class: 'cloud-sync-text', style: 'color:#ef4444' }, `⚠️ Cloud sync error: ${st.error}`),
+          h('button', { type: 'button', class: 'btn btn-sm', onclick: () => openAuthModal() }, 'Details'));
+      } else {
+        cloudBar.hidden = true;
+        cloudBar.replaceChildren();
+      }
     } else {
+      cloudBar.hidden = false;
       cloudBar.replaceChildren(
-        h('span', { class: 'cloud-sync-text muted' }, 'Sign in with Google or Email to save your archive to Firebase across devices.'),
+        h('span', { class: 'cloud-sync-text muted' }, 'Sign in to save your archive to Firebase across devices.'),
         h('button', { type: 'button', class: 'btn btn-sm primary', onclick: () => openAuthModal() }, 'Sign in / Register'));
     }
   }
   renderCloudBar();
   onAuthChange(renderCloudBar);
   onSyncStatusChange(renderCloudBar);
+
+  let isUpdating = false;
+  const safeRefresh = () => {
+    if (!root.isConnected || isUpdating) return;
+    isUpdating = true;
+    try { update(); } finally { isUpdating = false; }
+  };
+  onFavoriteChange(safeRefresh);
+  onSolvedChange(safeRefresh);
+  onSolutionChange(safeRefresh);
 
   const profileToolbar = h('div', { class: 'profile-toolbar' }, tabsNav, h('div', { class: 'profile-actions' }, btnBackup, btnRestore, toggleAllSolBtn, orderBtn));
 
