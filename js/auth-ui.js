@@ -5,12 +5,12 @@ import {
   onAuthChange,
   onSyncStatusChange,
   signInWithGoogle,
-  signInWithEmail,
-  registerWithEmail,
+  signInWithUsername,
+  registerWithUsernameEmail,
   resetPassword,
   signOutUser,
   friendlyFirebaseError,
-} from './firebase.js';
+} from './firebase.js?v=3';
 import { isFirebaseConfigured } from './firebase-config.js';
 
 let modalEl = null;
@@ -168,8 +168,20 @@ function renderModalBody() {
     onclick: () => { mode = 'register'; renderModalBody(); },
   }, 'Register');
 
-  const nameInput = h('input', { type: 'text', class: 'auth-input', placeholder: 'Your name (optional)', autocomplete: 'name' });
-  const emailInput = h('input', { type: 'email', class: 'auth-input', placeholder: 'Email address', required: true, autocomplete: 'email' });
+  const usernameInput = h('input', {
+    type: 'text',
+    class: 'auth-input',
+    placeholder: mode === 'register' ? 'Username (3–24 chars: letters, numbers, _ .)' : 'Username',
+    required: true,
+    autocomplete: 'username',
+  });
+  const emailInput = h('input', {
+    type: 'email',
+    class: 'auth-input',
+    placeholder: 'Email address',
+    required: mode === 'register',
+    autocomplete: 'email',
+  });
   const passInput = h('input', {
     type: 'password',
     class: 'auth-input',
@@ -179,7 +191,7 @@ function renderModalBody() {
   });
 
   const submitBtn = h('button', { type: 'submit', class: 'btn primary auth-submit' },
-    mode === 'register' ? 'Create Account' : 'Sign In with Email');
+    mode === 'register' ? 'Create Account' : 'Sign In');
 
   const googleBtn = h('button', {
     type: 'button',
@@ -209,10 +221,10 @@ function renderModalBody() {
         type: 'button',
         class: 'auth-forgot',
         onclick: async () => {
-          const email = emailInput.value.trim();
-          if (!email) { setMsg('Enter your email address first to reset your password.', true); return; }
+          const userVal = usernameInput.value.trim();
+          if (!userVal) { setMsg('Enter your username first to reset your password.', true); return; }
           try {
-            await resetPassword(email);
+            await resetPassword(userVal);
             setMsg('Password reset email sent! Check your inbox.', false);
           } catch (err) {
             setMsg(friendlyFirebaseError(err), true);
@@ -229,9 +241,9 @@ function renderModalBody() {
       submitBtn.disabled = true;
       try {
         if (mode === 'register') {
-          await registerWithEmail(emailInput.value, passInput.value, nameInput.value);
+          await registerWithUsernameEmail(usernameInput.value, emailInput.value, passInput.value);
         } else {
-          await signInWithEmail(emailInput.value, passInput.value);
+          await signInWithUsername(usernameInput.value, passInput.value);
         }
         closeAuthModal();
       } catch (err) {
@@ -241,8 +253,8 @@ function renderModalBody() {
       }
     },
   },
-  mode === 'register' ? nameInput : null,
-  emailInput,
+  usernameInput,
+  mode === 'register' ? emailInput : null,
   passInput,
   forgotBtn,
   submitBtn);

@@ -172,24 +172,61 @@ export async function signInWithGoogle() {
   return s.authMod.signInWithPopup(s.auth, provider);
 }
 
-export async function signInWithEmail(email, password) {
+export async function signInWithUsername(usernameOrEmail, password) {
   const s = await ensureReady();
-  return s.authMod.signInWithEmailAndPassword(s.auth, email.trim(), password);
+  const raw = String(usernameOrEmail || '').trim();
+  if (!raw) throw new Error('Please enter your username.');
+  let email = raw;
+  if (!raw.includes('@')) {
+    const uname = raw.toLowerCase();
+    const snap = await s.fsMod.getDoc(s.fsMod.doc(s.db, 'usernames', uname));
+    if (!snap.exists()) {
+      throw new Error('No account found with this username.');
+    }
+    email = snap.data().email;
+  }
+  return s.authMod.signInWithEmailAndPassword(s.auth, email, password);
 }
 
-export async function registerWithEmail(email, password, name = '') {
+export async function registerWithUsernameEmail(username, email, password) {
   const s = await ensureReady();
-  const cred = await s.authMod.createUserWithEmailAndPassword(s.auth, email.trim(), password);
-  if (name.trim()) {
-    await s.authMod.updateProfile(cred.user, { displayName: name.trim() });
-    authListeners.forEach((fn) => fn(s.auth.currentUser));
+  const cleanUser = String(username || '').trim();
+  const uname = cleanUser.toLowerCase();
+  if (!/^[a-zA-Z0-9_.]{3,24}$/.test(cleanUser)) {
+    throw new Error('Username must be 3–24 characters (letters, numbers, _ or . only).');
   }
+  const unameRef = s.fsMod.doc(s.db, 'usernames', uname);
+  const existing = await s.fsMod.getDoc(unameRef);
+  if (existing.exists()) {
+    throw new Error('This username is already taken. Please choose another.');
+  }
+
+  const cleanEmail = String(email || '').trim();
+  const cred = await s.authMod.createUserWithEmailAndPassword(s.auth, cleanEmail, password);
+  await s.authMod.updateProfile(cred.user, { displayName: cleanUser });
+  await s.fsMod.setDoc(unameRef, {
+    username: cleanUser,
+    email: cleanEmail,
+    uid: cred.user.uid,
+    createdAt: s.fsMod.serverTimestamp(),
+  });
+  authListeners.forEach((fn) => fn(s.auth.currentUser));
   return cred;
 }
 
-export async function resetPassword(email) {
+export async function resetPassword(usernameOrEmail) {
   const s = await ensureReady();
-  return s.authMod.sendPasswordResetEmail(s.auth, email.trim());
+  const raw = String(usernameOrEmail || '').trim();
+  if (!raw) throw new Error('Enter your username or email first.');
+  let email = raw;
+  if (!raw.includes('@')) {
+    const snap = await s.fsMod.getDoc(s.fsMod.doc(s.db, 'usernames', raw.toLowerCase()));
+    if (!snap.exists()) {
+      throw new Error('No account found with this username.');
+    }
+    email = snap.data().email;
+  }
+  return s.authMod.sendPasswordResetEmail(s.auth, email);
 }
 
 export async function signOutUser() {

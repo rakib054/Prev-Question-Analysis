@@ -1,6 +1,6 @@
 // "Solved", "Favorites" and "Solution" state, stored per subject in localStorage and synced to Firebase when signed in. Fails quietly if storage is blocked.
 import { STORAGE_PREFIX } from './config.js';
-import { registerCloudSyncHook, scheduleSubjectSync } from './firebase.js';
+import { registerCloudSyncHook, scheduleSubjectSync } from './firebase.js?v=3';
 
 const memory = new Map(); // fallback when localStorage is unavailable
 const listeners = new Set();

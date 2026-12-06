@@ -7,7 +7,7 @@
 //   /<subject>/archive      archive for subject (e.g. /toc/archive)
 import { h, scrollToTop } from './util.js';
 import { homePage, subjectPage, lecturePage, searchPage, profilePage, notFoundPage } from './pages.js';
-import { mountAuthUI } from './auth-ui.js';
+import { mountAuthUI } from './auth-ui.js?v=3';
 
 const app = document.getElementById('app');
 const profileLink = document.querySelector('.profile-link');

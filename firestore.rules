@@ -16,6 +16,15 @@ service cloud.firestore {
     //   - solutions: map<string, string> (optional, max 1000 keys) - questionId -> solution text
     //   - updatedAt: timestamp (optional) - last sync timestamp
     //
+    // Collection: usernames/{username}
+    // Document ID: username (string, 3..32 chars)
+    // Access: Public get (pre-auth username -> email lookup), no list, authenticated create only, immutable (no update/delete)
+    // Fields (all required, strictly whitelisted):
+    //   - email: string (required, 1..254 chars) - user's email address
+    //   - uid: string (required, must match request.auth.uid) - owner user ID
+    //   - username: string (required, 3..32 chars) - username
+    //   - createdAt: timestamp (required) - creation timestamp
+    //
     // ===============================================================
 
     // ===============================================================
@@ -35,6 +44,11 @@ service cloud.firestore {
     // Validate that the document contains only the allowed fields
     function hasOnlyAllowedFields(fields) {
       return request.resource.data.keys().hasOnly(fields);
+    }
+
+    // Validate that all required fields exist
+    function hasRequiredFields(fields) {
+      return request.resource.data.keys().hasAll(fields);
     }
 
     // Validate a list of strings with a maximum item count
@@ -61,6 +75,20 @@ service cloud.firestore {
              (!('updatedAt' in data) || data.updatedAt is timestamp);
     }
 
+    function isValidUsername(data) {
+      return hasOnlyAllowedFields(['email', 'uid', 'username', 'createdAt']) &&
+             hasRequiredFields(['email', 'uid', 'username', 'createdAt']) &&
+             data.uid is string &&
+             data.uid == request.auth.uid &&
+             data.email is string &&
+             data.email.size() > 0 &&
+             data.email.size() <= 254 &&
+             data.username is string &&
+             data.username.size() >= 3 &&
+             data.username.size() <= 32 &&
+             data.createdAt is timestamp;
+    }
+
     // ===============================================================
     // Collection Rules
     // ===============================================================
@@ -74,6 +102,15 @@ service cloud.firestore {
                        subjectId.size() > 0 && subjectId.size() <= 64 &&
                        isValidArchive(request.resource.data);
       allow delete: if isOwner(uid);
+    }
+
+    match /usernames/{username} {
+      allow get: if true;
+      allow list: if false;
+      allow create: if isAuthenticated() &&
+                       username.size() >= 3 && username.size() <= 32 &&
+                       isValidUsername(request.resource.data);
+      allow update, delete: if false;
     }
 
     // ===============================================================

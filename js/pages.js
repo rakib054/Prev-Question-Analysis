@@ -5,8 +5,8 @@ import { search, popularKeywords } from './search.js';
 import { renderSearchBar, searchUrl } from './searchbar.js';
 import { mountCardList } from './card.js';
 import { solvedCount, isSolved, hasSolution, solutionCount, isFavorite, favoriteCount, isStorageAvailable, exportBackup, importBackup } from './store.js';
-import { getCurrentUser, onAuthChange, onSyncStatusChange } from './firebase.js';
-import { openAuthModal } from './auth-ui.js';
+import { getCurrentUser, onAuthChange, onSyncStatusChange } from './firebase.js?v=3';
+import { openAuthModal } from './auth-ui.js?v=3';
 
 const SUBJECT_TITLE = 'Question Bank';
 
