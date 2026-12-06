@@ -1,5 +1,6 @@
-// "Solved", "Favorites" and "Solution" state, stored per subject in localStorage. Fails quietly if storage is blocked.
+// "Solved", "Favorites" and "Solution" state, stored per subject in localStorage and synced to Firebase when signed in. Fails quietly if storage is blocked.
 import { STORAGE_PREFIX } from './config.js';
+import { registerCloudSyncHook, scheduleSubjectSync } from './firebase.js';
 
 const memory = new Map(); // fallback when localStorage is unavailable
 const listeners = new Set();
@@ -51,6 +52,7 @@ export function setSolved(subjectId, qid, value) {
     localStorage.setItem(key(subjectId), JSON.stringify([...set]));
   } catch (e) { /* ignore */ }
   listeners.forEach((fn) => fn(subjectId, qid, value));
+  scheduleSubjectSync(subjectId, () => getSubjectPayload(subjectId));
 }
 
 export function onSolvedChange(fn) {
@@ -96,6 +98,7 @@ export function setSolution(subjectId, qid, text) {
     localStorage.setItem(solKey(subjectId), JSON.stringify(dict));
   } catch (e) { /* ignore */ }
   solListeners.forEach((fn) => fn(subjectId, qid, val));
+  scheduleSubjectSync(subjectId, () => getSubjectPayload(subjectId));
 }
 
 export function deleteSolution(subjectId, qid) {
@@ -139,6 +142,7 @@ export function setFavorite(subjectId, qid, value) {
     localStorage.setItem(favKey(subjectId), JSON.stringify([...set]));
   } catch (e) { /* ignore */ }
   favListeners.forEach((fn) => fn(subjectId, qid, value));
+  scheduleSubjectSync(subjectId, () => getSubjectPayload(subjectId));
 }
 
 export function toggleFavorite(subjectId, qid) {
@@ -243,7 +247,60 @@ export function importBackup(data) {
   listeners.forEach((fn) => fn());
   favListeners.forEach((fn) => fn());
   solListeners.forEach((fn) => fn());
+
+  const touched = new Set([
+    ...Object.keys(data.solved || {}),
+    ...Object.keys(data.favorites || {}),
+    ...Object.keys(data.solutions || {}),
+  ]);
+  touched.forEach((sid) => scheduleSubjectSync(sid, () => getSubjectPayload(sid)));
 }
+
+// ---- Cloud Sync Integration ------------------------------------------------
+
+function getSubjectPayload(subjectId) {
+  return {
+    solved: [...load(subjectId)],
+    favorites: [...loadFavorites(subjectId)],
+    solutions: { ...loadSolutions(subjectId) },
+  };
+}
+
+registerCloudSyncHook({
+  getLocalAll() {
+    const backup = exportBackup();
+    const sids = new Set([
+      ...Object.keys(backup.solved || {}),
+      ...Object.keys(backup.favorites || {}),
+      ...Object.keys(backup.solutions || {}),
+      ...memory.keys(),
+      ...favMemory.keys(),
+      ...solMemory.keys(),
+    ]);
+    const out = {};
+    for (const sid of sids) {
+      out[sid] = getSubjectPayload(sid);
+    }
+    return out;
+  },
+  applyMergedSubject(sid, payload) {
+    const solvedList = Array.isArray(payload.solved) ? payload.solved : [];
+    const favList = Array.isArray(payload.favorites) ? payload.favorites : [];
+    const solDict = payload.solutions && typeof payload.solutions === 'object' ? payload.solutions : {};
+
+    memory.set(sid, new Set(solvedList));
+    favMemory.set(sid, new Set(favList));
+    solMemory.set(sid, { ...solDict });
+
+    try { localStorage.setItem(key(sid), JSON.stringify(solvedList)); } catch (e) {}
+    try { localStorage.setItem(favKey(sid), JSON.stringify(favList)); } catch (e) {}
+    try { localStorage.setItem(solKey(sid), JSON.stringify(solDict)); } catch (e) {}
+
+    listeners.forEach((fn) => fn(sid));
+    favListeners.forEach((fn) => fn(sid));
+    solListeners.forEach((fn) => fn(sid));
+  },
+});
 
 
 

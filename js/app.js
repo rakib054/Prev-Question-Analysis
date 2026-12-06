@@ -7,6 +7,7 @@
 //   /<subject>/archive      archive for subject (e.g. /toc/archive)
 import { h, scrollToTop } from './util.js';
 import { homePage, subjectPage, lecturePage, searchPage, profilePage, notFoundPage } from './pages.js';
+import { mountAuthUI } from './auth-ui.js';
 
 const app = document.getElementById('app');
 const profileLink = document.querySelector('.profile-link');
@@ -137,6 +138,7 @@ document.addEventListener('click', (e) => {
 // Handle Back / Forward browser navigation
 window.addEventListener('popstate', route);
 window.addEventListener('hashchange', route);
+mountAuthUI();
 route();
 
 if (!window.marked || !window.katex) {

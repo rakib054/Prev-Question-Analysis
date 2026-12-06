@@ -1,0 +1,87 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Assumed Data Model
+    // ===============================================================
+    //
+    // Collection: users/{uid}/archive/{subjectId}
+    // Document ID: subjectId (string, 1..64 chars, e.g. "toc", "algo")
+    // Access: Owner-only (request.auth != null && request.auth.uid == uid)
+    // Fields (all optional on write, strictly whitelisted):
+    //   - solved: list of strings (optional, max 1000 items) - solved question IDs
+    //   - favorites: list of strings (optional, max 1000 items) - favorited question IDs
+    //   - solutions: map<string, string> (optional, max 1000 keys) - questionId -> solution text
+    //   - updatedAt: timestamp (optional) - last sync timestamp
+    //
+    // ===============================================================
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    // Check if the user is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Check if the authenticated user owns the path
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Validate that the document contains only the allowed fields
+    function hasOnlyAllowedFields(fields) {
+      return request.resource.data.keys().hasOnly(fields);
+    }
+
+    // Validate a list of strings with a maximum item count
+    function isValidStringList(listData, maxSize) {
+      return listData is list &&
+             listData.size() <= maxSize &&
+             (listData.size() == 0 || (listData[0] is string && listData[0].size() <= 128));
+    }
+
+    // Validate a map with a maximum key count
+    function isValidBoundedMap(mapData, maxKeys) {
+      return mapData is map && mapData.size() <= maxKeys;
+    }
+
+    // ===============================================================
+    // Domain Validators (Used in both create and update)
+    // ===============================================================
+
+    function isValidArchive(data) {
+      return hasOnlyAllowedFields(['solved', 'favorites', 'solutions', 'updatedAt']) &&
+             (!('solved' in data) || isValidStringList(data.solved, 1000)) &&
+             (!('favorites' in data) || isValidStringList(data.favorites, 1000)) &&
+             (!('solutions' in data) || isValidBoundedMap(data.solutions, 1000)) &&
+             (!('updatedAt' in data) || data.updatedAt is timestamp);
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    match /users/{uid}/archive/{subjectId} {
+      allow read: if isOwner(uid);
+      allow create: if isOwner(uid) &&
+                       subjectId.size() > 0 && subjectId.size() <= 64 &&
+                       isValidArchive(request.resource.data);
+      allow update: if isOwner(uid) &&
+                       subjectId.size() > 0 && subjectId.size() <= 64 &&
+                       isValidArchive(request.resource.data);
+      allow delete: if isOwner(uid);
+    }
+
+    // ===============================================================
+    // Default Deny
+    // ===============================================================
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

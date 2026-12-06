@@ -5,6 +5,8 @@ import { search, popularKeywords } from './search.js';
 import { renderSearchBar, searchUrl } from './searchbar.js';
 import { mountCardList } from './card.js';
 import { solvedCount, isSolved, hasSolution, solutionCount, isFavorite, favoriteCount, isStorageAvailable, exportBackup, importBackup } from './store.js';
+import { getCurrentUser, onAuthChange, onSyncStatusChange } from './firebase.js';
+import { openAuthModal } from './auth-ui.js';
 
 const SUBJECT_TITLE = 'Question Bank';
 
@@ -649,11 +651,29 @@ export async function profilePage(root, subjectId, params) {
         h('p', null, h('strong', null, '⚠️ Storage is blocked in this browser tab: '), 'Your browser is restricting localStorage (common in incognito/private mode, in-app browsers, or privacy shields). Changes will not persist across refreshes. Open in a standard browser window or use Backup/Restore below to keep your data.'))
     : null;
 
+  const cloudBar = h('div', { class: 'cloud-sync-bar' });
+  function renderCloudBar() {
+    const u = getCurrentUser();
+    if (u) {
+      cloudBar.replaceChildren(
+        h('span', { class: 'cloud-sync-text' }, `☁️ Synced to Firebase as ${u.displayName || u.email}`),
+        h('button', { type: 'button', class: 'btn btn-sm', onclick: () => openAuthModal() }, 'Account'));
+    } else {
+      cloudBar.replaceChildren(
+        h('span', { class: 'cloud-sync-text muted' }, 'Sign in with Google or Email to save your archive to Firebase across devices.'),
+        h('button', { type: 'button', class: 'btn btn-sm primary', onclick: () => openAuthModal() }, 'Sign in / Register'));
+    }
+  }
+  renderCloudBar();
+  onAuthChange(renderCloudBar);
+  onSyncStatusChange(renderCloudBar);
+
   const profileToolbar = h('div', { class: 'profile-toolbar' }, tabsNav, h('div', { class: 'profile-actions' }, btnBackup, btnRestore, toggleAllSolBtn, orderBtn));
 
-  root.replaceChildren(
+  root.replaceChildren(...[
     crumbs([{ label: 'Home', href: '/home' }, { label: ds.subject.name, href: hashUrl(['s', sid]) }, { label: 'Archive' }]),
     storageWarn,
+    cloudBar,
     h('div', { class: 'page-head profile-head' },
       h('h1', null, 'Archive & Saved Questions'),
       h('p', { class: 'muted' }, `${ds.subject.name} · Track your revision progress and bookmarked questions.`)),
@@ -661,7 +681,7 @@ export async function profilePage(root, subjectId, params) {
     profileToolbar,
     fileInput,
     countLine,
-    list);
+    list].filter(Boolean));
 
   update();
 }
