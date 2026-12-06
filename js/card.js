@@ -123,7 +123,47 @@ export function renderCard(q, ctx) {
     },
   }, h('span', { class: 'icon', 'aria-hidden': 'true' }, '📚'), solToggleText);
 
-  const headActions = h('div', { class: 'qhead-actions' }, btnFav, solToggle, solvedLabel);
+  // copy whole question (with LaTeX & figure descriptions) button
+  const btnCopyQ = h('button', {
+    type: 'button',
+    class: 'btn-copy-q',
+    title: 'Copy question (with LaTeX & figure descriptions)',
+    'aria-label': 'Copy question',
+    onclick: async () => {
+      const text = formatQuestionForCopy(q);
+      let ok = false;
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(text);
+          ok = true;
+        }
+      } catch (e) {}
+      if (!ok) {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          ok = document.execCommand('copy');
+          ta.remove();
+        } catch (e) {}
+      }
+      if (ok) {
+        btnCopyQ.textContent = '✓ Copied';
+        btnCopyQ.classList.add('copied');
+        setTimeout(() => {
+          btnCopyQ.textContent = '📋 Copy';
+          btnCopyQ.classList.remove('copied');
+        }, 1800);
+      } else {
+        prompt('Copy question:', text);
+      }
+    },
+  }, '📋 Copy');
+
+  const headActions = h('div', { class: 'qhead-actions' }, btnFav, btnCopyQ, solToggle, solvedLabel);
   head.append(meta, headActions);
 
   // badges row
@@ -221,9 +261,8 @@ export function renderCard(q, ctx) {
     },
   }, '🗑️');
 
-  const solHeaderTitle = h('span', { class: 'qsolution-title' }, '📚 Solution');
   const solHeaderActions = h('div', { class: 'qsolution-actions' });
-  const solHeader = h('div', { class: 'qsolution-header' }, solHeaderTitle, solHeaderActions);
+  const solHeader = h('div', { class: 'qsolution-header' }, solHeaderActions);
 
   // Editor components
   const textarea = h('textarea', {
@@ -378,4 +417,23 @@ export function mountCardList(container, questions, ctx) {
     observer.observe(sentinel);
   }
   return () => observer && observer.disconnect();
+}
+
+function formatQuestionForCopy(q) {
+  const headParts = [q.year ? String(q.year) : '', `Q${q.qno}${q.part ? `(${q.part})` : ''}`].filter(Boolean);
+  if (q.marks) headParts.push(`[${q.marks} marks]`);
+  if (q.co) headParts.push(`(${q.co})`);
+  const lines = [headParts.join(' ')];
+  if (q.text) lines.push(String(q.text).trim());
+  if (q.figures && q.figures.length) {
+    lines.push('');
+    q.figures.forEach((f, idx) => {
+      const desc = (f.text || f.alt || f.src || '').trim();
+      if (desc) {
+        const prefix = q.figures.length > 1 ? `Figure ${idx + 1}: ` : 'Figure: ';
+        lines.push(prefix + desc);
+      }
+    });
+  }
+  return lines.join('\n');
 }

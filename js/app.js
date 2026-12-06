@@ -6,7 +6,7 @@
 //   /<subject>/search       search (e.g. /toc/search?q=…&k=#Keyword)
 //   /<subject>/archive      archive for subject (e.g. /toc/archive)
 import { h, scrollToTop } from './util.js';
-import { homePage, subjectPage, lecturePage, searchPage, profilePage, notFoundPage } from './pages.js?v=6';
+import { homePage, subjectPage, lecturePage, searchPage, profilePage, notFoundPage } from './pages.js?v=10';
 import { mountAuthUI } from './auth-ui.js?v=6';
 
 const app = document.getElementById('app');

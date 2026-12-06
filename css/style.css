@@ -493,6 +493,16 @@ main.wrap {
   display: none !important;
 }
 
+@media (max-width: 899px) {
+  .kw-collapse-btn,
+  .kw-expand-btn {
+    display: none !important;
+  }
+  .lecture-layout.sidebar-collapsed .kw-panel {
+    display: block !important;
+  }
+}
+
 .kw-panel {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -1068,6 +1078,17 @@ main.wrap {
 
 .md .katex {
   font-size: 1.08em;
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  vertical-align: -0.15em;
+}
+
+.md .katex-display .katex {
+  display: block;
+  overflow-x: visible;
+  vertical-align: baseline;
 }
 
 .qfigs {
@@ -1412,8 +1433,9 @@ main.wrap {
 .qsolution-header {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
   margin-bottom: 10px;
   padding-bottom: 8px;
   border-bottom: 1px solid var(--border);
@@ -1431,7 +1453,25 @@ main.wrap {
 .qsolution-actions {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 6px;
+  max-width: 100%;
+}
+
+@media (max-width: 560px) {
+  .qhead-actions {
+    gap: 6px;
+    max-width: 100%;
+  }
+  .btn-sol-toggle,
+  .btn-fav {
+    padding: 0 10px;
+    font-size: .8rem;
+  }
+  .btn.btn-sm {
+    padding: 0 8px;
+    font-size: .78rem;
+  }
 }
 
 .btn.btn-sm {
@@ -1953,5 +1993,75 @@ main.wrap {
   }
   .profile-stats-grid {
     display: none;
+  }
+}
+
+/* ---------- Global Horizontal Overflow Prevention (Mobile & Zoom) ---------- */
+html, body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+.wrap,
+.lecture-layout,
+.results,
+.qlist,
+.qcard,
+.qtext,
+.qsolution-wrap,
+.qsolution-content,
+.md,
+.md li {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.md table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.md pre {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.qfig img,
+.qfig svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.btn-copy-q {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 32px;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: .82rem;
+  font-weight: 600;
+  font-family: inherit;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  cursor: pointer;
+  transition: all .15s ease;
+}
+.btn-copy-q:hover {
+  border-color: var(--accent);
+  color: var(--text);
+}
+.btn-copy-q.copied {
+  border-color: #16a34a;
+  color: #16a34a;
+}
+@media (max-width: 560px) {
+  .btn-copy-q {
+    padding: 0 9px;
+    font-size: .78rem;
   }
 }

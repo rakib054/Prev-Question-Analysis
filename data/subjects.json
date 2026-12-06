@@ -23,14 +23,11 @@
   },
   {
     "id": "ece",
-    "name": "ECE 2213",
+    "name": "Digital Electronics",
     "codes": [
-      "ECE 2207",
       "ECE 2213"
     ],
-    "former_codes": [
-      "EEE 2113"
-    ],
+    "former_codes": [],
     "topics_file": "data/topics/ece.json",
     "questions_file": "data/questions/ece.json"
   }
