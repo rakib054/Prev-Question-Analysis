@@ -266,7 +266,7 @@ export async function lecturePage(root, id, num, params) {
     visible = base.filter((q) => !state.kws.size || [...state.kws].some((k) => hasKw(q, k)));
     visible.sort(state.oldest ? cmpQuestionsOldestFirst : cmpQuestions);
 
-    allBtn.replaceChildren(h('span', null, 'All keywords'), h('span', { class: 'count' }, String(base.length)));
+    allBtn.replaceChildren(h('span', null, `All keywords (${lec.topics.length})`), h('span', { class: 'count' }, String(base.length)));
     allBtn.classList.toggle('active', state.kws.size === 0);
     allBtn.setAttribute('aria-pressed', String(state.kws.size === 0));
     toggle.replaceChildren(h('span', null, 'Keywords'), h('span', { class: 'count' }, state.kws.size ? `${state.kws.size} selected` : String(lec.topics.length)), h('span', { class: 'chev', 'aria-hidden': 'true' }, '▾'));
