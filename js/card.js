@@ -11,10 +11,6 @@ export function questionLabel(q) {
   if (q.year) parts.push(String(q.year));
   parts.push(`Q${q.qno ?? '?'}${q.part ? `(${q.part})` : ''}`);
   if (q.marks !== null && q.marks !== undefined && q.marks !== '') parts.push(`${q.marks} marks`);
-  if (q.co !== null && q.co !== undefined && String(q.co).trim() !== '') {
-    const co = String(q.co).trim();
-    parts.push(/^co/i.test(co) ? co.toUpperCase() : `CO${co}`);
-  }
   return parts;
 }
 
@@ -420,20 +416,18 @@ export function mountCardList(container, questions, ctx) {
 }
 
 function formatQuestionForCopy(q) {
-  const headParts = [q.year ? String(q.year) : '', `Q${q.qno}${q.part ? `(${q.part})` : ''}`].filter(Boolean);
-  if (q.marks) headParts.push(`[${q.marks} marks]`);
-  if (q.co) headParts.push(`(${q.co})`);
-  const lines = [headParts.join(' ')];
+  const lines = [];
   if (q.text) lines.push(String(q.text).trim());
   if (q.figures && q.figures.length) {
     lines.push('');
     q.figures.forEach((f, idx) => {
-      const desc = (f.text || f.alt || f.src || '').trim();
+      let desc = (f.text || f.alt || f.src || '').trim();
+      desc = desc.replace(/^\d{4}\s+Q\d+[a-z]*(?:\([^)]+\))*\s*:\s*/i, '');
       if (desc) {
         const prefix = q.figures.length > 1 ? `Figure ${idx + 1}: ` : 'Figure: ';
         lines.push(prefix + desc);
       }
     });
   }
-  return lines.join('\n');
+  return lines.join('\n').trim();
 }

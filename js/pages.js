@@ -3,7 +3,7 @@ import { h, plural, prettyType, hashUrl, replaceHash, kwKey, cmpQuestions, cmpQu
 import { loadSubjects, loadSubject } from './data.js';
 import { search, popularKeywords } from './search.js';
 import { renderSearchBar, searchUrl } from './searchbar.js';
-import { mountCardList } from './card.js?v=10';
+import { mountCardList } from './card.js?v=12';
 import { solvedCount, isSolved, hasSolution, solutionCount, isFavorite, favoriteCount, isStorageAvailable, exportBackup, importBackup, onFavoriteChange, onSolvedChange, onSolutionChange } from './store.js?v=6';
 import { getCurrentUser, getSyncState, onAuthChange, onSyncStatusChange } from './firebase.js?v=6';
 import { openAuthModal } from './auth-ui.js?v=6';
