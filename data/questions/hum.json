@@ -274,7 +274,7 @@
       "repeat_group": "rg-acc-def-func",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Accounting (Rabiul Sir's Notes)\n- **General Definition:** Accounting is the systematic process of **recording, classifying, summarizing, and interpreting** financial transactions of a business or organization.\n- **AICPA Definition:** *\"Accounting is the art of recording, classifying and summarizing in a significant manner and in terms of money, transactions and events which are, in part at least of a financial character and interpreting the results thereof.\"*\n- *(Father of Accounting: **Luca Pacioli**, 1494).*\n\n### 2. Functions of Accounting\n1. **Recording:** Systematically entering all monetary transactions in chronological order (Journal).\n2. **Classifying:** Grouping similar transactions under one account head (Ledger).\n3. **Summarizing:** Preparing Trial Balance, Income Statement, and Balance Sheet for easy review.\n4. **Interpreting & Communicating:** Analyzing financial statements to help owners, managers, and investors make decisions.\n5. **Protecting Business Assets & Compliance:** Tracking assets/liabilities and ensuring legal/tax compliance."
     },
     {
       "id": "hum-2024-q5b",
@@ -293,7 +293,7 @@
       "repeat_group": "rg-trans-char",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Transaction\n- In accounting, a **transaction** is an economic event that involves the exchange of value, has a **measurable monetary value**, and produces a **dual effect** (debit and credit) on the accounts of a business.\n\n### 2. Characteristics of Transactions (6 Points)\n1. **Monetary Measurement:** Must be measurable in terms of money (e.g., buying 10 pens for Tk. 50).\n2. **Economic Impact:** Must affect the financial position of the business (Assets, Liabilities, or Equity).\n3. **Dual Aspect:** Every transaction has two sides—at least one account is debited and another is credited with equal amounts.\n4. **Documentation:** Supported by a source document (invoice, bill, voucher, or receipt).\n5. **Legal Validity:** Must be legal and lawful.\n6. **Immediate or Future Effect:** May have an immediate cash effect or a future effect (e.g., credit purchase/sale)."
     },
     {
       "id": "hum-2024-q5c",
@@ -312,7 +312,7 @@
       "repeat_group": "rg-acc-cycle",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Steps in the Accounting Process / Cycle (6 Steps)\n1. **Journal (Book of Original Entry):** Financial transactions are first recorded in chronological order with debit and credit accounts.\n2. **Ledger:** Journal entries are posted to classify and summarize transactions by individual accounts.\n3. **Trial Balance:** A statement listing all ledger account balances at a specific date to check arithmetic accuracy ($\\text{Debit totals} = \\text{Credit totals}$).\n4. **Adjustments:** End-of-period entries made for accrued, prepaid, or outstanding items so statements reflect the true financial position.\n5. **Financial Statements / Final Accounts:** Formal reports summarizing business performance and position (Statement of Comprehensive Income, Statement of Owner's Equity, Statement of Financial Position).\n6. **Analysis & Interpretation:** Evaluating financial statements to identify strengths, weaknesses, and guide decisions."
     },
     {
       "id": "hum-2024-q6a",
@@ -331,7 +331,7 @@
       "repeat_group": "rg-ledger-king",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Ledger\n- A **Ledger** is a collection (principal book) of all accounts where journal entries are posted to classify and summarize all transactions by individual account heads (e.g., Cash, Capital, Rent, Sales).\n\n### 2. Why Ledger Is Called the \"King of All Accounts\"\n1. **Classification:** Organizes scattered journal entries under specific account titles for easy reference.\n2. **Summarizing:** Shows the net effect (all debits and credits) of every account in one place.\n3. **Determining Balances:** Provides the exact debit/credit balance of each account needed to prepare the Trial Balance and Financial Statements.\n4. **Facilitates Financial Analysis:** Helps monitor cash, expenses, income, and liabilities for decision-making.\n5. **Error Detection & Permanent Record:** Serves as the permanent, systematic master record for audits and tracing trial balance errors."
     },
     {
       "id": "hum-2024-q6b",
@@ -350,7 +350,7 @@
       "repeat_group": "rg-ledger-prep",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Mr. Rafin's Ledger Accounts (3-Column Running Balance Format)\n\n**Cash Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk) | Credit (Tk) | Debit Balance (Tk) | Credit Balance (Tk) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2025 July 1 | Capital | | 2,00,000 | | 2,00,000 | |\n| July 2 | Bank | | | 50,000 | 1,50,000 | |\n| July 4 | Furniture | | | 25,000 | 1,25,000 | |\n| July 6 | Service Revenue | | 40,000 | | 1,65,000 | |\n| July 10 | Accounts Payable | | | 1,000 | 1,64,000 | |\n\n**Capital Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk) | Credit (Tk) | Debit Balance (Tk) | Credit Balance (Tk) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2025 July 1 | Cash | | | 2,00,000 | | 2,00,000 |\n\n**Bank Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk) | Credit (Tk) | Debit Balance (Tk) | Credit Balance (Tk) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2025 July 2 | Cash | | 50,000 | | 50,000 | |\n| July 3 | Advertisement Expense | | | 5,000 | 45,000 | |\n\n**Advertisement Expense Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk) | Credit (Tk) | Debit Balance (Tk) | Credit Balance (Tk) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2025 July 3 | Bank | | 5,000 | | 5,000 | |\n\n**Furniture Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk) | Credit (Tk) | Debit Balance (Tk) | Credit Balance (Tk) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2025 July 4 | Cash | | 25,000 | | 25,000 | |\n\n**Service Revenue Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk) | Credit (Tk) | Debit Balance (Tk) | Credit Balance (Tk) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2025 July 6 | Cash | | | 40,000 | | 40,000 |\n\n**Utility Expense Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk) | Credit (Tk) | Debit Balance (Tk) | Credit Balance (Tk) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2025 July 7 | Accounts Payable | | 1,000 | | 1,000 | |\n\n**Accounts Payable Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk) | Credit (Tk) | Debit Balance (Tk) | Credit Balance (Tk) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2025 July 7 | Utility Expense | | | 1,000 | | 1,000 |\n| July 10 | Cash | | 1,000 | | | Nil |"
     },
     {
       "id": "hum-2024-q7a",
@@ -370,7 +370,7 @@
       "repeat_group": "rg-journal-tabular",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### i) Mr. Rahman's Journal\n\n| Date | Account Titles and Explanation | Debit (Tk) | Credit (Tk) |\n| --- | --- | --- | --- |\n| 2024 June 1 | Cash Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Capital Account<br>*(Owner invested cash in the business)* | 3,50,000 | 3,50,000 |\n| June 2 | Delivery Van Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Delivery van purchased for cash)* | 40,000 | 40,000 |\n| June 3 | Equipment Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Office equipment purchased for cash)* | 20,000 | 20,000 |\n| June 4 | Accounts Receivable Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Service Revenue Account<br>*(Hauling fee billed to customer on account)* | 12,000 | 12,000 |\n| June 5 | Cash Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Accounts Receivable Account<br>*(Cash received from customer for June 4)* | 12,000 | 12,000 |\n| June 6 | Bank Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Cash deposited into bank)* | 45,000 | 45,000 |\n| June 7 | Repair Expense Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Bank Account<br>*(Repair expense paid by cheque)* | 10,000 | 10,000 |\n| June 8 | Advertisement Expense Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Accounts Payable Account<br>*(Advertisement expense incurred on account)* | 7,000 | 7,000 |\n| June 9 | Supplies Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Office supplies purchased for cash)* | 9,000 | 9,000 |\n| June 10 | Accounts Payable Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Bank Account<br>*(Advertisement bill of June 8 paid by cheque)* | 7,000 | 7,000 |\n\n### ii) Mr. Rahman's Tabular Summary ($A = L + E$)\n*(Note: Bank balance is included under Cash/Bank as specified in the question's equation `Cash + Delivery Van + Equipment + Supplies = Accounts Payable + Rahman's Capital`, so June 6 deposit is an internal Cash $\\leftrightarrow$ Bank transfer keeping Cash/Bank total unchanged, and cheque payments reduce Cash/Bank.)*\n\n| Date | Cash (+Bank) | Accounts Receivable | Delivery Van | Equipment | Supplies | = | Accounts Payable | Capital | Remarks |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| June 1 | 3,50,000 | — | — | — | — | = | — | 3,50,000 | Initial Capital |\n| June 2 | (-)40,000 | — | (+)40,000 | — | — | = | — | — | |\n| June 3 | (-)20,000 | — | — | (+)20,000 | — | = | — | — | |\n| June 4 | — | (+)12,000 | — | — | — | = | — | (+)12,000 | Service Revenue |\n| June 5 | (+)12,000 | (-)12,000 | — | — | — | = | — | — | |\n| June 6 | *Internal* (Cash -45k, Bank +45k) | — | — | — | — | = | — | — | |\n| June 7 | (-)10,000 | — | — | — | — | = | — | (-)10,000 | Repair Expense |\n| June 8 | — | — | — | — | — | = | (+)7,000 | (-)7,000 | Advertisement Exp. |\n| June 9 | (-)9,000 | — | — | — | (+)9,000 | = | — | — | |\n| June 10 | (-)7,000 | — | — | — | — | = | (-)7,000 | — | |\n| **Balance** | **2,76,000** | **0** | **40,000** | **20,000** | **9,000** | = | **0** | **3,45,000** | **Total = 3,45,000** |"
     },
     {
       "id": "hum-2024-q8a",
@@ -389,7 +389,7 @@
       "repeat_group": "rg-fin-stmt",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### i) ABC Company — Statement of Comprehensive Income\n*For the year ended December 31, 2023*\n\n| Particulars | Taka | Taka |\n| --- | --- | --- |\n| **Income:** Service Revenue | | 14,00,000 |\n| **Less: Operating Expenses:** | | |\n| Salaries Expense ($4,80,000 + 20,000$) | 5,00,000 | |\n| Supplies Expense ($1,20,000 - 18,000$) | 1,02,000 | |\n| Depreciation — Office Equipment | 30,000 | |\n| Advertisement Expense | 80,000 | |\n| Rent Expense | 1,80,000 | |\n| Miscellaneous Expense | 80,000 | 9,72,000 |\n| **Net Profit / Income** | | **4,28,000** |\n\n### ii) ABC Company — Statement of Owner's Equity\n*As on December 31, 2023*\n\n| Particulars | Taka |\n| --- | --- |\n| Capital | 8,00,000 |\n| Add: Net Profit | 4,28,000 |\n| | 12,28,000 |\n| Less: Drawings (Withdrawn) | 1,60,000 |\n| **Ending Capital** | **10,68,000** |\n\n### iii) ABC Company — Statement of Financial Position\n*As on December 31, 2023*\n\n| Assets | Taka | Taka |\n| --- | --- | --- |\n| **Current Assets:** | | |\n| Cash | 4,00,000 | |\n| Accounts Receivable | 2,20,000 | |\n| Supplies on Hand | 18,000 | |\n| Prepaid Insurance | 1,80,000 | 8,18,000 |\n| **Fixed Assets:** | | |\n| Equipment for Office | 4,00,000 | |\n| Less: Accumulated Depreciation ($40,000 + 30,000$) | 70,000 | 3,30,000 |\n| **Total Assets** | | **11,48,000** |\n| **Liabilities & Owner's Equity** | | |\n| **Current Liabilities:** | | |\n| Accounts Payable | 60,000 | |\n| Salaries Payable | 20,000 | 80,000 |\n| **Owner's Equity (Ending Capital)** | | 10,68,000 |\n| **Total Liabilities & Owner's Equity** | | **11,48,000** |"
     },
     {
       "id": "hum-2023-q1",
@@ -599,7 +599,7 @@
       "repeat_group": "rg-lang-bus",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Why Accounting Is Called the \"Language of Business\"\n1. **Communicates Financial Results:** Just as a language conveys ideas, accounting communicates a firm's financial performance (profit/loss) and position (assets/liabilities) to users.\n2. **Standardized Vocabulary:** Uses universal terms (Assets, Liabilities, Debit, Credit, Revenue, Capital) understood by owners, banks, investors, and tax authorities worldwide.\n3. **Supports Decision-Making:** Translates daily transactions into financial statements that guide business planning, investment, and control."
     },
     {
       "id": "hum-2023-q5b",
@@ -618,7 +618,7 @@
       "repeat_group": "rg-acc-cycle",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Accounting Cycle & Its 6 Stages (Rabiul Sir's Notes)\n1. **Journal:** Recording financial transactions chronologically in the book of original entry.\n2. **Ledger:** Posting journal entries to classify and summarize transactions by individual accounts.\n3. **Trial Balance:** Listing all ledger balances to verify arithmetic accuracy ($\\text{Debits} = \\text{Credits}$).\n4. **Adjustments:** Recording end-of-period entries for accrued, prepaid, or depreciation items.\n5. **Financial Statements / Final Accounts:** Preparing Comprehensive Income Statement, Owner's Equity Statement, and Balance Sheet.\n6. **Analysis & Interpretation:** Evaluating financial statements to detect weaknesses and guide decisions."
     },
     {
       "id": "hum-2023-q5c",
@@ -637,7 +637,7 @@
       "repeat_group": "rg-acc-eq-def",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Fundamental Accounting Equation\n$$\\text{Assets (A)} = \\text{Liabilities (L)} + \\text{Owner's Equity (E)}$$\n- **Assets:** Economic resources owned by the business (Cash, Bank, Furniture, AR).\n- **Liabilities:** Obligations/debts owed to outsiders (Accounts Payable, Notes Payable).\n- **Owner's Equity:** Owner's claim on business assets (Capital + Revenue − Expenses − Drawings).\n\n### 2. Influence of Two Transactions\n1. **Owner invests Tk. 50,000 cash:** Cash (**Asset**) increases by $+50{,}000$ and Capital (**Equity**) increases by $+50{,}000$ ($A = L + E$ stays balanced).\n2. **Purchased supplies on account Tk. 5,000:** Supplies (**Asset**) increases by $+5{,}000$ and Accounts Payable (**Liability**) increases by $+5{,}000$ ($A = L + E$ stays balanced)."
     },
     {
       "id": "hum-2023-q5d",
@@ -656,7 +656,7 @@
       "repeat_group": "rg-double-entry",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Main Features of Double Entry System (6 Features)\n1. **Dual Effect:** Every financial transaction affects at least two accounts—one is debited and another is credited.\n2. **Follows Debit & Credit Rules:** Assets/Expenses increase on Debit; Liabilities/Income/Capital increase on Credit.\n3. **Equality:** Total Debits always equal Total Credits ($\\text{Debit} = \\text{Credit}$).\n4. **Satisfies Accounting Equation:** Always maintains $A = L + E$.\n5. **Complete Record:** Records both receiving (debit) and giving (credit) aspects of every transaction.\n6. **Enables Financial Statements:** Allows accurate preparation of Trial Balance, Income Statement, and Balance Sheet."
     },
     {
       "id": "hum-2023-q6a",
@@ -675,7 +675,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### \"Accounting Is the Decision-Making Tool\" — Explanation\n- Accounting provides **relevant, reliable, and timely financial information** through Income Statements, Balance Sheets, and Cash Flows.\n- **Internal users (Management/Owners)** use it to set prices, control costs, evaluate profitability, and plan expansion.\n- **External users (Investors, Banks/Creditors, Government)** use it to decide whether to invest, lend money, or assess taxes."
     },
     {
       "id": "hum-2023-q6b",
@@ -695,7 +695,7 @@
       "repeat_group": "rg-journal-tabular",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### i) Kazi Legal Services — Journal\n\n| Date | Account Titles and Explanation | Debit (Tk) | Credit (Tk) |\n| --- | --- | --- | --- |\n| 2023 Apr 1 | Cash Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Kazi, Capital Account<br>*(Owner invested cash to start law firm)* | 2,00,000 | 2,00,000 |\n| Apr 2 | Office Supplies Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Accounts Payable Account<br>*(Purchased office supplies on account)* | 2,000 | 2,000 |\n| Apr 3 | Furniture Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Purchased furniture for cash)* | 60,000 | 60,000 |\n| Apr 4 | Cash Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Service Revenue Account<br>*(Legal service provided for cash)* | 6,000 | 6,000 |\n| Apr 5 | Accounts Payable Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Paid on account payable from Apr 2)* | 1,000 | 1,000 |\n| Apr 6 | Electricity Expense Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Paid electricity bill in cash)* | 500 | 500 |\n| Apr 7 | **No Entry / Not a Business Transaction**<br>*(Paid from personal funds for personal trip)* | — | — |\n| Apr 8 | Kazi, Drawings Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Owner withdrew cash for personal use)* | 2,500 | 2,500 |\n\n### ii) Kazi Legal Services — Tabular Summary ($A = L + E$)\n\n| Date | Cash | Office Supplies | Furniture | = | Accounts Payable | Kazi, Capital | Remarks |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Apr 1 | 2,00,000 | — | — | = | — | 2,00,000 | Initial Capital |\n| Apr 2 | — | (+)2,000 | — | = | (+)2,000 | — | |\n| Apr 3 | (-)60,000 | — | (+)60,000 | = | — | — | |\n| Apr 4 | (+)6,000 | — | — | = | — | (+)6,000 | Service Revenue |\n| Apr 5 | (-)1,000 | — | — | = | (-)1,000 | — | |\n| Apr 6 | (-)500 | — | — | = | — | (-)500 | Electricity Expense |\n| Apr 7 | *No Effect* | — | — | = | — | — | Personal funds/trip |\n| Apr 8 | (-)2,500 | — | — | = | — | (-)2,500 | Drawings |\n| **Balance** | **1,42,000** | **2,000** | **60,000** | = | **1,000** | **2,03,000** | **Total = 2,04,000** |"
     },
     {
       "id": "hum-2023-q7a",
@@ -714,7 +714,7 @@
       "repeat_group": "rg-tb-limits",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Limitations of Trial Balance (6 Points)\n1. **Does not guarantee complete accuracy** (only checks arithmetic equality of Debits and Credits).\n2. **Cannot detect complete omission** of a transaction from Journal/Ledger.\n3. **Cannot detect compensating errors** (two equal and opposite errors canceling each other).\n4. **Cannot detect wrong account errors** (posting to the wrong person/account on the correct side).\n5. **Cannot detect errors of principle** (e.g., treating an asset purchase as an expense).\n6. **Cannot detect errors of original entry** (recording the wrong amount on both Debit and Credit)."
     },
     {
       "id": "hum-2023-q7b",
@@ -733,7 +733,7 @@
       "repeat_group": "rg-ledger-prep",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### M/S Karim & Sons — Ledger Accounts (with Account Codes)\n\n**Cash Account (Code: 101)**\n\n| Date | Accounts | Post Ref. | Debit (Tk) | Credit (Tk) | Debit Balance (Tk) | Credit Balance (Tk) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2024 Jan 1 | Capital | 301 | 2,00,000 | | 2,00,000 | |\n| Jan 2 | Bank | 110 | | 50,000 | 1,50,000 | |\n| Jan 3 | Supplies | 120 | | 4,000 | 1,46,000 | |\n\n**Capital Account (Code: 301)**\n\n| Date | Accounts | Post Ref. | Debit (Tk) | Credit (Tk) | Debit Balance (Tk) | Credit Balance (Tk) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2024 Jan 1 | Cash | 101 | | 2,00,000 | | 2,00,000 |\n\n**Bank Account (Code: 110)**\n\n| Date | Accounts | Post Ref. | Debit (Tk) | Credit (Tk) | Debit Balance (Tk) | Credit Balance (Tk) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2024 Jan 2 | Cash | 101 | 50,000 | | 50,000 | |\n| Jan 4 | Furniture | 130 | | 20,000 | 30,000 | |\n| Jan 6 | Accounts Payable | 305 | | 5,000 | 25,000 | |\n\n**Supplies Account (Code: 120)**\n\n| Date | Accounts | Post Ref. | Debit (Tk) | Credit (Tk) | Debit Balance (Tk) | Credit Balance (Tk) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2024 Jan 3 | Cash | 101 | 4,000 | | 4,000 | |\n\n**Furniture Account (Code: 130)**\n\n| Date | Accounts | Post Ref. | Debit (Tk) | Credit (Tk) | Debit Balance (Tk) | Credit Balance (Tk) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2024 Jan 4 | Bank | 110 | 20,000 | | 20,000 | |\n\n**Advertisement Expense Account (Code: 201)**\n\n| Date | Accounts | Post Ref. | Debit (Tk) | Credit (Tk) | Debit Balance (Tk) | Credit Balance (Tk) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2024 Jan 5 | Accounts Payable | 305 | 5,000 | | 5,000 | |\n\n**Accounts Payable Account (Code: 305)**\n\n| Date | Accounts | Post Ref. | Debit (Tk) | Credit (Tk) | Debit Balance (Tk) | Credit Balance (Tk) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2024 Jan 5 | Advertisement Expense | 201 | | 5,000 | | 5,000 |\n| Jan 6 | Bank | 110 | 5,000 | | | Nil |"
     },
     {
       "id": "hum-2023-q8",
@@ -752,7 +752,7 @@
       "repeat_group": "rg-fin-stmt",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### i) National Graphics Company — Statement of Comprehensive Income\n*For the 6 months ended June 30, 2023*\n\n| Particulars | Taka | Taka |\n| --- | --- | --- |\n| **Income:** | | |\n| Graphic Revenue ($1,04,200 + 4,000$) | 1,08,200 | |\n| Consulting Revenue ($10,000 - 2,000$) | 8,000 | 1,16,200 |\n| **Less: Operating Expenses:** | | |\n| Insurance Expense | 3,600 | |\n| Salaries Expense | 60,000 | |\n| Supplies Expense ($5,400 - 3,000$) | 2,400 | |\n| Advertisement Expense | 3,800 | |\n| Rent Expense | 3,000 | |\n| Utilities Expense | 3,400 | |\n| Depreciation on Equipment | 2,000 | 78,200 |\n| **Net Profit / Income** | | **38,000** |\n\n### ii) Statement of Owner's Equity\n*As on June 30, 2023*\n\n| Particulars | Taka |\n| --- | --- |\n| S. D. Rubel, Capital | 50,000 |\n| Add: Net Profit | 38,000 |\n| **Ending Capital** | **88,000** |\n\n### iii) Statement of Financial Position\n*As on June 30, 2023*\n\n| Assets | Taka | Taka |\n| --- | --- | --- |\n| **Current Assets:** | | |\n| Cash | 19,000 | |\n| Accounts Receivable ($28,000 + 4,000$) | 32,000 | |\n| Supplies on Hand | 3,000 | 54,000 |\n| **Fixed Assets:** | | |\n| Equipment | 90,000 | |\n| Less: Accumulated Depreciation | 2,000 | 88,000 |\n| **Total Assets** | | **1,42,000** |\n| **Liabilities & Owner's Equity** | | |\n| **Current Liabilities:** | | |\n| Notes Payable | 34,000 | |\n| Accounts Payable | 18,000 | |\n| Unearned Consulting Revenue | 2,000 | 54,000 |\n| **Owner's Equity (Ending Capital)** | | 88,000 |\n| **Total Liabilities & Owner's Equity** | | **1,42,000** |"
     },
     {
       "id": "hum-2022-q1a",
@@ -944,7 +944,7 @@
       "repeat_group": "rg-acc-users",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. What Is Accounting?\n- Accounting is the systematic process of **recording, classifying, summarizing, and interpreting** financial transactions of a business or organization (AICPA definition).\n\n### 2. Users of Accounting Information (Rabiul Sir's List)\n- **Internal Users:** (1) Owner, (2) Management Authority.\n- **External Users:** (3) Government, (4) Potential Investors, (5) Tax Authority, (6) Price Fixation Authority, (7) Trade Unions, (8) Economic Planners, (9) Researchers, (10) Accounts Receivable / Debtors, (11) Accounts Payable / Creditors / Lenders, (12) General Public."
     },
     {
       "id": "hum-2022-q5b",
@@ -963,7 +963,7 @@
       "repeat_group": "rg-acc-cycle",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Steps in the Accounting Cycle (6 Steps)\n1. **Journal:** Chronological recording of transactions in the book of original entry.\n2. **Ledger:** Posting entries into individual accounts to classify and summarize them.\n3. **Trial Balance:** Listing debit and credit balances to check arithmetic accuracy.\n4. **Adjustments:** Updating accrued, prepaid, unearned, and depreciation items at period-end.\n5. **Financial Statements:** Preparing Income Statement, Owner's Equity Statement, and Balance Sheet.\n6. **Analysis & Interpretation:** Evaluating financial health and performance."
     },
     {
       "id": "hum-2022-q5c",
@@ -982,7 +982,7 @@
       "repeat_group": "rg-debit-credit",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Rules of \"Debit\" and \"Credit\" of Accounts (5 Categories)\n| Account Type | Increase | Decrease |\n| --- | --- | --- |\n| **1. Assets** | **Debit** | **Credit** |\n| **2. Expenses / Expenditure** | **Debit** | **Credit** |\n| **3. Liabilities** | **Credit** | **Debit** |\n| **4. Income / Revenue** | **Credit** | **Debit** |\n| **5. Capital (Owner's Equity)** | **Credit** | **Debit** |\n\n*(Easy Trick: **Assets & Expenses** follow one rule — Increase Debit, Decrease Credit; **Liabilities, Income & Capital** follow the opposite rule — Increase Credit, Decrease Debit.)*"
     },
     {
       "id": "hum-2022-q5d",
@@ -1001,7 +1001,7 @@
       "repeat_group": "rg-acc-cse",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Applying Accounting Knowledge as a Computer Science Engineer\n1. **Building FinTech & ERP Software:** Designing accounting modules (general ledger, invoicing, payroll, tax engines) for businesses and banks.\n2. **Data Integrity & Audit Trails:** Implementing double-entry validation ($\\text{Debit} = \\text{Credit}$) in database schemas and financial APIs.\n3. **Startup & Freelance Management:** Tracking project costs, client billing, cash flow, and profitability when running an IT/software company.\n4. **Data Analytics & Automation:** Automating financial reporting, fraud detection, and budget forecasting."
     },
     {
       "id": "hum-2022-q6a",
@@ -1021,7 +1021,7 @@
       "repeat_group": "rg-journal-tabular",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### i) Mr. Aman's Journal\n\n| Date | Account Titles and Explanation | Debit (Tk) | Credit (Tk) |\n| --- | --- | --- | --- |\n| 2022 Jan 1 | Cash Account<br>Furniture Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Capital Account<br>*(Owner invested cash and furniture as capital)* | 3,00,000<br>80,000 | 3,80,000 |\n| Jan 1 | Rent Expense Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Office rent paid in cash)* | 15,000 | 15,000 |\n| Jan 3 | Bank Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Cash deposited into bank)* | 60,000 | 60,000 |\n| Jan 4 | Advertisement Expense Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Accounts Payable Account<br>*(Advertisement bill received on account)* | 6,000 | 6,000 |\n| Jan 5 | Supplies Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Office supplies purchased for cash)* | 4,000 | 4,000 |\n| Jan 7 | Accounts Payable Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Bank Account<br>*(Jan 4 advertisement bill paid by cheque)* | 6,000 | 6,000 |\n| Jan 8 | **No Transaction / No Entry**<br>*(Hiring an employee does not create a financial entry yet)* | — | — |\n| Jan 9 | Utility Expense Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Utility bill paid in cash)* | 700 | 700 |\n| Jan 10 | Insurance Expense Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Insurance premium paid in cash)* | 2,000 | 2,000 |\n| Jan 12 | Drawings Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Cash withdrawn for owner's personal use)* | 12,000 | 12,000 |\n\n### ii) Mr. Aman's Tabular Summary ($A = L + E$)\n\n| Date | Cash | Bank | Furniture | Supplies | = | Accounts Payable | Capital | Remarks |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Jan 1 | 3,00,000 | — | 80,000 | — | = | — | 3,80,000 | Initial Capital |\n| Jan 1 | (-)15,000 | — | — | — | = | — | (-)15,000 | Rent Expense |\n| Jan 3 | (-)60,000 | (+)60,000 | — | — | = | — | — | |\n| Jan 4 | — | — | — | — | = | (+)6,000 | (-)6,000 | Advertisement Exp. |\n| Jan 5 | (-)4,000 | — | — | (+)4,000 | = | — | — | |\n| Jan 7 | — | (-)6,000 | — | — | = | (-)6,000 | — | |\n| Jan 8 | *No Effect* | — | — | — | = | — | — | Hired assistant |\n| Jan 9 | (-)700 | — | — | — | = | — | (-)700 | Utility Expense |\n| Jan 10 | (-)2,000 | — | — | — | = | — | (-)2,000 | Insurance Expense |\n| Jan 12 | (-)12,000 | — | — | — | = | — | (-)12,000 | Drawings |\n| **Balance** | **2,06,300** | **54,000** | **80,000** | **4,000** | = | **0** | **3,44,300** | **Total = 3,44,300** |"
     },
     {
       "id": "hum-2022-q7a",
@@ -1040,7 +1040,7 @@
       "repeat_group": "rg-ledger-purpose",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Ledger\n- A **Ledger** is the principal book containing all individual accounts where journal entries are posted, classified, and summarized.\n\n### 2. Purposes Served by Ledger (5 Points)\n1. **Classification of Transactions:** Groups all entries for one item (e.g., Cash, Rent) in one place.\n2. **Summarizing Transactions:** Shows total debits, total credits, and net effect for each account.\n3. **Determining Balances:** Computes debit/credit balances used to build Trial Balance & Financial Statements.\n4. **Facilitates Financial Analysis:** Helps monitor cash, expenses, income, and liabilities.\n5. **Error Detection & Permanent Record:** Helps trace accounting discrepancies and acts as a master audit record."
     },
     {
       "id": "hum-2022-q7b",
@@ -1059,7 +1059,7 @@
       "repeat_group": "rg-tb-limits",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Limitations of Trial Balance (6 Points)\n1. Does not guarantee complete accuracy.\n2. Cannot detect complete **omission** of entries.\n3. Cannot detect **compensating errors**.\n4. Cannot detect **wrong account** errors (correct side, wrong account name).\n5. Cannot detect **errors of principle** (e.g., asset recorded as expense).\n6. Cannot detect **errors of original entry** (wrong amount on both sides)."
     },
     {
       "id": "hum-2022-q7c",
@@ -1078,7 +1078,7 @@
       "repeat_group": "rg-tb-prep",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### M/S Rahman & Sons — Trial Balance as on December 31, 2022\n*(Following Rabiul Sir's Notes p. 25–26: Debit = `1,60,500`, Credit = `1,61,000`, so add **Suspense Account `500`** on the shorter Debit side to balance!)*\n\n| Account Titles | Debit (Tk) | Credit (Tk) |\n| --- | --- | --- |\n| Cash | 5,000 | |\n| Accounts Receivable | 20,000 | |\n| Supplies | 500 | |\n| Equipment | 35,000 | |\n| Accumulated Depreciation — Equipment | | 2,500 |\n| Building | 45,000 | |\n| Accumulated Depreciation — Building | | 7,000 |\n| Accounts Payable | | 12,000 |\n| Salary Payable | | 4,000 |\n| Unearned Service Revenue | | 2,500 |\n| Capital — M/S Rahman | | 85,000 |\n| Withdrawn — Rahman | 8,000 | |\n| Service Revenue | | 48,000 |\n| Salaries Expense | 16,000 | |\n| Rent Expense | 8,000 | |\n| Supplies Expense | 4,000 | |\n| Advertisement Expense | 5,000 | |\n| Depreciation Expense — Equipment | 5,000 | |\n| Depreciation Expense — Building | 6,000 | |\n| Miscellaneous Expense | 3,000 | |\n| Suspense Account *(short on Debit side)* | 500 | |\n| **Total** | **1,61,000** | **1,61,000** |"
     },
     {
       "id": "hum-2022-q8a",
@@ -1097,7 +1097,7 @@
       "repeat_group": "rg-fin-stmt",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### i) Mr. Amin — Statement of Comprehensive Income\n*For the quarter ended March 31, 2020*\n\n| Particulars | Taka | Taka |\n| --- | --- | --- |\n| **Income:** Service Revenue ($17,620 + 950$) | | 18,570 |\n| **Less: Operating Expenses:** | | |\n| Salaries Expense | 2,200 | |\n| Travel Expense | 2,000 | |\n| Rent Expense | 2,200 | |\n| Miscellaneous Expense | 300 | |\n| Supplies Expense ($1,250 - 650$) | 600 | |\n| Depreciation on Equipment | 500 | |\n| Insurance Expense ($250 \\times 3\\text{ months}$) | 750 | 8,550 |\n| **Net Profit / Income** | | **10,020** |\n\n### ii) Statement of Owner's Equity\n*As on March 31, 2020*\n\n| Particulars | Taka |\n| --- | --- |\n| Capital, Amin | 28,000 |\n| Add: Net Profit | 10,020 |\n| | 38,020 |\n| Less: Drawing, Amin | 1,600 |\n| **Ending Capital** | **36,420** |\n\n### iii) Statement of Financial Position\n*As on March 31, 2020*\n\n| Assets | Taka | Taka |\n| --- | --- | --- |\n| **Current Assets:** | | |\n| Cash | 14,400 | |\n| Accounts Receivable ($7,620 + 950$) | 8,570 | |\n| Supplies on Hand | 650 | |\n| Prepaid Insurance ($4,400 - 750$) | 3,650 | 27,270 |\n| **Fixed Assets:** | | |\n| Equipment | 38,000 | |\n| Less: Accumulated Depreciation | 500 | 37,500 |\n| **Total Assets** | | **64,770** |\n| **Liabilities & Owner's Equity** | | |\n| **Current Liabilities:** | | |\n| Notes Payable | 14,000 | |\n| Accounts Payable | 14,350 | 28,350 |\n| **Owner's Equity (Ending Capital)** | | 36,420 |\n| **Total Liabilities & Owner's Equity** | | **64,770** |"
     },
     {
       "id": "hum-2021-q1a",
@@ -1326,7 +1326,7 @@
       "repeat_group": "rg-acc-cycle",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Accounting Cycle & Its 6 Steps\n1. **Journal:** Chronological recording of transactions.\n2. **Ledger:** Classifying and summarizing into individual accounts.\n3. **Trial Balance:** Checking arithmetic accuracy ($\\text{Debits} = \\text{Credits}$).\n4. **Adjustments:** Recording accrued, prepaid, and depreciation adjustments.\n5. **Financial Statements:** Preparing Income Statement, Owner's Equity Statement, and Balance Sheet.\n6. **Analysis & Interpretation:** Reviewing performance and financial position for decisions."
     },
     {
       "id": "hum-2021-q5b",
@@ -1345,7 +1345,7 @@
       "repeat_group": "rg-trans-char",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Characteristics of a Transaction (6 Points)\n1. **Monetary Measurement:** Measurable in money terms.\n2. **Economic Impact:** Changes Assets, Liabilities, or Equity.\n3. **Dual Aspect:** Every transaction has equal Debit and Credit effects.\n4. **Documentation:** Backed by source documents (invoice, receipt, voucher).\n5. **Legal Validity:** Must be lawful.\n6. **Immediate or Future Effect:** Cash or credit impact."
     },
     {
       "id": "hum-2021-q5c",
@@ -1364,7 +1364,7 @@
       "repeat_group": "rg-debit-credit",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Rules for Determining Debit and Credit\n- **Assets & Expenses:** Increase $\\to$ **Debit**; Decrease $\\to$ **Credit**.\n- **Liabilities, Income & Capital:** Increase $\\to$ **Credit**; Decrease $\\to$ **Debit**."
     },
     {
       "id": "hum-2021-q5d",
@@ -1383,7 +1383,7 @@
       "repeat_group": "rg-acc-users",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Users of Accounting Information (12 Users)\n1. **Internal Users:** Owner, Management Authority.\n2. **External Users:** Government, Potential Investors, Tax Authority, Price Fixation Authority, Trade Unions, Economic Planners, Researchers, Accounts Receivable (Debtors), Accounts Payable (Creditors/Lenders), General Public."
     },
     {
       "id": "hum-2021-q6",
@@ -1403,7 +1403,7 @@
       "repeat_group": "rg-journal-tabular",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### a) ABC Travel Agency (Mr. Mamun) — Journal\n\n| Date | Account Titles and Explanation | Debit (Tk) | Credit (Tk) |\n| --- | --- | --- | --- |\n| 2021 Jan 1 | Cash Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Mamun's Capital Account<br>*(Owner invested cash in the agency)* | 2,00,000 | 2,00,000 |\n| Jan 2 | Rent Expense Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Paid January office rent in cash)* | 5,000 | 5,000 |\n| Jan 3 | Office Equipment Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Purchased office equipment for cash)* | 25,000 | 25,000 |\n| Jan 4 | Advertising Expense Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Accounts Payable Account<br>*(Incurred advertising expense on account)* | 3,000 | 3,000 |\n| Jan 5 | Supplies Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Paid cash for office supplies)* | 6,000 | 6,000 |\n| Jan 6 | Cash Account<br>Accounts Receivable Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Service Revenue Account<br>*(Earned service revenue: Tk 40,000 cash, Tk 60,000 on account)* | 40,000<br>60,000 | 1,00,000 |\n| Jan 8 | Accounts Payable Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Paid amount due for Jan 4 advertising)* | 3,000 | 3,000 |\n| Jan 9 | Drawings Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Owner withdrew cash for personal use)* | 4,000 | 4,000 |\n| Jan 10 | Salaries Expense Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Cash Account<br>*(Paid employee salaries in cash)* | 15,000 | 15,000 |\n| Jan 12 | Cash Account<br>&nbsp;&nbsp;&nbsp;&nbsp;Accounts Receivable Account<br>*(Received cash from customers billed on Jan 6)* | 60,000 | 60,000 |\n\n### b) Tabular Analysis ($A = L + E$)\n\n| Date | Cash | Accounts Receivable | Supplies | Office Equipment | = | Accounts Payable | Mamun's Capital | Remarks |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Jan 1 | 2,00,000 | — | — | — | = | — | 2,00,000 | Initial Capital |\n| Jan 2 | (-)5,000 | — | — | — | = | — | (-)5,000 | Rent Expense |\n| Jan 3 | (-)25,000 | — | — | (+)25,000 | = | — | — | |\n| Jan 4 | — | — | — | — | = | (+)3,000 | (-)3,000 | Advertising Exp. |\n| Jan 5 | (-)6,000 | — | (+)6,000 | — | = | — | — | |\n| Jan 6 | (+)40,000 | (+)60,000 | — | — | = | — | (+)1,00,000 | Service Revenue |\n| Jan 8 | (-)3,000 | — | — | — | = | (-)3,000 | — | |\n| Jan 9 | (-)4,000 | — | — | — | = | — | (-)4,000 | Drawings |\n| Jan 10 | (-)15,000 | — | — | — | = | — | (-)15,000 | Salaries Expense |\n| Jan 12 | (+)60,000 | (-)60,000 | — | — | = | — | — | |\n| **Balance** | **2,42,000** | **0** | **6,000** | **25,000** | = | **0** | **2,73,000** | **Total = 2,73,000** |"
     },
     {
       "id": "hum-2021-q7a",
@@ -1422,7 +1422,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Trial Balance vs. Balance Sheet\n| Basis | Trial Balance | Balance Sheet |\n| --- | --- | --- |\n| **Purpose** | Checks **arithmetic accuracy** of ledger postings ($\\text{Debit} = \\text{Credit}$). | Shows the **financial position** ($A = L + E$) on a specific date. |\n| **Accounts Included** | **All** accounts (Assets, Liabilities, Equity, Income, Expenses). | Only **Real & Personal** accounts (Assets, Liabilities, Equity). |\n| **Adjustments** | Prepared *before* (or after) adjustments. | Prepared *after* all adjustments and Net Profit calculation. |"
     },
     {
       "id": "hum-2021-q7b",
@@ -1441,7 +1441,7 @@
       "repeat_group": "rg-tb-errors",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Errors Not Detected by a Trial Balance\n1. **Errors of Omission:** Transaction completely omitted from books.\n2. **Compensating Errors:** Two equal and opposite errors cancel out.\n3. **Wrong Account Errors (Commission):** Posted to the wrong account on the correct side.\n4. **Errors of Principle:** Violating accounting rules (e.g., asset purchase debited to expense).\n5. **Errors of Original Entry:** Wrong amount recorded on both Debit and Credit sides."
     },
     {
       "id": "hum-2021-q7c",
@@ -1460,7 +1460,7 @@
       "repeat_group": "rg-tb-prep",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### STAR Service — Trial Balance as on 31st December 2020\n*(Exact match to Shadik's Service on p. 27 of Rabiul Sir's Notes — no suspense account needed!)*\n\n| Account Titles | Debit (Tk) | Credit (Tk) |\n| --- | --- | --- |\n| Cash | 6,000 | |\n| Prepaid Insurance | 6,600 | |\n| Office Equipment | 2,800 | |\n| Machine | 1,36,000 | |\n| Depreciation Expense | 2,100 | |\n| Accounts Receivable | 1,200 | |\n| Accumulated Depreciation — Machine | | 2,000 |\n| Accumulated Depreciation — Office Equipment | | 100 |\n| Fees Earned | | 23,600 |\n| Notes Payable | | 60,000 |\n| Unearned Fees | | 10,500 |\n| Salaries Expense | 11,500 | |\n| Capital | | 72,000 |\n| Advertising Expense | 800 | |\n| Gas and Oil Expense | 2,100 | |\n| Interest Expense | 700 | |\n| Salaries Payable | | 1,500 |\n| Insurance Expense | 600 | |\n| Interest Payable | | 700 |\n| **Total** | **1,70,400** | **1,70,400** |"
     },
     {
       "id": "hum-2021-q8",
@@ -1479,7 +1479,7 @@
       "repeat_group": "rg-fin-stmt",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### a) Vasan Construction — Statement of Comprehensive Income\n*For the year ended December 31, 2020*\n\n| Particulars | Taka | Taka |\n| --- | --- | --- |\n| **Income:** Construction Fees Earned | | 2,80,000 |\n| **Less: Operating Expenses:** | | |\n| Wages | 82,000 | |\n| Interest Expense | 3,000 | |\n| Rent Expense | 26,400 | |\n| Property Tax Expense | 10,000 | |\n| Repair Expense | 5,700 | |\n| Utilities Expense ($7,800 + 8,000$) | 15,800 | |\n| Supplies Expense (used) | 12,800 | |\n| Insurance Expense ($12,400 - 4,400$) | 8,000 | |\n| Depreciation on Equipment | 14,000 | |\n| Bad Debts / Doubtful Debts ($5\\% \\times 24,000$) | 1,200 | 1,78,900 |\n| **Net Profit / Income** | | **1,01,100** |\n\n### b) Statement of Owner's Equity\n*As on December 31, 2020*\n\n| Particulars | Taka |\n| --- | --- |\n| Vasan's Capital | 76,000 |\n| Add: Net Profit | 1,01,100 |\n| | 1,77,100 |\n| Less: Vasan's Drawings | 72,000 |\n| **Ending Capital** | **1,05,100** |\n\n### c) Statement of Financial Position\n*As on 31-12-2020*\n\n| Assets | Taka | Taka |\n| --- | --- | --- |\n| **Current Assets:** | | |\n| Cash | 12,000 | |\n| Accounts Receivable ($24,000$) Less: Allowance ($1,200$) | 22,800 | |\n| Supplies on Hand ($18,800 - 12,800$) | 6,000 | |\n| Prepaid Insurance | 4,400 | 45,200 |\n| **Fixed Assets:** | | |\n| Equipment | 1,62,000 | |\n| Less: Accumulated Depreciation ($40,500 + 14,000$) | 54,500 | 1,07,500 |\n| **Total Assets** | | **1,52,700** |\n| **Liabilities & Owner's Equity** | | |\n| **Current Liabilities:** | | |\n| Accounts Payable | 9,600 | |\n| Utilities Payable | 8,000 | 17,600 |\n| **Long-Term Liabilities:** Long-Term Notes Payable | | 30,000 |\n| **Owner's Equity (Ending Capital)** | | 1,05,100 |\n| **Total Liabilities & Owner's Equity** | | **1,52,700** |"
     },
     {
       "id": "hum-2020-q1a",
@@ -1632,7 +1632,7 @@
       "repeat_group": "rg-acc-def-func",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Accounting (Rabiul Sir's Notes)\n- **General Definition:** Accounting is the systematic process of **recording, classifying, summarizing, and interpreting** financial transactions of a business or organization.\n- **AICPA Definition:** *\"Accounting is the art of recording, classifying and summarizing in a significant manner and in terms of money, transactions and events which are, in part at least of a financial character and interpreting the results thereof.\"*\n- *(Father of Accounting: **Luca Pacioli**, 1494).*\n\n### 2. Functions of Accounting\n1. **Recording:** Systematically entering all monetary transactions in chronological order (Journal).\n2. **Classifying:** Grouping similar transactions under one account head (Ledger).\n3. **Summarizing:** Preparing Trial Balance, Statement of Comprehensive Income, and Statement of Financial Position.\n4. **Interpreting & Communicating:** Analyzing financial statements so owners, managers, and investors can make informed decisions.\n5. **Protecting Business Assets & Compliance:** Tracking assets, liabilities, and legal/tax obligations."
     },
     {
       "id": "hum-2020-q4b",
@@ -1651,7 +1651,7 @@
       "repeat_group": "rg-trans-char",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Transaction\n- In accounting, a **transaction** is an economic event that involves an exchange of value, has a **measurable monetary value**, and produces a **dual effect** (debit and credit) on the accounts of a business.\n\n### 2. Features / Characteristics of Transactions\n1. **Monetary Measurement:** Must be measurable in terms of money (e.g., purchasing supplies for Tk. 500).\n2. **Economic Impact:** Must change the financial position of the business (Assets, Liabilities, or Owner's Equity).\n3. **Dual Aspect:** Every transaction affects at least two accounts with equal debit and credit amounts.\n4. **Documentation:** Supported by a verifiable source document (invoice, bill, voucher, or receipt).\n5. **Legal Validity:** Must be lawful and valid.\n6. **Immediate or Future Cash Effect:** May settle immediately in cash or create a future obligation/claim (credit purchase or sale)."
     },
     {
       "id": "hum-2020-q4c",
@@ -1670,7 +1670,7 @@
       "repeat_group": "rg-acc-eq-def",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Accounting Equation\n- The **Accounting Equation** expresses the fundamental relationship between the resources of a business and the claims against those resources at any point in time:\n$$\\text{Assets} = \\text{Liabilities} + \\text{Owner's Equity}$$\n- Expanded form:\n$$\\text{Assets} = \\text{Liabilities} + (\\text{Capital} + \\text{Revenues} - \\text{Expenses} - \\text{Drawings})$$\n\n### 2. Elements of the Accounting Equation\n1. **Assets:** Economic resources owned or controlled by the business that provide future economic benefits (e.g., Cash, Accounts Receivable, Supplies, Equipment, Land).\n2. **Liabilities:** Existing debts or obligations of the business payable to outsiders/creditors (e.g., Accounts Payable, Notes Payable, Salaries Payable).\n3. **Owner's Equity (Capital):** The owner's residual claim on the assets of the business after deducting liabilities ($\\text{Owner's Equity} = \\text{Assets} - \\text{Liabilities}$). It increases with **Owner's Investment** and **Revenues**, and decreases with **Expenses** and **Drawings**."
     },
     {
       "id": "hum-2020-q5a",
@@ -1689,7 +1689,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Definition of Trial Balance\n- A **Trial Balance** is a statement/list of all ledger accounts and their debit or credit balances prepared at a specific date (usually the end of an accounting period).\n- Its primary purpose is to verify the **arithmetic accuracy** of ledger postings by checking that:\n$$\\text{Total Debit Balances} = \\text{Total Credit Balances}$$\n- It also serves as the direct foundation for preparing the **Financial Statements**."
     },
     {
       "id": "hum-2020-q5b",
@@ -1708,7 +1708,7 @@
       "repeat_group": "rg-tb-errors",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Errors That Cannot Be Detected by a Trial Balance (6 Limitations)\nEven when $\\text{Total Debits} = \\text{Total Credits}$, the following errors remain undetected by a Trial Balance:\n1. **Error of Omission:** A transaction is completely omitted from both the Journal and Ledger.\n2. **Error of Commission (Wrong Account of Same Side):** Recording the correct amount on the correct side (debit/credit) but in the wrong account (e.g., debiting *Rahim* instead of *Karim*).\n3. **Error of Principle:** Violating accounting principles, such as treating a capital expenditure as a revenue expense (e.g., debiting *Repairs Expense* instead of *Equipment*).\n4. **Error of Original Entry:** Entering an incorrect amount in the original journal entry and posting that same wrong amount to both debit and credit.\n5. **Compensating Errors:** Two or more errors of equal magnitude on opposite sides that cancel each other out.\n6. **Complete Reversal of Entries:** Debiting the account that should be credited and crediting the account that should be debited with the same amount."
     },
     {
       "id": "hum-2020-q5c",
@@ -1727,7 +1727,7 @@
       "repeat_group": "rg-tb-prep",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Himaloy Trading Company — Trial Balance as on December 31, 2019\n\n*(Note: Assets, Expenses, Losses, and Contra-Revenues carry **Debit** balances; Liabilities, Revenues, Gains, and Contra-Assets carry **Credit** balances.)*\n\n| Sl. | Account Titles | Ref. | Debit (Tk.) | Credit (Tk.) |\n| --- | --- | --- | --- | --- |\n| 1 | Cash at bank | | 43,400 | |\n| 2 | Sales return | | 2,800 | |\n| 3 | Sales | | | 48,500 |\n| 4 | Depreciation | | 700 | |\n| 5 | Allowance for bad debt | | | 31,000 |\n| 6 | Accumulated depreciation | | | 19,500 |\n| 7 | Advance paid salaries | | 31,100 | |\n| 8 | Interest received | | | 67,000 |\n| 9 | Rent Receivable | | 27,550 | |\n| 10 | Motor car | | 41,500 | |\n| 11 | Profit on sale of furniture | | | 11,250 |\n| 12 | Bills Payable | | | 20,250 |\n| 13 | Income tax expense | | 26,700 | |\n| 14 | Loss on fire | | 2,650 | |\n| 15 | Goodwill | | 21,100 | |\n| | **Total** | | **1,97,500** | **1,97,500** |"
     },
     {
       "id": "hum-2020-q6a",
@@ -1746,7 +1746,7 @@
       "repeat_group": "rg-fin-stmt",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "*(Note: Checking the given Trial Balance totals: Debit items sum to $14,400 + 7,620 + 1,250 + 4,400 + 38,000 + 1,600 + 2,200 + 2,000 + 2,200 + 300 = \\text{Tk. } 73,970$ and Credit items sum to $14,000 + 28,000 + 17,620 + 14,350 = \\text{Tk. } 73,970$. The printed total of 73,950 is a minor printing typo; calculations below use the exact account balances.)*\n\n### Adjustment Calculations\n- **Supplies Expense:** $1,250 - 650 = \\text{Tk. } 600$ (Ending Supplies = $\\text{Tk. } 650$)\n- **Depreciation Expense:** $\\text{Tk. } 500$ (for 6 months)\n- **Insurance Expense:** $250 \\times 6 = \\text{Tk. } 1,500$ (Ending Prepaid Insurance = $4,400 - 1,500 = \\text{Tk. } 2,900$)\n- **Accrued / Unbilled Service Revenue:** $+\\text{Tk. } 950$ (Total Revenue = $17,620 + 950 = \\text{Tk. } 18,570$; Ending Accounts Receivable = $7,620 + 950 = \\text{Tk. } 8,570$)\n\n---\n\n### (i) M. Rahman and Co. — Statement of Comprehensive Income\n**For the 6 months ended June 30, 2019**\n\n| Particulars | Tk. | Tk. |\n| --- | --- | --- |\n| **Revenues:** | | |\n| Service Revenue | 17,620 | |\n| Add: Unbilled Service Revenue | 950 | **18,570** |\n| **Less: Operating Expenses:** | | |\n| Salaries Expense | 2,200 | |\n| Travel Expense | 2,000 | |\n| Rent Expense | 2,200 | |\n| Miscellaneous Expense | 300 | |\n| Supplies Expense ($1,250 - 650$) | 600 | |\n| Depreciation Expense | 500 | |\n| Insurance Expense ($250 \\times 6$) | 1,500 | **(9,300)** |\n| **Net Income** | | **9,270** |\n\n---\n\n### (ii) M. Rahman and Co. — Statement of Owner's Equity\n**For the 6 months ended June 30, 2019**\n\n| Particulars | Tk. |\n| --- | --- |\n| Capital (Opening) | 28,000 |\n| Add: Net Income | 9,270 |\n| | 37,270 |\n| Less: Drawing | (1,600) |\n| **Ending Capital (June 30, 2019)** | **35,670** |\n\n---\n\n### (iii) M. Rahman and Co. — Statement of Financial Position\n**As on June 30, 2019**\n\n| Assets | Tk. | Tk. |\n| --- | --- | --- |\n| **Current Assets:** | | |\n| Cash | 14,400 | |\n| Accounts Receivable ($7,620 + 950$) | 8,570 | |\n| Supplies | 650 | |\n| Prepaid Insurance ($4,400 - 1,500$) | 2,900 | 26,520 |\n| **Fixed Assets:** | | |\n| Equipment | 38,000 | |\n| Less: Accumulated Depreciation | (500) | 37,500 |\n| **Total Assets** | | **64,020** |\n\n| Liabilities & Owner's Equity | Tk. | Tk. |\n| --- | --- | --- |\n| **Current Liabilities:** | | |\n| Accounts Payable | 14,350 | |\n| Notes Payable | 14,000 | 28,350 |\n| **Owner's Equity:** | | |\n| M. Rahman, Capital (Ending) | | 35,670 |\n| **Total Liabilities & Owner's Equity** | | **64,020** |"
     },
     {
       "id": "hum-2019-q1a",
@@ -1993,7 +1993,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Generally Accepted Accounting Principles (GAAP) & Concepts (Rabiul Sir's Notes)\n1. **Business Entity Concept:** Business and owner are treated as separate entities; personal transactions are kept separate from business records.\n2. **Money Measurement Concept:** Only transactions measurable in monetary terms are recorded.\n3. **Going Concern Concept:** Assumes the business will continue operating indefinitely unless there is evidence of liquidation.\n4. **Cost Principle (Historical Cost):** Assets are recorded at their original purchase price rather than market value.\n5. **Accounting Period Concept:** The indefinite life of a business is divided into equal time periods (month, quarter, year) to measure performance.\n6. **Dual Aspect Concept:** Every transaction has two equal sides ($\\text{Debit} = \\text{Credit}$), maintaining $\\text{Assets} = \\text{Liabilities} + \\text{Equity}$.\n7. **Revenue Recognition Principle:** Revenue is recognized when earned (service performed or goods delivered), regardless of when cash is received.\n8. **Matching Principle:** Expenses incurred to generate revenue must be matched against that revenue in the same accounting period.\n9. **Accrual Concept:** Revenues and expenses are recorded when earned or incurred, not necessarily when cash changes hands.\n10. **Full Disclosure Principle:** All material and relevant financial facts must be disclosed in financial statements or footnotes.\n11. **Consistency Principle:** The same accounting methods should be applied from period to period for comparability.\n12. **Conservatism (Prudence) Concept:** Anticipate no profits, but provide for all possible losses (do not overstate assets/income).\n13. **Materiality Concept:** Significant items that could influence decisions must be recorded strictly; trivial items may be treated practically."
     },
     {
       "id": "hum-2019-q5b",
@@ -2012,7 +2012,7 @@
       "repeat_group": "rg-acc-cycle",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Accounting Cycle\n- The **Accounting Cycle** is the complete, sequential process of identifying, recording, classifying, summarizing, and interpreting financial transactions during an accounting period, repeating in each new period.\n\n### 2. Steps of the Accounting Cycle (6 Steps)\n1. **Journal (Book of Original Entry):** Recording transactions chronologically with debit and credit accounts.\n2. **Ledger:** Posting journal entries to individual accounts to classify and determine balances.\n3. **Trial Balance:** Listing all ledger balances to verify $\\text{Total Debits} = \\text{Total Credits}$.\n4. **Adjustments:** Recording end-of-period adjusting entries (accruals, prepaids, depreciation, unearned revenue).\n5. **Financial Statements:** Preparing the Statement of Comprehensive Income, Statement of Owner's Equity, and Statement of Financial Position.\n6. **Analysis & Interpretation (and Closing):** Evaluating financial performance/position and closing temporary accounts for the next cycle."
     },
     {
       "id": "hum-2019-q5c",
@@ -2031,7 +2031,7 @@
       "repeat_group": "rg-trans-char",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Transaction\n- A **transaction** is an economic event between two parties involving an exchange of value that can be measured in money and changes the financial position of a business.\n\n### 2. Characteristics of a Transaction\n1. **Monetary Value:** Measurable in terms of money.\n2. **Change in Financial Position:** Alters Assets, Liabilities, or Owner's Equity.\n3. **Dual Aspect:** Affects at least two accounts equally ($\\text{Debit} = \\text{Credit}$).\n4. **Documentary Evidence:** Supported by an invoice, receipt, or voucher.\n5. **Legality:** Must be legally valid.\n6. **Historical/Quantifiable Event:** Must have already occurred and be verifiable."
     },
     {
       "id": "hum-2019-q5d",
@@ -2050,7 +2050,7 @@
       "repeat_group": "rg-debit-credit",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Rules of Debit and Credit (5 Account Categories)\nIn double-entry accounting, accounts are divided into **5 categories** with the following normal balances and rules:\n\n| Account Category | Increase (+) | Decrease (-) | Normal Balance |\n| --- | --- | --- | --- |\n| **1. Assets** (e.g., Cash, Equipment) | **Debit** | Credit | Debit |\n| **2. Expenses** (e.g., Rent, Salaries) | **Debit** | Credit | Debit |\n| **3. Drawings** (Owner's Withdrawal) | **Debit** | Credit | Debit |\n| **4. Liabilities** (e.g., Accounts Payable) | Credit | **Debit** | Credit |\n| **5. Owner's Equity / Capital & Revenues** | Credit | **Debit** | Credit |\n\n*(Memory Tip: **ADE** — Assets, Drawings, Expenses increase on **Debit**; **LCR** — Liabilities, Capital, Revenues increase on **Credit**.)*"
     },
     {
       "id": "hum-2019-q6",
@@ -2070,7 +2070,7 @@
       "repeat_group": "rg-journal-tabular",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### (i) DigiCom Technology — Tabular Summary of Transactions (September 2018)\n\n| Date | Cash | + | Accounts Receivable | + | Supplies | + | Equipment | = | Accounts Payable | + | Runa, Capital | Remarks |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Sep 1 | +1,50,000 | | — | | — | | — | | — | | +1,50,000 | Investment |\n| Sep 2 | -70,000 | | — | | — | | +70,000 | | — | | — | |\n| Sep 3 | — | | — | | +16,000 | | — | | +16,000 | | — | |\n| Sep 4 | +16,000 | | — | | — | | — | | — | | +16,000 | Service Revenue |\n| Sep 5 | — | | — | | — | | — | | +2,500 | | -2,500 | Advertising Expense |\n| Sep 6 | +15,000 | | +20,000 | | — | | — | | — | | +35,000 | Service Revenue |\n| Sep 7 | -17,000 | | — | | — | | — | | — | | -6,000 | Rent Expense |\n| | | | | | | | | | | | -9,000 | Salaries Expense |\n| | | | | | | | | | | | -2,000 | Utilities Expense |\n| Sep 8 | -2,500 | | — | | — | | — | | -2,500 | | — | |\n| Sep 9 | +16,000 | | -16,000 | | — | | — | | — | | — | |\n| Sep 10 | -13,000 | | — | | — | | — | | — | | -13,000 | Drawings |\n| **Bal.** | **94,500** | | **4,000** | | **16,000** | | **70,000** | | **16,000** | | **1,68,500** | |\n\n- **Verification:** $\\text{Total Assets} = 94,500 + 4,000 + 16,000 + 70,000 = \\mathbf{1,84,500}$; $\\text{Liabilities + Capital} = 16,000 + 1,68,500 = \\mathbf{1,84,500}$.\n\n---\n\n### (ii) DigiCom Technology — General Journal\n\n| Date | Account Titles and Explanation | Post Ref. | Debit (Tk.) | Credit (Tk.) |\n| --- | --- | --- | --- | --- |\n| 2018 Sep 1 | Cash | | 1,50,000 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Runa, Capital | | | 1,50,000 |\n| | *(Owner invested cash in the business)* | | | |\n| Sep 2 | Computer Equipment | | 70,000 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Cash | | | 70,000 |\n| | *(Purchased computer equipment for cash)* | | | |\n| Sep 3 | Supplies | | 16,000 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Accounts Payable | | | 16,000 |\n| | *(Purchased supplies from Asad Supply Co. on account)* | | | |\n| Sep 4 | Cash | | 16,000 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Service Revenue | | | 16,000 |\n| | *(Received cash for programming services)* | | | |\n| Sep 5 | Advertising Expense | | 2,500 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Accounts Payable | | | 2,500 |\n| | *(Incurred advertising expense on account)* | | | |\n| Sep 6 | Cash | | 15,000 | |\n| | Accounts Receivable | | 20,000 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Service Revenue | | | 35,000 |\n| | *(Provided services for cash and on account)* | | | |\n| Sep 7 | Rent Expense | | 6,000 | |\n| | Salaries Expense | | 9,000 | |\n| | Utilities Expense | | 2,000 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Cash | | | 17,000 |\n| | *(Paid store rent, salaries, and utilities in cash)* | | | |\n| Sep 8 | Accounts Payable | | 2,500 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Cash | | | 2,500 |\n| | *(Paid Daily News advertising bill)* | | | |\n| Sep 9 | Cash | | 16,000 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Accounts Receivable | | | 16,000 |\n| | *(Collected cash from customers on account)* | | | |\n| Sep 10 | Runa, Drawings | | 13,000 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Cash | | | 13,000 |\n| | *(Owner withdrew cash for personal use)* | | | |\n| | **Total** | | **3,39,000** | **3,39,000** |"
     },
     {
       "id": "hum-2019-q7",
@@ -2089,7 +2089,7 @@
       "repeat_group": "rg-ledger-prep",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### IT Center (Tanni) — General Ledger (3-Column Running Balance Format)\n\n**Cash Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2019 Jun 1 | Capital | | 70,000 | | 70,000 | |\n| Jun 2 | Rent Expense | | | 9,000 | 61,000 | |\n| Jun 4 | Supplies | | | 17,000 | 44,000 | |\n| Jun 5 | Service Revenue | | 8,000 | | 52,000 | |\n| Jun 7 | Utility Expense | | | 2,500 | 49,500 | |\n| Jun 10 | Drawings | | | 4,000 | 45,500 | |\n\n**Tanni, Capital Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2019 Jun 1 | Cash | | | 70,000 | | 70,000 |\n\n**Rent Expense Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2019 Jun 2 | Cash | | 9,000 | | 9,000 | |\n\n**Store Equipment Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2019 Jun 3 | Accounts Payable | | 36,000 | | 36,000 | |\n\n**Accounts Payable Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2019 Jun 3 | Store Equipment | | | 36,000 | | 36,000 |\n\n**Supplies Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2019 Jun 4 | Cash | | 17,000 | | 17,000 | |\n\n**Service Revenue Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2019 Jun 5 | Cash | | | 8,000 | | 8,000 |\n| Jun 6 | Accounts Receivable | | | 7,000 | | 15,000 |\n\n**Accounts Receivable Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2019 Jun 6 | Service Revenue | | 7,000 | | 7,000 | |\n\n**Utility Expense Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2019 Jun 7 | Cash | | 2,500 | | 2,500 | |\n\n**Tanni, Drawings Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2019 Jun 10 | Cash | | 4,000 | | 4,000 | |"
     },
     {
       "id": "hum-2019-q8",
@@ -2108,7 +2108,7 @@
       "repeat_group": "rg-fin-stmt",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "*(Note: In the given Trial Balance, the actual sum of the debit column is $\\text{Tk. } 3,26,300$, matching the credit column of $\\text{Tk. } 3,26,300$ where Sales = $\\text{Tk. } 3,00,000$; the printed debit total 3,23,420 is a question-paper typo.)*\n\n### Adjustment Calculations\n- **Bad Debt Expense:** $\\text{Tk. } 1,000$ (Ending Allowance for Doubtful Accounts = $400 + 1,000 = \\text{Tk. } 1,400$; Net Accounts Receivable = $5,000 - 1,400 = \\text{Tk. } 3,600$)\n- **Insurance Expense:** $5,520 - 368 = \\text{Tk. } 5,152$ (Ending Prepaid Insurance = $\\text{Tk. } 368$)\n- **Depreciation Expense (Equipment):** $10\\% \\times 12,000 = \\text{Tk. } 1,200$ (Ending Accumulated Depreciation = $4,500 + 1,200 = \\text{Tk. } 5,700$; Net Equipment = $12,000 - 5,700 = \\text{Tk. } 6,300$)\n- **Closing Inventory:** $\\text{Tk. } 26,400$\n\n---\n\n### (i) Mr. Amin — Statement of Comprehensive Income\n**For the year ended December 31, 2017**\n\n| Particulars | Tk. | Tk. |\n| --- | --- | --- |\n| **Sales** | 3,00,000 | |\n| Less: Sales Return | (1,000) | **2,99,000** |\n| **Less: Cost of Goods Sold (COGS):** | | |\n| Opening Inventory (1-1-17) | 31,400 | |\n| Add: Purchases | 1,99,200 | |\n| Less: Purchase Return | (1,400) | |\n| Cost of Goods Available for Sale | 2,29,200 | |\n| Less: Closing Inventory | (26,400) | **(2,02,800)** |\n| **Gross Profit** | | **96,200** |\n| **Less: Operating Expenses:** | | |\n| Advertising Expense | 1,000 | |\n| Rent Expense | 3,200 | |\n| Salaries Expense | 23,200 | |\n| Bad Debt Expense | 1,000 | |\n| Insurance Expense ($5,520 - 368$) | 5,152 | |\n| Depreciation Expense ($12,000 \\times 10\\%$) | 1,200 | **(34,752)** |\n| **Net Income** | | **61,448** |\n\n---\n\n### (ii) Mr. Amin — Statement of Owner's Equity\n**For the year ended December 31, 2017**\n\n| Particulars | Tk. |\n| --- | --- |\n| Amin's Capital (Opening) | 12,000 |\n| Add: Net Income | 61,448 |\n| | 73,448 |\n| Less: Drawing, Amin | (20,000) |\n| **Ending Capital (December 31, 2017)** | **53,448** |\n\n---\n\n### (iii) Mr. Amin — Statement of Financial Position\n**As on December 31, 2017**\n\n| Assets | Tk. | Tk. |\n| --- | --- | --- |\n| **Current Assets:** | | |\n| Cash | 24,780 | |\n| Accounts Receivable | 5,000 | |\n| Less: Allowance for Doubtful Accounts ($400 + 1,000$) | (1,400) | 3,600 |\n| Closing Inventory | 26,400 | |\n| Prepaid Insurance | 368 | 55,148 |\n| **Fixed Assets:** | | |\n| Office Equipment | 12,000 | |\n| Less: Accumulated Depreciation ($4,500 + 1,200$) | (5,700) | 6,300 |\n| **Total Assets** | | **61,448** |\n\n| Liabilities & Owner's Equity | Tk. |\n| --- | --- |\n| **Current Liabilities:** | |\n| Accounts Payable | 8,000 |\n| **Owner's Equity:** | |\n| Amin's Capital (Ending) | 53,448 |\n| **Total Liabilities & Owner's Equity** | **61,448** |"
     },
     {
       "id": "hum-2018-q1a",
@@ -2282,7 +2282,7 @@
       "repeat_group": "rg-acc-def-func",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Accounting\n- **General Definition:** Accounting is the process of **recording, classifying, summarizing, and interpreting** financial transactions of an organization in monetary terms.\n- **AICPA Definition:** *\"Accounting is the art of recording, classifying and summarizing in a significant manner and in terms of money, transactions and events which are, in part at least of a financial character and interpreting the results thereof.\"*\n\n### 2. Importance of Accounting\n1. **Complete Financial Record:** Maintains systematic, permanent records beyond human memory.\n2. **Profit/Loss Determination:** Shows net profit or loss for a period via the Statement of Comprehensive Income.\n3. **Financial Position:** Reveals Assets, Liabilities, and Equity via the Statement of Financial Position.\n4. **Decision-Making:** Assists management, investors, and creditors in planning, budgeting, and resource allocation.\n5. **Fraud Prevention & Legal/Tax Compliance:** Provides an audit trail and supports tax assessment and statutory reporting."
     },
     {
       "id": "hum-2018-q5b",
@@ -2301,7 +2301,7 @@
       "repeat_group": "rg-acc-users",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Users of Accounting Information (12 Users — Rabiul Sir's Notes)\n\n#### A. Internal Users (Inside the Organization)\n1. **Managers:** To plan, control, and evaluate business operations.\n2. **Owners / Partners:** To check profitability and return on investment.\n3. **Employees & Labor Unions:** To assess job security, salary growth, and bonus capacity.\n4. **Internal Auditors:** To verify accuracy and compliance of internal records.\n5. **Marketing & Sales Teams:** To set pricing, budgets, and sales targets.\n\n#### B. External Users (Outside the Organization)\n6. **Investors / Shareholders:** To decide whether to buy, hold, or sell shares.\n7. **Creditors / Banks / Lenders:** To evaluate liquidity and ability to repay loans.\n8. **Suppliers:** To decide whether to extend trade credit.\n9. **Customers:** To judge long-term reliability and warranty support.\n10. **Government & Tax Authorities:** To assess income tax, VAT, and regulatory compliance.\n11. **External Auditors:** To give an independent opinion on financial statements.\n12. **Researchers & General Public:** For economic analysis and corporate social responsibility review."
     },
     {
       "id": "hum-2018-q5c",
@@ -2320,7 +2320,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Distinction Between Book-keeping and Accounting\n\n| Basis | Book-keeping | Accounting |\n| --- | --- | --- |\n| **1. Meaning** | Mechanical recording of financial transactions in books of account. | Broader process of recording, classifying, summarizing, analyzing, and interpreting financial data. |\n| **2. Scope** | Limited to identifying, measuring, and recording in Journal and Ledger. | Includes book-keeping plus Trial Balance, Adjustments, Financial Statements, and Interpretation. |\n| **3. Objective** | Maintain systematic day-to-day records. | Ascertain profit/loss, financial position, and communicate results to users. |\n| **4. Stage** | Primary / initial stage. | Secondary / analytical stage (begins where book-keeping ends). |\n| **5. Skill Level** | Clerical/routine work; basic knowledge sufficient. | Analytical/professional judgment required (accounting principles and standards). |\n| **6. Decision-Making** | Does not directly aid management decisions. | Directly supports management and external decision-making. |"
     },
     {
       "id": "hum-2018-q5d",
@@ -2339,7 +2339,7 @@
       "repeat_group": "rg-acc-cycle",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Steps of the Accounting Cycle (6 Steps)\n1. **Journal:** Transactions are first recorded chronologically in the book of original entry with debits and credits.\n2. **Ledger:** Journal entries are posted to individual accounts to classify and compute balances.\n3. **Trial Balance:** All ledger balances are listed to verify $\\text{Total Debits} = \\text{Total Credits}$.\n4. **Adjustments:** End-of-period entries are recorded for accruals, prepaids, unearned revenue, and depreciation.\n5. **Financial Statements:** Preparing Statement of Comprehensive Income, Statement of Owner's Equity, and Statement of Financial Position.\n6. **Analysis & Interpretation:** Evaluating financial ratios and results to support business decisions."
     },
     {
       "id": "hum-2018-q6a",
@@ -2358,7 +2358,7 @@
       "repeat_group": "rg-tb-errors",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Trial Balance\n- A **Trial Balance** is a statement listing all ledger account balances at a specific date to verify arithmetic accuracy ($\\text{Total Debits} = \\text{Total Credits}$) and prepare Financial Statements.\n\n### 2. Errors That Cannot Be Detected by a Trial Balance\n1. **Error of Omission:** Completely omitting a transaction from the Journal/Ledger.\n2. **Error of Commission (Wrong Account, Same Side):** Debiting or crediting the wrong account with the correct amount on the correct side.\n3. **Error of Principle:** Violating accounting rules (e.g., treating an asset purchase as an expense).\n4. **Error of Original Entry:** Posting the same wrong amount to both debit and credit.\n5. **Compensating Errors:** Two or more errors of equal value on opposite sides canceling each other.\n6. **Complete Reversal of Entries:** Debiting the account that should be credited and vice versa."
     },
     {
       "id": "hum-2018-q6b",
@@ -2377,7 +2377,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Main Purposes of Preparing a Trial Balance\n1. **Check Arithmetic Accuracy:** Verifies that total debits equal total credits across all ledger postings.\n2. **Summarize Ledger Accounts:** Brings all individual ledger balances together onto a single sheet for quick review.\n3. **Basis for Financial Statements:** Provides the ready-to-use balances needed to prepare the Income Statement and Balance Sheet.\n4. **Aid in Error Detection:** Helps identify one-sided posting errors, wrong totals, or omissions of one side of an entry.\n5. **Facilitate Adjustments:** Acts as the starting point for making period-end adjustments."
     },
     {
       "id": "hum-2018-q6c",
@@ -2396,7 +2396,7 @@
       "repeat_group": "rg-tb-prep",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Neha Company — Trial Balance as on December 31, 2017\n\n| Sl. | Account Titles | Ref. | Debit (Tk.) | Credit (Tk.) |\n| --- | --- | --- | --- | --- |\n| 1 | Cash at bank | | 43,400 | |\n| 2 | Sales return | | 2,800 | |\n| 3 | Sales | | | 48,500 |\n| 4 | Depreciation | | 700 | |\n| 5 | Allowance for bad debit | | | 31,000 |\n| 6 | Accumulated depreciation | | | 19,500 |\n| 7 | Advance paid salaries | | 31,100 | |\n| 8 | Interest received | | | 67,000 |\n| 9 | Rent Receivable | | 27,550 | |\n| 10 | Motor car | | 41,500 | |\n| 11 | Profit on sale of furniture | | | 11,250 |\n| 12 | Bills Payable | | | 20,250 |\n| 13 | Income tax expense | | 26,700 | |\n| 14 | Loss on fire | | 2,650 | |\n| 15 | Goodwill | | 21,100 | |\n| | **Total** | | **1,97,500** | **1,97,500** |"
     },
     {
       "id": "hum-2018-q7a",
@@ -2415,7 +2415,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Conceptual Framework of Accounting\n- The **Conceptual Framework** is a coherent system of interrelated objectives, fundamental concepts, principles, and qualitative characteristics that guides the development and application of consistent accounting standards (GAAP/IFRS).\n\n### 2. Required Qualities of Accounting Information\n#### A. Fundamental Qualitative Characteristics\n1. **Relevance:** Information must be capable of making a difference in users' decisions (possessing **predictive value**, **confirmatory value**, and **materiality**).\n2. **Faithful Representation:** Information must faithfully depict economic reality by being **complete**, **neutral** (unbiased), and **free from error**.\n\n#### B. Enhancing Qualitative Characteristics\n3. **Comparability:** Enables users to compare financial statements across periods (consistency) and across different companies.\n4. **Verifiability:** Different knowledgeable observers can reach consensus that the reported figures are accurate.\n5. **Timeliness:** Information is available to decision-makers in time to influence their decisions.\n6. **Understandability:** Information is classified, characterized, and presented clearly and concisely."
     },
     {
       "id": "hum-2018-q7b",
@@ -2434,7 +2434,7 @@
       "repeat_group": "rg-double-entry",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Double Entry System of Accounting\n- **Definition:** Introduced by **Luca Pacioli (1494)**, the Double Entry System states that **every financial transaction has two equal and opposite aspects**—a **Debit** (receiving benefit) and a **Credit** (giving benefit)—such that $\\text{Total Debits} = \\text{Total Credits}$ at all times.\n\n### Key Features (6 Points)\n1. **Dual Aspect:** Every transaction affects at least two accounts equally.\n2. **Receiver is Debited, Giver is Credited:** Every debit has a corresponding equal credit.\n3. **Maintains Accounting Equation:** Always keeps $\\text{Assets} = \\text{Liabilities} + \\text{Owner's Equity}$ in balance.\n4. **Scientific & Complete Record:** Records personal, real, and nominal accounts systematically.\n5. **Arithmetic Verification:** Enables preparation of a Trial Balance to test accuracy.\n6. **Profit & Position Measurement:** Allows accurate preparation of Income Statement and Balance Sheet."
     },
     {
       "id": "hum-2018-q7c",
@@ -2453,7 +2453,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Cost\n- **Cost** is the monetary value of resources (materials, labor, and overhead) sacrificed or spent to acquire goods/services or to produce a product.\n\n### 2. Classification of Cost in Relation to the Product\n1. **Product Costs (Manufacturing Costs):** Costs directly tied to producing goods; inventoried until sold (then expensed as COGS):\n   - **Direct Materials:** Raw materials that become an integral part of the finished product (e.g., wood in furniture).\n   - **Direct Labor:** Wages of workers who directly convert materials into finished goods.\n   - **Manufacturing Overhead:** Indirect production costs (factory rent, indirect materials, indirect labor, machinery depreciation).\n2. **Period Costs (Non-Manufacturing Costs):** Costs not tied to production and expensed immediately in the period incurred:\n   - **Selling Expenses:** Advertising, sales commissions, delivery expenses.\n   - **Administrative Expenses:** Office salaries, executive pay, office rent."
     },
     {
       "id": "hum-2018-q8",
@@ -2472,7 +2472,7 @@
       "repeat_group": "rg-fin-stmt",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Adjustment Calculations\n- **Closing Inventory:** $\\text{Tk. } 10,000$\n- **Depreciation on Furniture ($10\\%$):** $10,000 \\times 10\\% = \\text{Tk. } 1,000$ (Ending Accum. Dep. = $4,000 + 1,000 = \\text{Tk. } 5,000$; Net Furniture = $10,000 - 5,000 = \\text{Tk. } 5,000$)\n- **Depreciation on Buildings ($5\\%$):** $1,40,000 \\times 5\\% = \\text{Tk. } 7,000$ (Ending Accum. Dep. = $30,000 + 7,000 = \\text{Tk. } 37,000$; Net Buildings = $1,40,000 - 37,000 = \\text{Tk. } 1,03,000$)\n- **Allowance for Doubtful Accounts:** Increased from $16,000$ to $19,000$ $\\Rightarrow$ Additional Bad Debt = $\\text{Tk. } 3,000$; Total Bad Debts Expense = $6,000 + 3,000 = \\text{Tk. } 9,000$; Net AR = $29,000 - 19,000 = \\text{Tk. } 10,000$\n- **Accrued Salaries:** $+\\text{Tk. } 2,000$ (Total Salaries = $20,000 + 2,000 = \\text{Tk. } 22,000$)\n- **Accrued Interest on Bonds:** $+\\text{Tk. } 1,000$ (Total Interest Expense = $4,000 + 1,000 = \\text{Tk. } 5,000$)\n- **Accrued Selling Expense:** $+\\text{Tk. } 1,500$\n- **Income Tax ($50\\%$ of EBT):** $50\\% \\times 63,500 = \\text{Tk. } 31,750$\n\n---\n\n### (a) Sanju Ltd. — Statement of Comprehensive Income\n**For the year ended June 30, 2004**\n\n| Particulars | Tk. | Tk. |\n| --- | --- | --- |\n| **Sales** | | **2,00,000** |\n| **Less: Cost of Goods Sold:** | | |\n| Opening Inventories | 6,000 | |\n| Add: Purchases | 81,000 | |\n| Add: Freight In | 7,000 | |\n| Cost of Goods Available for Sale | 94,000 | |\n| Less: Closing Inventory | (10,000) | **(84,000)** |\n| **Gross Profit** | | **1,16,000** |\n| **Less: Operating Expenses:** | | |\n| Salaries ($20,000 + 2,000$) | 22,000 | |\n| Rent, Rates, Taxes | 6,000 | |\n| Salesman's Salaries | 2,000 | |\n| Accrued Selling Expense | 1,500 | |\n| Bad Debts ($6,000 + 3,000$) | 9,000 | |\n| Depreciation — Furniture ($10\\%$) | 1,000 | |\n| Depreciation — Buildings ($5\\%$) | 7,000 | **(48,500)** |\n| **Operating Income** | | **67,500** |\n| Add: Interest Income | | 1,000 |\n| Less: Interest Expense ($4,000 + 1,000$) | | (5,000) |\n| **Income Before Income Taxes (EBT)** | | **63,500** |\n| Less: Income Tax Expense ($50\\%$) | | (31,750) |\n| **Net Income** | | **31,750** |\n\n*(Retained Earnings at 30.06.2004 = Opening $7,000 + \\text{Net Income } 31,750 - \\text{Dividend } 15,000 = \\mathbf{\\text{Tk. } 23,750}$.)*\n\n---\n\n### (b) Sanju Ltd. — Statement of Financial Position\n**As on June 30, 2004**\n\n| Assets | Tk. | Tk. |\n| --- | --- | --- |\n| **Current Assets:** | | |\n| Cash | 2,000 | |\n| Account Receivable | 29,000 | |\n| Less: Allowance for Doubtful Accounts | (19,000) | 10,000 |\n| Closing Inventory | 10,000 | 22,000 |\n| **Fixed Assets:** | | |\n| Furniture | 10,000 | |\n| Less: Accumulated Depreciation | (5,000) | 5,000 |\n| Buildings | 1,40,000 | |\n| Less: Accumulated Depreciation | (37,000) | 1,03,000 |\n| **Total Assets** | | **1,30,000** |\n\n| Liabilities & Shareholders' Equity | Tk. | Tk. |\n| --- | --- | --- |\n| **Current Liabilities:** | | |\n| Accrued Salaries | 2,000 | |\n| Accrued Interest on Bonds | 1,000 | |\n| Accrued Selling Expense | 1,500 | |\n| Income Tax Payable | 31,750 | 36,250 |\n| **Long-Term Liabilities:** | | |\n| Bonds Payable | | 10,000 |\n| **Shareholders' Equity:** | | |\n| Capital | 60,000 | |\n| Retained Earnings ($7,000 + 31,750 - 15,000$) | 23,750 | 83,750 |\n| **Total Liabilities & Shareholders' Equity** | | **1,30,000** |"
     },
     {
       "id": "hum-2017-q1a",
@@ -2719,7 +2719,7 @@
       "repeat_group": "rg-acc-def-func",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Accounting\n- Accounting is the systematic process of **recording, classifying, summarizing, and interpreting** financial transactions of a business in monetary terms to communicate useful information to decision-makers.\n\n### 2. Functions of Accounting\n1. **Recording:** Entering all financial transactions chronologically in the Journal.\n2. **Classifying:** Grouping similar transactions under specific account heads in the Ledger.\n3. **Summarizing:** Preparing the Trial Balance and Financial Statements (Income Statement, Owner's Equity Statement, Balance Sheet).\n4. **Interpreting & Communicating:** Analyzing financial results and communicating them to internal and external users.\n5. **Protecting Assets & Ensuring Compliance:** Tracking business property, debts, and tax/legal obligations."
     },
     {
       "id": "hum-2017-q5b",
@@ -2738,7 +2738,7 @@
       "repeat_group": "rg-acc-cse",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Uses of Accounting Knowledge for a Computer Science Engineer\n1. **Building FinTech & ERP Software:** Designing accurate billing, payroll, inventory, POS, and general-ledger software requires understanding double-entry rules, debits/credits, and financial reporting.\n2. **Database & Schema Integrity:** Ensuring $\\text{Debit} = \\text{Credit}$, audit trails, and immutable transaction logs in financial databases.\n3. **Startup & Project Management:** Managing software project budgets, burn rates, cloud/server costs, and profitability analysis.\n4. **Data Analytics & Automated Auditing:** Writing algorithms to detect anomalies, fraud, or reconciliation mismatches in financial data.\n5. **Personal & Freelance Finance:** Handling client invoicing, tax compliance, and revenue/expense tracking."
     },
     {
       "id": "hum-2017-q5c",
@@ -2757,7 +2757,7 @@
       "repeat_group": "rg-debit-credit",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Rules for Determining Debit and Credit\n\n| Account Type | Increase (+) | Decrease (-) | Normal Balance |\n| --- | --- | --- | --- |\n| **1. Assets** | **Debit** | Credit | Debit |\n| **2. Expenses** | **Debit** | Credit | Debit |\n| **3. Drawings** | **Debit** | Credit | Debit |\n| **4. Liabilities** | Credit | **Debit** | Credit |\n| **5. Capital / Owner's Equity** | Credit | **Debit** | Credit |\n| **6. Revenues / Incomes** | Credit | **Debit** | Credit |"
     },
     {
       "id": "hum-2017-q5d",
@@ -2776,7 +2776,7 @@
       "repeat_group": "rg-acc-eq-def",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Accounting Equation\n- The **Accounting Equation** represents the fundamental balance of a business:\n$$\\text{Assets} = \\text{Liabilities} + \\text{Owner's Equity}$$\n\n### 2. Elements of the Accounting Equation\n1. **Assets:** Economic resources owned/controlled by the business expected to yield future benefits (Cash, Accounts Receivable, Supplies, Equipment).\n2. **Liabilities:** Debts or obligations owed to outsiders/creditors (Accounts Payable, Notes Payable).\n3. **Owner's Equity:** The owner's residual claim on business assets ($\\text{Assets} - \\text{Liabilities}$). It increases by **Investments** and **Revenues**, and decreases by **Expenses** and **Drawings**."
     },
     {
       "id": "hum-2017-q6a",
@@ -2795,7 +2795,7 @@
       "repeat_group": "rg-journal-tabular",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Desire IT (Mr. Pulak) — Tabular Summary of Transactions (January 2014)\n\n| Date | Cash | + | Accounts Receivable | + | Supplies | + | Equipment | = | Accounts Payable | + | Mr. Pulak, Capital | Remarks |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Jan 1 | +1,00,000 | | — | | — | | +50,000 | | — | | +1,50,000 | Investment |\n| Jan 2 | -20,000 | | — | | — | | +20,000 | | — | | — | |\n| Jan 3 | — | | — | | +16,000 | | — | | +16,000 | | — | |\n| Jan 5 | +12,000 | | — | | — | | — | | — | | +12,000 | Service Revenue |\n| Jan 6 | — | | — | | — | | — | | +2,500 | | -2,500 | Advertising Expense |\n| Jan 10 | +15,000 | | +20,000 | | — | | — | | — | | +35,000 | Service Revenue |\n| Jan 15 | -17,000 | | — | | — | | — | | — | | -6,000 | Rent Expense |\n| | | | | | | | | | | | -9,000 | Salaries Expense |\n| | | | | | | | | | | | -2,000 | Utilities Expense |\n| Jan 17 | -2,500 | | — | | — | | — | | -2,500 | | — | |\n| Jan 20 | +6,000 | | -6,000 | | — | | — | | — | | — | |\n| Jan 25 | -10,000 | | — | | — | | — | | — | | -10,000 | Salary Expense |\n| **Bal.** | **83,500** | | **14,000** | | **16,000** | | **70,000** | | **16,000** | | **1,67,500** | |\n\n- **Verification:** $\\text{Total Assets} = 83,500 + 14,000 + 16,000 + 70,000 = \\mathbf{1,83,500}$; $\\text{Liabilities + Capital} = 16,000 + 1,67,500 = \\mathbf{1,83,500}$."
     },
     {
       "id": "hum-2017-q6b",
@@ -2814,7 +2814,7 @@
       "repeat_group": "rg-acc-cycle",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Accounting Cycle\n- The **Accounting Cycle** is the step-by-step sequence of accounting procedures followed during each accounting period to record, classify, summarize, and report financial transactions.\n\n### 2. Steps of the Accounting Cycle\n1. **Journalizing:** Recording transactions in chronological order in the Journal.\n2. **Posting to Ledger:** Classifying journal entries into individual ledger accounts.\n3. **Preparing Trial Balance:** Checking $\\text{Total Debits} = \\text{Total Credits}$.\n4. **Adjusting Entries:** Recording accrued, prepaid, and depreciation adjustments at period-end.\n5. **Preparing Financial Statements:** Income Statement, Owner's Equity Statement, and Statement of Financial Position.\n6. **Analysis & Interpretation:** Evaluating financial statements for decision-making."
     },
     {
       "id": "hum-2017-q7a",
@@ -2833,7 +2833,7 @@
       "repeat_group": "rg-ledger-king",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Ledger\n- A **Ledger** is the principal book of accounts containing all individual asset, liability, equity, revenue, and expense accounts to which journal entries are posted.\n\n### 2. Why Ledger Is Called the \"King of All Books\"\n1. **Permanent & Master Record:** All transactions ultimately reside in the ledger classified by account.\n2. **Provides Account Balances:** Shows the exact debit or credit balance of every single account at a glance.\n3. **Basis of Trial Balance:** The Trial Balance is prepared directly from ledger balances.\n4. **Basis of Financial Statements:** Income Statement and Balance Sheet figures come from the ledger.\n5. **Decision & Control Tool:** Helps track cash, receivables, payables, income, and expenses separately."
     },
     {
       "id": "hum-2017-q7b",
@@ -2852,7 +2852,7 @@
       "repeat_group": "rg-ledger-prep",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "*(Note: On **April 10**, hiring a secretary at a salary of Tk. 4,000/month is **not a financial transaction** — no entry is made until salary is actually paid or accrued on April 30.)*\n\n### Mr. Rony (C.A.) — General Ledger (3-Column Running Balance Format)\n\n**Cash Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2016 Apr 1 | Capital | | 1,00,000 | | 1,00,000 | |\n| Apr 12 | Prepaid Insurance | | | 3,600 | 96,400 | |\n| Apr 22 | Service Revenue | | 20,000 | | 1,16,400 | |\n| Apr 24 | Accounts Payable | | | 5,000 | 1,11,400 | |\n| Apr 26 | Unearned Service Revenue | | 7,000 | | 1,18,400 | |\n| Apr 30 | Salaries Expense | | | 4,000 | 1,14,400 | |\n\n**Rony, Capital Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2016 Apr 1 | Cash | | | 1,00,000 | | 1,00,000 |\n\n**Advertising Expense Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2016 Apr 8 | Accounts Payable | | 5,000 | | 5,000 | |\n\n**Accounts Payable Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2016 Apr 8 | Advertising Expense | | | 5,000 | | 5,000 |\n| Apr 24 | Cash | | 5,000 | | Nil | Nil |\n\n**Prepaid Insurance Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2016 Apr 12 | Cash | | 3,600 | | 3,600 | |\n\n**Accounts Receivable Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2016 Apr 21 | Service Revenue | | 15,000 | | 15,000 | |\n\n**Service Revenue Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2016 Apr 21 | Accounts Receivable | | | 15,000 | | 15,000 |\n| Apr 22 | Cash | | | 20,000 | | 35,000 |\n\n**Unearned Service Revenue Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2016 Apr 26 | Cash | | | 7,000 | | 7,000 |\n\n**Salaries Expense Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2016 Apr 30 | Cash | | 4,000 | | 4,000 | |"
     },
     {
       "id": "hum-2017-q8",
@@ -2871,7 +2871,7 @@
       "repeat_group": "rg-fin-stmt",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Adjustment Calculations\n- **Ending Inventory:** $\\text{Tk. } 12,000$\n- **Supplies Consumed / Expense:** $\\text{Tk. } 3,000$; Unused Supplies (Asset) = $4,500 - 3,000 = \\text{Tk. } 1,500$\n- **Salaries Expense (12 months @ Tk. 2,500/month):** $2,500 \\times 12 = \\text{Tk. } 30,000$; Accrued Salaries Payable = $30,000 - 15,000 = \\text{Tk. } 15,000$\n- **Insurance Expense:** $9,000 - 4,500 = \\text{Tk. } 4,500$; Unexpired / Prepaid Insurance (Asset) = $\\text{Tk. } 4,500$\n\n---\n\n### (i) Junaed Enterprise — Statement of Comprehensive Income\n**For the year ended December 31, 2016**\n\n| Particulars | Tk. | Tk. |\n| --- | --- | --- |\n| **Sales** | | **90,000** |\n| **Less: Cost of Goods Sold:** | | |\n| Opening Inventory (1-1-16) | 20,000 | |\n| Add: Purchases | 75,000 | |\n| Cost of Goods Available for Sale | 95,000 | |\n| Less: Ending Inventory | (12,000) | **(83,000)** |\n| **Gross Profit** | | **7,000** |\n| Add: Service Revenue | | 35,000 |\n| **Total Operating Revenue** | | **42,000** |\n| **Less: Operating Expenses:** | | |\n| Insurance Expense ($9,000 - 4,500$) | 4,500 | |\n| Supplies Expense (consumed) | 3,000 | |\n| Salaries Expense ($15,000 + 15,000$) | 30,000 | |\n| Utilities Expense | 1,500 | **(39,000)** |\n| **Net Income** | | **3,000** |\n\n---\n\n### (ii) Junaed Enterprise — Statement of Owner's Equity\n**For the year ended December 31, 2016**\n\n| Particulars | Tk. |\n| --- | --- |\n| Junaed, Capital (Opening) | 97,500 |\n| Add: Net Income | 3,000 |\n| | 1,00,500 |\n| Less: Junaed, Drawing | (15,000) |\n| **Ending Capital (December 31, 2016)** | **85,500** |\n\n---\n\n### (iii) Junaed Enterprise — Statement of Financial Position\n**As on December 31, 2016**\n\n| Assets | Tk. | Tk. |\n| --- | --- | --- |\n| **Current Assets:** | | |\n| Cash | 6,000 | |\n| Accounts Receivable | 30,000 | |\n| Ending Inventory | 12,000 | |\n| Unused Supplies ($4,500 - 3,000$) | 1,500 | |\n| Prepaid Insurance | 4,500 | 54,000 |\n| **Investments & Fixed Assets:** | | |\n| Investment | 15,000 | |\n| Equipment | 55,000 | 70,000 |\n| **Total Assets** | | **1,24,000** |\n\n| Liabilities & Owner's Equity | Tk. | Tk. |\n| --- | --- | --- |\n| **Current Liabilities:** | | |\n| Notes Payable | 23,500 | |\n| Salaries Payable ($30,000 - 15,000$) | 15,000 | 38,500 |\n| **Owner's Equity:** | | |\n| Junaed, Capital (Ending) | | 85,500 |\n| **Total Liabilities & Owner's Equity** | | **1,24,000** |"
     },
     {
       "id": "hum-2016-q1a",
@@ -3119,7 +3119,7 @@
       "repeat_group": "rg-acc-def-func",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Accounting\n- **General Definition:** Accounting is the art and systematic process of **recording, classifying, summarizing, and interpreting** financial transactions in terms of money.\n\n### 2. Functions of Accounting\n1. **Recording:** Entering all monetary transactions chronologically in the Journal.\n2. **Classifying:** Grouping similar transactions under one account head in the Ledger.\n3. **Summarizing:** Preparing the Trial Balance and Financial Statements.\n4. **Interpreting & Communicating:** Analyzing results to help owners, managers, investors, and creditors make decisions.\n5. **Protecting Assets & Compliance:** Tracking assets/liabilities and ensuring legal and tax compliance."
     },
     {
       "id": "hum-2016-q5b",
@@ -3138,7 +3138,7 @@
       "repeat_group": "rg-acc-cycle",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Accounting Cycle\n- The **Accounting Cycle** is the recurring sequence of accounting steps followed during each accounting period from recording a transaction to preparing financial statements.\n\n### 2. Steps of the Accounting Cycle (6 Steps)\n1. **Journal:** Recording transactions chronologically in the book of original entry.\n2. **Ledger:** Posting journal entries to individual accounts.\n3. **Trial Balance:** Listing all ledger balances to verify $\\text{Total Debits} = \\text{Total Credits}$.\n4. **Adjustments:** Recording end-of-period accruals, prepaids, and depreciation.\n5. **Financial Statements:** Preparing Income Statement, Owner's Equity Statement, and Balance Sheet.\n6. **Analysis & Interpretation:** Reviewing performance and financial position for decision-making."
     },
     {
       "id": "hum-2016-q5c",
@@ -3157,7 +3157,7 @@
       "repeat_group": "rg-trans-char",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Transaction\n- A **transaction** is an economic event involving an exchange of value measured in money that causes a dual change in the financial position of a business.\n\n### 2. Features of Transactions\n1. **Monetary Measurement:** Expressible in terms of money.\n2. **Financial Impact:** Changes Assets, Liabilities, or Owner's Equity.\n3. **Dual Aspect:** Every transaction has equal debit and credit effects.\n4. **Documentary Proof:** Supported by bills, invoices, or receipts.\n5. **Lawful Event:** Must be legally valid.\n6. **Immediate or Future Settlement:** Cash or credit basis."
     },
     {
       "id": "hum-2016-q5d",
@@ -3176,7 +3176,7 @@
       "repeat_group": "rg-lang-bus",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Why Accounting Is Called the \"Language of Business\"\n1. **Medium of Communication:** Just as a language conveys ideas, accounting communicates a business's financial performance and position to owners, managers, banks, and investors.\n2. **Universal Grammar (GAAP/IFRS):** Uses standardized rules, terms (Assets, Liabilities, Revenue, Profit), and statements understood worldwide.\n3. **Summarizes Complex Operations:** Translates thousands of daily activities into concise reports (Income Statement and Balance Sheet).\n4. **Enables Decision-Making:** Helps stakeholders evaluate profitability, solvency, and growth before making financial commitments."
     },
     {
       "id": "hum-2016-q6a",
@@ -3195,7 +3195,7 @@
       "repeat_group": "rg-journal-tabular",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Digital IT Centre (Nabila) — Tabular Summary of Transactions (July 2016)\n\n| Date | Cash | + | Account Receivable | + | Supplies | + | Store Equipment | = | Accounts Payable | + | Capital | Remarks |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Jul 1 | +70,000 | | — | | — | | — | | — | | +70,000 | Investment |\n| Jul 2 | -9,000 | | — | | — | | — | | — | | -9,000 | Rent Expense |\n| Jul 3 | — | | — | | — | | +36,000 | | +36,000 | | — | |\n| Jul 4 | -17,000 | | — | | +17,000 | | — | | — | | — | |\n| Jul 5 | +8,000 | | — | | — | | — | | — | | +8,000 | Service Revenue |\n| Jul 6 | — | | +7,000 | | — | | — | | — | | +7,000 | Service Revenue |\n| Jul 7 | -2,500 | | — | | — | | — | | — | | -2,500 | Utilities Expense |\n| Jul 8 | +2,000 | | -2,000 | | — | | — | | — | | — | |\n| Jul 9 | -18,000 | | — | | — | | — | | -18,000 | | — | |\n| Jul 10 | -4,000 | | — | | — | | — | | — | | -4,000 | Drawings |\n| **Bal.** | **29,500** | | **5,000** | | **17,000** | | **36,000** | | **18,000** | | **69,500** | |\n\n- **Verification:** $\\text{Total Assets} = 29,500 + 5,000 + 17,000 + 36,000 = \\mathbf{87,500}$; $\\text{Liabilities + Capital} = 18,000 + 69,500 = \\mathbf{87,500}$."
     },
     {
       "id": "hum-2016-q6b",
@@ -3214,7 +3214,7 @@
       "repeat_group": "rg-journal-tabular",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### X & Co. — General Journal (January 2016)\n\n| Date | Account Titles and Explanation | Post Ref. | Debit (Tk.) | Credit (Tk.) |\n| --- | --- | --- | --- | --- |\n| 2016 Jan 1 | Cash | | 1,50,000 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Owner's Capital | | | 1,50,000 |\n| | *(Owner invested cash in the business)* | | | |\n| Jan 2 | Office Equipment | | 50,000 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Cash | | | 20,000 |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Accounts Payable | | | 30,000 |\n| | *(Purchased equipment for cash and on account)* | | | |\n| Jan 3 | Supplies | | 7,500 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Cash | | | 7,500 |\n| | *(Purchased supplies for cash)* | | | |\n| Jan 4 | Cash | | 26,000 | |\n| | Accounts Receivable | | 37,000 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Service Revenue | | | 63,000 |\n| | *(Performed services for cash and on account)* | | | |\n| Jan 5 | Accounts Payable | | 15,000 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Cash | | | 15,000 |\n| | *(Paid cash on accounts payable)* | | | |\n| Jan 6 | Drawings | | 20,000 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Cash | | | 20,000 |\n| | *(Owner withdrew cash for personal use)* | | | |\n| Jan 7 | Rent Expense | | 6,500 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Cash | | | 6,500 |\n| | *(Paid January rent in cash)* | | | |\n| Jan 8 | Cash | | 4,500 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Accounts Receivable | | | 4,500 |\n| | *(Collected cash from customers on account)* | | | |\n| Jan 9 | Salaries Expense | | 39,000 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Cash | | | 39,000 |\n| | *(Paid employee salaries in cash)* | | | |\n| Jan 10 | Utilities Expense | | 5,000 | |\n| | &nbsp;&nbsp;&nbsp;&nbsp;Accounts Payable | | | 5,000 |\n| | *(Incurred utilities expense on account)* | | | |\n| | **Total** | | **3,60,500** | **3,60,500** |"
     },
     {
       "id": "hum-2016-q7a",
@@ -3233,7 +3233,7 @@
       "repeat_group": "rg-ledger-prep",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Dhanmondi Golf and Driving Range (Mr. Asad) — General Ledger (3-Column Running Balance Format)\n\n**Cash Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2015 Jan 1 | Capital | | 20,00,000 | | 20,00,000 | |\n| Jan 4 | Advertising Expense | | | 8,000 | 19,92,000 | |\n| Jan 5 | Prepaid Insurance | | | 14,000 | 19,78,000 | |\n| Jan 18 | Golf Fee Revenue | | 20,000 | | 19,98,000 | |\n| Jan 19 | Drawings | | | 10,000 | 19,88,000 | |\n| Jan 20 | Salaries Expense | | | 12,000 | 19,76,000 | |\n\n**Asad, Capital Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2015 Jan 1 | Cash | | | 20,00,000 | | 20,00,000 |\n\n**Advertising Expense Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2015 Jan 4 | Cash | | 8,000 | | 8,000 | |\n\n**Prepaid Insurance Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2015 Jan 5 | Cash | | 14,000 | | 14,000 | |\n\n**Equipment Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2015 Jan 10 | Accounts Payable (Rubina Golf Co.) | | 12,000 | | 12,000 | |\n\n**Accounts Payable (Rubina Golf Co.) Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2015 Jan 10 | Equipment | | | 12,000 | | 12,000 |\n\n**Golf Fee Revenue Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2015 Jan 18 | Cash | | | 20,000 | | 20,000 |\n\n**Asad, Drawings Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2015 Jan 19 | Cash | | 10,000 | | 10,000 | |\n\n**Salaries Expense Account**\n\n| Date | Accounts | Post Ref. | Debit (Tk.) | Credit (Tk.) | Debit Balance (Tk.) | Credit Balance (Tk.) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2015 Jan 20 | Cash | | 12,000 | | 12,000 | |"
     },
     {
       "id": "hum-2016-q7b",
@@ -3252,7 +3252,7 @@
       "repeat_group": "rg-ledger-purpose",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Purposes Served by Ledger Accounts (5 Purposes — Rabiul Sir's Notes)\n1. **Classification of Transactions:** Groups all scattered journal entries under individual account heads (Assets, Liabilities, Equity, Revenues, Expenses).\n2. **Ready Reference & Account Balance:** Shows the net balance of every account (e.g., how much Cash is on hand or how much a customer owes) at any date.\n3. **Foundation for Trial Balance:** Provides the exact debit and credit balances used to check arithmetic accuracy in the Trial Balance.\n4. **Preparation of Financial Statements:** Supplies the summarized revenue, expense, asset, liability, and capital figures needed for the Income Statement and Balance Sheet.\n5. **Control & Audit Trail:** Helps management monitor expenses, control cash/receivables, and trace errors easily."
     },
     {
       "id": "hum-2016-q8",
@@ -3271,7 +3271,7 @@
       "repeat_group": "rg-fin-stmt",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Adjustment Calculations\n- **Supplies Expense:** $1,250 - 650 = \\text{Tk. } 600$ (Ending Supplies = $\\text{Tk. } 650$)\n- **Depreciation Expense:** $\\text{Tk. } 500$ (for 6 months)\n- **Insurance Expense:** $250 \\times 6 = \\text{Tk. } 1,500$ (Ending Prepaid Insurance = $4,400 - 1,500 = \\text{Tk. } 2,900$)\n- **Accrued / Unbilled Service Revenue:** $+\\text{Tk. } 950$ (Total Revenue = $17,620 + 950 = \\text{Tk. } 18,570$; Ending Accounts Receivable = $7,620 + 950 = \\text{Tk. } 8,570$)\n\n---\n\n### (i) Amzad Service Company — Statement of Comprehensive Income\n**For the 6 months ended June 30, 2016**\n\n| Particulars | Tk. | Tk. |\n| --- | --- | --- |\n| **Revenues:** | | |\n| Service Revenue | 17,620 | |\n| Add: Unbilled Service Revenue | 950 | **18,570** |\n| **Less: Operating Expenses:** | | |\n| Salaries Expense | 2,200 | |\n| Travel Expense | 2,000 | |\n| Rent Expense | 2,200 | |\n| Miscellaneous Expense | 300 | |\n| Supplies Expense ($1,250 - 650$) | 600 | |\n| Depreciation Expense | 500 | |\n| Insurance Expense ($250 \\times 6$) | 1,500 | **(9,300)** |\n| **Net Income** | | **9,270** |\n\n---\n\n### (ii) Amzad Service Company — Statement of Owner's Equity\n**For the 6 months ended June 30, 2016**\n\n| Particulars | Tk. |\n| --- | --- |\n| Capital (Opening) | 28,000 |\n| Add: Net Income | 9,270 |\n| | 37,270 |\n| Less: Drawing | (1,600) |\n| **Ending Capital (June 30, 2016)** | **35,670** |\n\n---\n\n### (iii) Amzad Service Company — Statement of Financial Position\n**As on June 30, 2016**\n\n| Assets | Tk. | Tk. |\n| --- | --- | --- |\n| **Current Assets:** | | |\n| Cash | 14,400 | |\n| Accounts Receivable ($7,620 + 950$) | 8,570 | |\n| Supplies | 650 | |\n| Prepaid Insurance ($4,400 - 1,500$) | 2,900 | 26,520 |\n| **Fixed Assets:** | | |\n| Equipment | 38,000 | |\n| Less: Accumulated Depreciation | (500) | 37,500 |\n| **Total Assets** | | **64,020** |\n\n| Liabilities & Owner's Equity | Tk. | Tk. |\n| --- | --- | --- |\n| **Current Liabilities:** | | |\n| Accounts Payable | 14,350 | |\n| Notes Payable | 14,000 | 28,350 |\n| **Owner's Equity:** | | |\n| Capital (Ending) | | 35,670 |\n| **Total Liabilities & Owner's Equity** | | **64,020** |"
     }
   ]
 }
