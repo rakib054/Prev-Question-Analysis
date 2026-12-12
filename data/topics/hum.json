@@ -3,7 +3,7 @@
   "lectures": [
     {
       "lecture": 1,
-      "title": "Fundamentals of Economics, Scarcity & PPF",
+      "title": "Basic Economics, Demand & Supply",
       "topics": [
         {
           "keyword": "#EconomicsIntro",
@@ -11,22 +11,8 @@
         },
         {
           "keyword": "#CentralEconomicProblems",
-          "name": "Scarcity, Choice & Central Problems of an Economy"
+          "name": "Scarcity, Choice, Basic Economic Problems & Economic Systems"
         },
-        {
-          "keyword": "#ProductionPossibilityCurve",
-          "name": "Production Possibility Curve (PPC / PPF) & Opportunity Cost"
-        },
-        {
-          "keyword": "#FactorsOfProduction",
-          "name": "Factors of Production & Role of Entrepreneur"
-        }
-      ]
-    },
-    {
-      "lecture": 2,
-      "title": "Demand, Supply & Market Equilibrium",
-      "topics": [
         {
           "keyword": "#LawOfDemandSupply",
           "name": "Law of Demand, Law of Supply & Determinants"
@@ -38,24 +24,26 @@
         {
           "keyword": "#ElasticityOfDemand",
           "name": "Price, Income & Cross-Price Elasticity of Demand"
-        },
+        }
+      ]
+    },
+    {
+      "lecture": 2,
+      "title": "Utility",
+      "topics": [
         {
-          "keyword": "#IndifferenceCurve",
-          "name": "Indifference Curve & Consumer Behavior"
+          "keyword": "#UtilityAndIndifference",
+          "name": "Cardinal/Ordinal Utility, Marginal Utility & Indifference Curve"
         }
       ]
     },
     {
       "lecture": 3,
-      "title": "Production, Cost & Market Structures",
+      "title": "Cost & Market Equilibrium",
       "topics": [
         {
-          "keyword": "#ProductionFunction",
-          "name": "Short-Run & Long-Run Production Function (Stages of Production)"
-        },
-        {
           "keyword": "#CostCurves",
-          "name": "Fixed, Variable, Average & Marginal Cost Curves (AC & MC)"
+          "name": "Fixed, Variable, Total, Average & Marginal Cost Curves (AC & MC)"
         },
         {
           "keyword": "#PerfectCompetition",
@@ -69,7 +57,25 @@
     },
     {
       "lecture": 4,
-      "title": "National Income, Consumption & Savings",
+      "title": "Production & PPF Curve",
+      "topics": [
+        {
+          "keyword": "#ProductionPossibilityCurve",
+          "name": "Production Possibility Curve (PPC / PPF) & Opportunity Cost"
+        },
+        {
+          "keyword": "#FactorsOfProduction",
+          "name": "Factors of Production & Role of Entrepreneur"
+        },
+        {
+          "keyword": "#ProductionFunction",
+          "name": "Short-Run & Long-Run Production Function (Stages of Production)"
+        }
+      ]
+    },
+    {
+      "lecture": 5,
+      "title": "National Income",
       "topics": [
         {
           "keyword": "#NationalIncome",
@@ -81,38 +87,34 @@
         },
         {
           "keyword": "#ConsumptionAndSaving",
-          "name": "APC, MPC, MPS & Saving / Investment Functions"
-        },
-        {
-          "keyword": "#LoanableFunds",
-          "name": "National, Private & Public Savings and Loanable Funds Market"
-        }
-      ]
-    },
-    {
-      "lecture": 5,
-      "title": "Inflation, Monetary Policy, Trade & Project Analysis",
-      "topics": [
-        {
-          "keyword": "#Inflation",
-          "name": "Inflation: Definition, Causes & Control"
-        },
-        {
-          "keyword": "#MonetaryPolicy",
-          "name": "Monetary Policy Instruments, Bank Rate & Liquidity Trap"
+          "name": "Saving, APC, MPC, MPS & Loanable Funds Market"
         },
         {
           "keyword": "#InternationalTrade",
-          "name": "Export Diversification & International Trade Policy"
-        },
-        {
-          "keyword": "#CostBenefitAnalysis",
-          "name": "Cost-Benefit Analysis of a Project"
+          "name": "Export Diversification, Trade Policy & Cost-Benefit Analysis"
         }
       ]
     },
     {
       "lecture": 6,
+      "title": "Investment, Inflation & Monetary Policy",
+      "topics": [
+        {
+          "keyword": "#Investment",
+          "name": "Autonomous vs Induced Investment & Determinants (MEI, ROI)"
+        },
+        {
+          "keyword": "#Inflation",
+          "name": "Inflation: Definition, Types, Causes, Effects & Control"
+        },
+        {
+          "keyword": "#MonetaryPolicy",
+          "name": "Monetary Policy, Bank Rate, Liquidity Trap & Unemployment"
+        }
+      ]
+    },
+    {
+      "lecture": 7,
       "title": "Introduction to Accounting & Accounting Equation",
       "topics": [
         {
@@ -134,7 +136,7 @@
       ]
     },
     {
-      "lecture": 7,
+      "lecture": 8,
       "title": "Double Entry System, Accounting Cycle & Journal",
       "topics": [
         {
@@ -152,7 +154,7 @@
       ]
     },
     {
-      "lecture": 8,
+      "lecture": 9,
       "title": "Ledger Accounts",
       "topics": [
         {
@@ -166,7 +168,7 @@
       ]
     },
     {
-      "lecture": 9,
+      "lecture": 10,
       "title": "Trial Balance & Cost Classification",
       "topics": [
         {
@@ -184,7 +186,7 @@
       ]
     },
     {
-      "lecture": 10,
+      "lecture": 11,
       "title": "Financial Statements with Adjustments",
       "topics": [
         {

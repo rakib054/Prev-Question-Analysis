@@ -100,7 +100,7 @@
       "repeat_group": "rg-econ-intro",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Concept of Economics\n- **Origin:** Derived from the Greek word *Oikonomia*, meaning **household management** (Aristotle called it the science of household management).\n- **Three Classic Definitions (from Lecture 1):**\n  - **Adam Smith (1776, Father of Economics):** *\"Economics is a science that enquires into the nature and causes of the wealth of nations.\"* (Science of Wealth).\n  - **Alfred Marshall:** *\"Economics is a study of mankind in the ordinary business of life.\"* (Studies both wealth and human welfare/activities).\n  - **Lionel Robbins (Modern Definition):** *\"Economics is a science which studies human behavior as a relationship between ends (unlimited wants) and scarce means which have alternative uses.\"*\n- **Core Idea:** Because wants are unlimited and resources are limited (scarce), society must make **choices** on how to allocate resources efficiently.\n\n### 2. Microeconomics vs. Macroeconomics\n| Basis | Microeconomics | Macroeconomics |\n| --- | --- | --- |\n| **Scope** | Study of **individual** units (a single consumer, household, firm, or market). | Study of the **economy as a whole** (aggregate level). |\n| **Key Topics** | Individual demand & supply, price of a good, utility, individual labor market. | National income (GDP), inflation (general price level), unemployment, aggregate demand (AD), economic growth. |"
     },
     {
       "id": "hum-2024-q1b",
@@ -120,7 +120,7 @@
       "repeat_group": "rg-eq-solve",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Step 1: Prepare Demand & Supply Schedules (Humayun Sir's Method)\n**Demand Function:** $D = 20 - 2P$\n\n| $P$ | $2$ | $4$ | $6$ | $8$ | $9$ |\n| --- | --- | --- | --- | --- | --- |\n| $D$ | $16$ | $12$ | $8$ | $4$ | $2$ |\n\n**Supply Function:** $S = -4 + 2P$\n\n| $P$ | $3$ | $4$ | $6$ | $8$ | $10$ |\n| --- | --- | --- | --- | --- | --- |\n| $S$ | $2$ | $4$ | $8$ | $12$ | $16$ |\n\n### Step 2: Determine Equilibrium Price & Quantity\nAt market equilibrium, **Quantity Demanded = Quantity Supplied ($D = S$)**:\n$$20 - 2P = -4 + 2P$$\n$$20 + 4 = 4P \\implies 4P = 24 \\implies \\mathbf{P = 6}$$\n\nSubstitute $P = 6$ into the demand (or supply) equation:\n$$Q = 20 - 2(6) = 20 - 12 = \\mathbf{8}$$\n\n- **Equilibrium Price ($P^*$):** **$6$**\n- **Equilibrium Quantity ($Q^*$):** **$8$**\n\n### Step 3: Graphical Presentation\n- Plot Price ($P$) on the X-axis (or Y-axis per standard convention) and Quantity ($D, S$) on the other axis.\n- The **Demand curve** slopes downward (negative relation between $P$ and $D$), and the **Supply curve** slopes upward (positive relation between $P$ and $S$).\n- Both curves intersect at the equilibrium point **$E(P=6, Q=8)$**."
     },
     {
       "id": "hum-2024-q2a",
@@ -139,7 +139,7 @@
       "repeat_group": "rg-ac-mc",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### i) Average Cost (AC) and Marginal Cost (MC)\nUsing the formulas from Lecture 3:\n- $\\text{AC} = \\frac{\\text{TC}}{Q}$\n- $\\text{MC}_n = \\text{TC}_n - \\text{TC}_{n-1}$ (for $Q=1$, $\\text{MC} = \\text{TC}_1 = 30$, since first-unit marginal cost equals its total cost when fixed cost is not separated)\n\n| $Q$ | $\\text{TC}$ | $\\text{AC} = \\frac{\\text{TC}}{Q}$ | $\\text{MC} = \\text{TC}_n - \\text{TC}_{n-1}$ |\n| --- | --- | --- | --- |\n| 1 | 30 | **30** | **30** |\n| 2 | 40 | **20** | **10** |\n| 3 | 45 | **15** | **5** |\n| 4 | 48 | **12** | **3** |\n| 5 | 60 | **12** | **12** |\n| 6 | 84 | **14** | **24** |\n\n### ii) Drawing the AC and MC Curves\n- Put Output ($Q = 1\\text{ to }6$) on the horizontal X-axis and Cost ($\\text{AC}, \\text{MC}$) on the vertical Y-axis.\n- Plot $(1,30), (2,20), (3,15), (4,12), (5,12), (6,14)$ to get the **U-shaped AC curve**.\n- Plot $(1,30), (2,10), (3,5), (4,3), (5,12), (6,24)$ to get the **U-shaped MC curve**, which cuts the AC curve from below at $Q = 5$ ($\\text{AC} = \\text{MC} = 12$).\n\n### iii) Relationship Between AC and MC\n1. **When AC is falling ($Q = 1\\text{ to }4$):** $\\text{MC} < \\text{AC}$ (the cost of the next unit is less than the current average, pulling AC down).\n2. **When AC is at its minimum ($Q = 5$):** $\\text{MC} = \\text{AC} = 12$ (the MC curve cuts the AC curve at its minimum/optimum point).\n3. **When AC is rising ($Q = 6+$):** $\\text{MC} > \\text{AC}$ (the cost of the next unit exceeds the current average, pulling AC up)."
     },
     {
       "id": "hum-2024-q2b",
@@ -158,7 +158,7 @@
       "repeat_group": "rg-fc-vc",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Fixed Cost / Total Fixed Cost (TFC)\n- **Definition:** Costs that **do not vary** with different levels of production and exist even when output is **zero**.\n- **Curve:** Horizontal straight line parallel to the quantity axis.\n- **Examples:** Factory/office rent, machinery, permanent staff salaries.\n\n### 2. Variable Cost / Total Variable Cost (TVC)\n- **Definition:** Costs that **vary directly** with the level of output. When output is zero, variable cost is zero; as production increases, variable cost increases.\n- **Curve:** Starts from the origin $(0,0)$, rises slowly at first (due to economies of scale) and then steeply.\n- **Examples:** Electricity, raw materials, fuel, daily wages."
     },
     {
       "id": "hum-2024-q3a",
@@ -177,7 +177,7 @@
       "repeat_group": "rg-ppc",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### i) Drawing the Production Possibility Curve (PPC)\n- Plot **Goods 'X'** on the horizontal X-axis ($0, 50, 100, 140, 150$) and **Goods 'Y'** on the vertical Y-axis ($150, 140, 100, 50, 0$).\n- Join the 5 points $(0,150), (50,140), (100,100), (140,50), (150,0)$ with a smooth curve.\n- The resulting curve is **downward-sloping and concave to the origin**, showing increasing opportunity cost.\n\n### ii) Logicality of Production at $(60, 80)$ and $(80, 160)$\n1. **Point $(X = 60, Y = 80)$ — Attainable but Inefficient:**\n   - At $X = 60$, the frontier allows roughly $Y \\approx 132$ (between $140$ at $X=50$ and $100$ at $X=100$).\n   - Since $80 < 132$, the point $(60, 80)$ lies **inside** the PPC.\n   - **Logicality:** Production is **possible**, but it represents **inefficient use of resources** (unemployment or underutilized factors of production). More of X or Y could be produced without sacrificing the other.\n2. **Point $(X = 80, Y = 160)$ — Unattainable / Impossible:**\n   - Even if all resources are devoted to Good Y ($X = 0$), the maximum possible output of Y is $150$.\n   - Since $160 > 150$, $(80, 160)$ lies **outside** the PPC.\n   - **Logicality:** This combination is **impossible / unattainable** with the economy's current fixed resources and technology."
     },
     {
       "id": "hum-2024-q3b",
@@ -196,7 +196,7 @@
       "repeat_group": "rg-inflation-causes",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Inflation\n- **Inflation** is the **persistent rise** in the general level of prices of goods and services throughout a country over a period of time (typically measured over 12 months using CPI, PPI, or GDP deflator).\n\n### 2. Main Causes of Inflation (Lecture 6)\n1. **Demand-Pull (Demand-Side) Inflation:**\n   - Caused by a persistent rise in **Aggregate Demand (AD)** outpacing Aggregate Supply (AS), shifting the AD curve rightward ($AD_1 \\to AD_2 \\to AD_3$).\n   - *Triggers:* Higher consumer spending, expansionary monetary/fiscal policy (money printing, government spending), and capital inflows from abroad.\n2. **Cost-Push (Supply-Side) Inflation:**\n   - Caused by a persistent increase in **per-unit production costs**, shifting the Short-Run Aggregate Supply (SRAS) curve leftward ($SRAS_1 \\to SRAS_2$), raising prices and lowering real GDP.\n   - **(i) Wage-Push Inflation:** Labor unions negotiate higher wages (wages make up ~2/3 of production costs), forcing firms to raise prices.\n   - **(ii) Supply-Shock / Import-Price-Push Inflation:** Sudden spikes in raw material/energy prices (e.g., oil shocks), natural disasters, bad harvests, or depletion of natural resources."
     },
     {
       "id": "hum-2024-q4a",
@@ -215,7 +215,7 @@
       "repeat_group": "rg-factors-prod",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Factors of Production (Lecture 2: Production)\nFactors of production are the inputs transformed into goods and services. There are **4 main factors**:\n\n1. **Land:**\n   - Refers to all **natural resources** that are free gifts of nature, both on and under the surface.\n   - *Examples:* Soil, rivers, forests, mountains, mines, climate, air, sun. (Reward: **Rent**).\n2. **Labor:**\n   - Human efforts (mental or physical) performed with the aim of earning income.\n   - *Reward:* **Wages** (or compensation of employees).\n3. **Capital:**\n   - All **man-made material goods** used for further production of wealth.\n   - *Examples:* Machines, tools, buildings, roads, raw materials, factories. Increasing capital increases the economy's productive capacity. (Reward: **Interest**).\n4. **Entrepreneur / Organization:**\n   - The person who **hires, organizes, and coordinates** Land, Labor, and Capital, and undertakes the **risks and uncertainties** of production to earn **Profit**."
     },
     {
       "id": "hum-2024-q4b",
@@ -234,7 +234,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Short-Run Production Function\n- **Definition:** A time period in which the quantities of **at least one factor of production cannot be changed** (fixed inputs like machinery/building, combined with variable inputs like labor).\n- **Equation:**\n  $$q = f(L, \\bar{K})$$\n  where $q =$ output, $L =$ labor (variable factor), and $\\bar{K} =$ capital (fixed factor).\n\n### 2. Long-Run Production Function\n- **Definition:** A time period long enough that **all factors of production can be varied** (no fixed factors; all inputs are variable, though technology remains unchanged).\n- **Equation:**\n  $$q = f(L, K)$$\n  where both labor ($L$) and capital ($K$) are variable."
     },
     {
       "id": "hum-2024-q4c",
@@ -248,13 +248,14 @@
       "figures": [],
       "keywords": [
         "#NationalIncome",
-        "#ConsumptionAndSaving"
+        "#ConsumptionAndSaving",
+        "#Investment"
       ],
       "type": "theory",
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Key Macroeconomic Definitions\n1. **Saving ($S$):** The portion of disposable income ($Y$) that is **not spent on current consumption**: $S = Y - C$. (Acts as a leakage from the circular flow unless invested).\n2. **Investment ($I$):** Expenditure on new **capital assets** (factories, buildings, machinery, equipment) made for income generation—not buying existing paper securities/bonds.\n3. **Gross National Product (GNP):** Total market value of all final goods and services produced by a country's **residents/nationals** (both domestically and abroad) during a year:\n   $$\\text{GNP} = \\text{GDP} + \\text{Factor income from abroad} - \\text{Factor income to abroad}$$\n4. **Net National Product (NNP):** GNP minus **depreciation** (capital consumption allowance for worn-out capital stock):\n   $$\\text{NNP} = \\text{GNP} - \\text{Depreciation}$$\n5. **Per Capita Income:** Average income earned per person in a country in a given year:\n   $$\\text{Per Capita Income} = \\frac{\\text{National Income (or GDP/GNP)}}{\\text{Total Population}}$$"
     },
     {
       "id": "hum-2024-q5a",
@@ -408,7 +409,7 @@
       "repeat_group": "rg-eq-tax",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### i) Equilibrium Price ($P_x$) and Quantity ($Q_x$)\nAt equilibrium, $Q_{dx} = Q_{sx}$:\n$$132 - 8P_x = 6 + 4P_x$$\n$$12P_x = 126 \\implies \\mathbf{P_x = 10.5}$$\n$$Q_x = 132 - 8(10.5) = 132 - 84 = \\mathbf{48}$$\n\n### ii) Equilibrium After Per-Unit Tax $t = 4.5$\nWhen a per-unit tax $t = 4.5$ is imposed, the seller receives $P_s = P_x - 4.5$:\n$$Q_{sx}' = 6 + 4(P_x - 4.5) = 6 + 4P_x - 18 = 4P_x - 12$$\nSet $Q_{dx} = Q_{sx}'$:\n$$132 - 8P_x = 4P_x - 12 \\implies 12P_x = 144 \\implies \\mathbf{P_x = 12}$$\n$$Q_x = 132 - 8(12) = 132 - 96 = \\mathbf{36}$$\n*(Tax raises equilibrium price from $10.5$ to $12$ and reduces quantity from $48$ to $36$.)*\n\n### iii) Factors Determining Supplied Quantity (Lecture 1)\n1. **Price of the good** (positive relationship).\n2. **Input prices** (higher raw material/wage costs reduce supply).\n3. **Technological improvements** (lower cost & time $\\to$ higher supply).\n4. **Number of sellers** (more sellers $\\to$ higher market supply).\n5. **Related supply / by-products** (e.g., beef and leather).\n6. **Taxes and Government subsidies** (lower taxes or higher subsidies increase supply).\n\n### iv) Why the Demand Curve Slopes Downward\n- **Law of Diminishing Marginal Utility:** Each extra unit gives less satisfaction, so consumers only buy more if the price falls.\n- **Substitution Effect:** When a good's price falls, it becomes cheaper relative to substitutes, so consumers buy more of it.\n- **Income Effect:** A lower price increases consumers' real purchasing power, allowing them to buy more.\n\n### v) Exceptions to the Law of Demand\n1. **Giffen Goods:** Inferior staples (e.g., coarse rice/bread) where a price rise forces poor households to buy *more* of it instead of costlier meat.\n2. **Veblen / Prestige Goods:** Luxury items (e.g., diamonds, designer watches) where higher prices increase status value and demand.\n3. **Expectations of Future Price Rise / Emergencies:** Consumers buy more even at rising prices if they fear further price hikes or shortages."
     },
     {
       "id": "hum-2023-q2a",
@@ -427,7 +428,7 @@
       "repeat_group": "rg-elast-def",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Cross-Price Elasticity of Demand ($E_{cp}$)\n- **Definition:** Measures how much the quantity demanded of Good 1 changes in response to a percentage change in the price of another related Good 2:\n  $$E_{cp} = \\frac{\\%\\text{ change in quantity demanded of Good 1}}{\\%\\text{ change in price of Good 2}} = \\frac{\\Delta Q_x}{\\Delta P_c} \\cdot \\frac{P_c}{Q_x}$$\n- Positive ($E_{cp} > 0$) $\\to$ **Substitutes**; Negative ($E_{cp} < 0$) $\\to$ **Complements**.\n\n### 2. Income Elasticity of Demand ($E_i$)\n- **Definition:** Measures how much the quantity demanded of a good changes when consumer income changes:\n  $$E_i = \\frac{\\%\\text{ change in quantity demanded}}{\\%\\text{ change in income}} = \\frac{\\Delta Q_x}{\\Delta I} \\cdot \\frac{I}{Q_x}$$\n- Positive ($E_i > 0$) $\\to$ **Normal good** ($E_i > 1$ = luxury); Negative ($E_i < 0$) $\\to$ **Inferior good**."
     },
     {
       "id": "hum-2023-q2b",
@@ -446,7 +447,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Determinants of Price Elasticity of Demand (Lecture 1)\n1. **Availability of Substitutes:** More close substitutes $\\to$ more **elastic** demand (e.g., sports shoes); fewer substitutes $\\to$ **inelastic** (e.g., salt, aluminum).\n2. **Nature of the Good (Necessity vs. Luxury):** Necessities (food, prescription drugs) have **inelastic** demand; luxuries (cars, laptops) have **elastic** demand.\n3. **Proportion of Income Spent:** Goods taking a large share of income (cars, furniture) are more elastic than tiny-budget items (salt, matchboxes).\n4. **Time Horizon:** Demand becomes **more elastic** over longer periods as consumers find substitutes and adjust habits.\n5. **Habit / Addiction:** Habit-forming goods tend to have inelastic demand."
     },
     {
       "id": "hum-2023-q2c",
@@ -465,7 +466,7 @@
       "repeat_group": "rg-cement-demand",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Initial Quantity ($Q_x$)\nGiven $Q_x = 20{,}000 - 5{,}000P_x + 5I + 500P_c$ with $P_x = 5$, $I = 10{,}000$, $P_c = 6$:\n$$Q_x = 20{,}000 - 5{,}000(5) + 5(10{,}000) + 500(6) = 20{,}000 - 25{,}000 + 50{,}000 + 3{,}000 = \\mathbf{48{,}000}$$\n\n### i) Effect of a Price Increase on Total Revenue\nCalculate **Price Elasticity of Demand ($E_p$)**:\n$$E_p = \\frac{dQ_x}{dP_x} \\times \\frac{P_x}{Q_x} = -5{,}000 \\times \\frac{5}{48{,}000} = \\mathbf{-0.52}$$\n- Since $|E_p| = 0.52 < 1$, demand is **inelastic**.\n- **Conclusion:** Increasing the price will **increase Total Revenue** (the percentage drop in quantity is smaller than the percentage rise in price).\n\n### ii) Effect of Rising Income on Sales\nCalculate **Income Elasticity of Demand ($E_i$)**:\n$$E_i = \\frac{dQ_x}{dI} \\times \\frac{I}{Q_x} = 5 \\times \\frac{10{,}000}{48{,}000} = \\mathbf{1.04}$$\n- Since $E_i = 1.04 > 0$ (and $> 1$, luxury/normal good), **sales will increase** during rising income (for every $\\$1$ rise in income per capita, demand rises by $5$ units).\n\n### iii) Impact if Competing Producer Raises Price ($P_c$)\nCalculate **Cross-Price Elasticity ($E_{cp}$)**:\n$$E_{cp} = \\frac{dQ_x}{dP_c} \\times \\frac{P_c}{Q_x} = 500 \\times \\frac{6}{48{,}000} = \\mathbf{0.0625}$$\n- Since $E_{cp} > 0$, the competing cement is a **substitute good**.\n- **Conclusion:** If the competitor raises its price, **Ali's cement demand/sales will increase**."
     },
     {
       "id": "hum-2023-q3a",
@@ -484,7 +485,7 @@
       "repeat_group": "rg-econ-intro",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Economics\n- Derived from Greek *Oikonomia* (\"household management\").\n- **Lionel Robbins:** Economics studies human behavior as a relationship between **unlimited wants** and **scarce means** with alternative uses.\n\n### 2. Microeconomics vs. Macroeconomics\n- **Microeconomics:** Studies **individual** economic units (households, firms, single markets, price of a product, individual demand/supply, utility).\n- **Macroeconomics:** Studies the **economy as a whole** (GDP/national income, general price level/inflation, unemployment, aggregate demand, economic growth)."
     },
     {
       "id": "hum-2023-q3b",
@@ -503,7 +504,7 @@
       "repeat_group": "rg-factors-prod",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Factors of Production\n1. **Land:** All free gifts of nature (soil, water, forests, minerals).\n2. **Labor:** Mental or physical human effort aimed at earning income.\n3. **Capital:** Man-made goods used for further production (machines, buildings, tools).\n4. **Entrepreneur / Organization:** Organizes the other three factors and bears risk.\n\n### 2. Main Functions of an Entrepreneur\n1. **Hiring & Coordinating:** Brings Land, Labor, and Capital together in an optimal combination.\n2. **Risk & Uncertainty Bearing:** Takes financial risks in production and marketing.\n3. **Decision-Making & Innovation:** Decides what, how, and how much to produce using cost-effective methods to earn maximum profit."
     },
     {
       "id": "hum-2023-q3c",
@@ -522,7 +523,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Short-Run Production Stages (Lecture 2: Production)\nUnder the Law of Variable Proportions, production has three stages based on Total Product (TP), Average Product (AP), and Marginal Product (MP):\n\n1. **Why NOT Stage I ($MP > AP$):**\n   - Here, MP and AP are rising; fixed factors are still underutilized.\n   - Adding more variable input increases output at an increasing rate, so a rational producer will **expand past Stage I** rather than stop early.\n2. **Why NOT Stage III ($MP < 0$):**\n   - TP actually **falls** and MP becomes **negative** due to overcrowding of variable inputs.\n   - The producer pays *higher* input costs for *less* output, reducing profits—so no rational producer operates here.\n3. **Why Stage II ($0 \\le MP \\le AP$) is the Best Stage:**\n   - TP rises (at a diminishing rate) until it reaches its **maximum** (where $MP = 0$).\n   - Both AP and MP are declining, **but remain positive**.\n   - Therefore, a rational producer **always operates in Stage II** to maximize efficiency and profit."
     },
     {
       "id": "hum-2023-q4a",
@@ -541,7 +542,7 @@
       "repeat_group": "rg-monopoly-vs-mc",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Market\n- A **market** is an arrangement or mechanism where buyers and sellers interact (physically or digitally) to exchange goods and services at determined prices.\n\n### 2. Monopolistic Competition vs. Monopoly\n| Feature | Monopoly | Monopolistic Competition |\n| --- | --- | --- |\n| **Number of Sellers** | **Single** seller controls the entire market. | **Many** sellers compete in the market. |\n| **Product Type** | Unique product with **no close substitutes**. | **Differentiated** products (close substitutes via branding/quality). |\n| **Entry & Exit** | **Blocked** (high barriers: patents, legal/natural monopoly). | **Free entry and exit** in the long run. |\n| **Price Control** | Strong **price maker**. | Limited control over price (faces downward-sloping demand). |"
     },
     {
       "id": "hum-2023-q4b",
@@ -560,7 +561,7 @@
       "repeat_group": "rg-pc-sr-eq",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Short-Run\n- A time period in which **at least one factor of production is fixed** (e.g., plant size/capital), so the firm can only adjust output by changing variable inputs (e.g., labor, raw materials).\n\n### 2. Profit Maximization under Perfect Competition (Short-Run)\n- Under perfect competition, the firm is a **price taker**: market price $P$ is given, so $P = \\text{AR} = \\text{MR}$ (horizontal demand curve).\n- **Two Conditions for Equilibrium (Profit Maximization):**\n  1. **First-order condition:** $\\text{MR} = \\text{MC}$ (i.e., $P = \\text{MC}$).\n     - If $P > \\text{MC}$, producing another unit adds more to revenue than cost $\\to$ expand output.\n     - If $P < \\text{MC}$, producing another unit adds more to cost than revenue $\\to$ reduce output.\n  2. **Second-order condition:** The **MC curve must cut the MR curve from below** (MC must be rising at the intersection).\n- **Short-Run Outcomes:** Depending on where ATC sits relative to $P$, the firm may earn **supernormal profit** ($P > \\text{ATC}$), **normal profit** ($P = \\text{ATC}$), or **minimize loss** ($\\text{AVC} \\le P < \\text{ATC}$)."
     },
     {
       "id": "hum-2023-q4c",
@@ -579,7 +580,7 @@
       "repeat_group": "rg-shutdown",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Normal Profit\n- **Normal Profit** is the minimum return an entrepreneur must earn to keep operating in the industry in the long run—occurring where **Total Revenue = Total Cost ($P = \\text{ATC}$)** (zero economic profit, covering both explicit and implicit opportunity costs).\n\n### 2. Shut-Down Point in Perfect Competition\n- A firm should **shut down** in the short run when the market price falls **below Average Variable Cost ($P < \\text{AVC}$)** at the profit-maximizing output.\n- **Reason:** At $P = \\text{AVC}_{\\min}$ (the **shut-down point**), revenue just covers variable costs, and the firm loses its Fixed Cost whether it produces or shuts down. If $P < \\text{AVC}$, producing adds *extra* variable losses on top of fixed costs, so shutting down minimizes loss."
     },
     {
       "id": "hum-2023-q5a",
@@ -771,7 +772,7 @@
       "repeat_group": "rg-eq-tax",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### i) Law of Demand\n- Holding all other factors constant (*ceteris paribus*), an increase in the price of a good decreases quantity demanded, and a decrease in price increases quantity demanded (inverse relationship).\n\n### ii) Price Ceiling & Floor Price\n- **Price Ceiling:** A government-imposed **maximum legal price** below equilibrium to protect consumers (causes a *shortage* if binding).\n- **Floor Price:** A government-imposed **minimum legal price** above equilibrium to protect producers/workers (causes a *surplus* if binding).\n\n### iii) Equilibrium Price & Quantity\nGiven $Q_{dx} = 120{,}000 - 20{,}000P_x$ and $Q_{sx} = 20{,}000P_x$:\n$$120{,}000 - 20{,}000P_x = 20{,}000P_x$$\n$$40{,}000P_x = 120{,}000 \\implies \\mathbf{P_x = \\$3}$$\n$$Q_x = 20{,}000(3) = \\mathbf{60{,}000\\text{ units}}$$\n\n### iv) Factors Shifting the Supply Curve\n1. **Input prices** (higher costs shift supply left).\n2. **Technological improvements** (shift supply right).\n3. **Number of sellers** (more sellers shift supply right).\n4. **Taxes & Subsidies** (taxes shift left; subsidies shift right).\n5. **Supply of related goods / by-products.**\n\n### v) Effect of \\$1 Per-Unit Tax on Sellers\nWith a \\$1 tax, sellers receive $P_s = P_x - 1$:\n$$Q_{sx}' = 20{,}000(P_x - 1) = 20{,}000P_x - 20{,}000$$\nEquating $Q_{dx} = Q_{sx}'$:\n$$120{,}000 - 20{,}000P_x = 20{,}000P_x - 20{,}000$$\n$$40{,}000P_x = 140{,}000 \\implies \\mathbf{P_x = \\$3.50}$$\n$$Q_x = 120{,}000 - 20{,}000(3.50) = \\mathbf{50{,}000\\text{ units}}$$\n- **Effect:** Equilibrium price **rises** from $\\$3$ to $\\$3.50$, and equilibrium quantity **falls** from $60{,}000$ to $50{,}000$ units."
     },
     {
       "id": "hum-2022-q2a",
@@ -790,7 +791,7 @@
       "repeat_group": "rg-law-demand",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Law of Demand (Lecture 1)\n- **Statement:** Holding all other factors constant, an increase in the price of a good or service decreases its quantity demanded, and a decrease in price increases its quantity demanded.\n\n### 2. Why the Demand Curve Slopes Downward\n1. **Law of Diminishing Marginal Utility:** Successive units yield lower satisfaction, so consumers only buy additional units at lower prices.\n2. **Substitution Effect:** When a good's price drops, it becomes cheaper relative to substitutes, encouraging consumers to switch to it.\n3. **Income Effect:** A lower price increases consumers' real income (purchasing power), enabling them to buy more.\n4. **New Buyers:** Lower prices attract new buyers who could not afford the good at higher prices."
     },
     {
       "id": "hum-2022-q2b",
@@ -809,7 +810,7 @@
       "repeat_group": "rg-cement-demand",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Initial Demand ($Q_x$)\nWith $P_x = 5$, $I = 10{,}000$, $P_c = 6$:\n$$Q_x = 20{,}000 - 5{,}000(5) + 5(10{,}000) + 500(6) = \\mathbf{48{,}000\\text{ units}}$$\n\n### i) Effect of a Price Increase on Total Revenue\n$$E_p = \\frac{dQ_x}{dP_x} \\cdot \\frac{P_x}{Q_x} = -5{,}000 \\times \\frac{5}{48{,}000} = \\mathbf{-0.52}$$\n- Since $|E_p| < 1$, demand is **inelastic**. Increasing price will **increase Total Revenue**.\n\n### ii) Effect of Rising Incomes\n$$E_i = \\frac{dQ_x}{dI} \\cdot \\frac{I}{Q_x} = 5 \\times \\frac{10{,}000}{48{,}000} = \\mathbf{1.04}$$\n- Positive ($E_i > 1$), so cement behaves as a normal/luxury good: **sales rise** as income rises ($+5$ units per $\\$1$ rise in per-capita income).\n\n### iii) Impact if Competing Producer Raises Price\n$$E_{cp} = \\frac{dQ_x}{dP_c} \\cdot \\frac{P_c}{Q_x} = 500 \\times \\frac{6}{48{,}000} = \\mathbf{0.0625}$$\n- Positive cross-elasticity ($E_{cp} > 0$) means the competitor's cement is a **substitute**. If the competitor raises its price, **Karim Brothers' demand/sales will increase**."
     },
     {
       "id": "hum-2022-q3a",
@@ -822,13 +823,13 @@
       "text": "Define unemployment. Explain various types of unemployment.",
       "figures": [],
       "keywords": [
-        "#Inflation"
+        "#MonetaryPolicy"
       ],
       "type": "theory",
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definition of Unemployment (Lecture 6)\n- **Unemployment** refers to a situation where people are **willing and able to work** at the prevailing wage rate, **but cannot find a job**.\n\n### 2. Types of Unemployment\n1. **Frictional Unemployment:** Temporary unemployment occurring when workers leave one job to search for another, or due to lack of job market information/mobility or machine breakdown.\n2. **Structural Unemployment:** Caused by a **mismatch** between workers' skills and job requirements due to structural/technological shifts (e.g., computerization displacing workers without IT training).\n   *(Note: Frictional + Structural unemployment together form the **Natural Rate of Unemployment**, which exists even at full employment.)*\n3. **Cyclical Unemployment:** Caused by economic recessions / insufficient aggregate demand.\n4. **Seasonal Unemployment:** Occurs in industries tied to seasons (e.g., agriculture, tourism)."
     },
     {
       "id": "hum-2022-q3b",
@@ -847,7 +848,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Definitions (Lecture 5)\n- **National Income (NI):** The final money value of all goods and services produced by a nation's residents in a year ($\\text{NI} = \\text{NNP} - \\text{Net Indirect Taxes}$).\n- **Personal Disposable Income (PDI):** The income households actually have left to **spend or save** after paying personal direct taxes: $\\text{PDI} = \\text{Personal Income} - \\text{Personal Taxes}$.\n\n### 2. Comparative Analysis of Three Methods of Measuring National Income\n| Method | Perspective | Formula / Components | Key Advantage / Precaution |\n| --- | --- | --- | --- |\n| **Income Method** | Factor earnings | $\\text{Rent} + \\text{Wages} + \\text{Interest} + \\text{Profit} + \\text{Mixed Income}$ | Shows income distribution; exclude transfer payments. |\n| **Expenditure Method** | Final spending | $\\text{GDP} = C + I + G + (X - M)$; then adjust NFIA, depreciation & indirect taxes | Tracks total demand ($C, I, G, NX$). |\n| **Product / Value-Added Method** | Sector output | Sum of **Value Added** at each production stage | Avoids the **double-counting** of intermediate goods. |"
     },
     {
       "id": "hum-2022-q3c",
@@ -867,7 +868,7 @@
       "repeat_group": "rg-bank-rate",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Combating Inflation via \"Rising Bank Rate\" (Lecture 6: Monetary Policy)\n- **Bank Rate:** The interest rate at which the **Central Bank** lends money to commercial banks.\n- **How Rising Bank Rate Fights Inflation:**\n  1. When the Central Bank **raises the bank rate**, borrowing from the central bank becomes **more expensive** for commercial banks.\n  2. Commercial banks, in turn, raise interest rates on loans to businesses and consumers, reducing borrowing and credit creation.\n  3. **Money supply contracts**, investment and consumption spending fall, Aggregate Demand (AD) shifts leftward, and **inflationary pressure cools down**."
     },
     {
       "id": "hum-2022-q4a",
@@ -886,7 +887,7 @@
       "repeat_group": "rg-monopoly-vs-mc",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Monopolistic Competition vs. Monopoly\n| Feature | Monopoly | Monopolistic Competition |\n| --- | --- | --- |\n| **Sellers** | Single firm dominates the entire market. | Many firms compete. |\n| **Product** | Unique product; no close substitutes. | Differentiated products (close substitutes exist). |\n| **Barriers to Entry** | Very high / blocked entry. | Free entry and exit in the long run. |\n| **Pricing Power** | Strong price maker. | Partial price control via brand loyalty. |"
     },
     {
       "id": "hum-2022-q4b",
@@ -905,7 +906,7 @@
       "repeat_group": "rg-pc-sr-eq",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Perfect Competition Market\n- A market structure with **a large number of buyers and sellers**, **homogeneous products**, **free entry and exit**, and **perfect knowledge**, making every firm a **price taker** ($P = \\text{AR} = \\text{MR}$ horizontal line).\n\n### 2. Short-Run Equilibrium of a Firm (with Graph)\n- **Profit-Maximization Rule:**\n  1. $\\text{MR} = \\text{MC}$ (i.e., $P = \\text{MC}$).\n  2. $\\text{MC}$ curve must cut the horizontal $\\text{MR}$ line **from below**.\n- **Graph Explanation:** Draw horizontal $P = \\text{AR} = \\text{MR}$ line, U-shaped $\\text{ATC}$ and $\\text{AVC}$ curves, and a J/U-shaped $\\text{MC}$ curve intersecting $\\text{MR}$ from below at output $Q^*$.\n  - If $P > \\text{ATC}$ at $Q^*$: shaded rectangle $(P - \\text{ATC}) \\times Q^*$ = **Supernormal Profit**.\n  - If $P = \\text{ATC}$: **Normal Profit**.\n  - If $\\text{AVC} < P < \\text{ATC}$: **Loss minimization** (firm continues operating in short run)."
     },
     {
       "id": "hum-2022-q4c",
@@ -924,7 +925,7 @@
       "repeat_group": "rg-shutdown",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Shut-Down Point of a Firm\n- A firm should **shut down** in the short run at the point where market price falls **below Average Variable Cost ($P < \\text{AVC}$)** (with $P = \\text{AVC}_{\\min}$ being the **shut-down point**).\n- **Why:** If $P \\ge \\text{AVC}$, the firm covers all variable costs and contributes toward fixed costs. If $P < \\text{AVC}$, continuing production loses *both* fixed costs and part of variable costs—so shutting down minimizes total loss to just Fixed Cost."
     },
     {
       "id": "hum-2022-q5a",
@@ -1115,7 +1116,7 @@
       "repeat_group": "rg-central-probs",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Central Economic Problems (Lecture 1)\nBecause **resources are limited** and **human wants are unlimited** (creating **scarcity**), every economy must answer **three central questions**:\n\n1. **What to Produce?**\n   - Deciding which goods and services (and in what quantities) to produce—e.g., basic necessities (food, shelter) vs. non-necessities (education, leisure, luxury goods).\n2. **How to Produce?**\n   - Choosing the most cost-effective production technique:\n     - **Labor-intensive** (extensive use of labor) vs. **Capital-intensive** (extensive use of machinery).\n3. **For Whom to Produce?**\n   - Deciding how total output is distributed among different groups in society (standard vs. luxury goods)."
     },
     {
       "id": "hum-2021-q1b",
@@ -1134,7 +1135,7 @@
       "repeat_group": "rg-ppc",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Opportunity Cost\n- **Opportunity Cost** is whatever must be **given up** (the next best alternative foregone) to obtain an additional unit of another item.\n\n### 2. Explanation Using Production Possibility Curve (PPC)\n- A **PPC** shows all maximum combinations of two goods (e.g., Computers and Cars) an economy can produce with fixed resources and technology.\n- **Downward Slope & Concavity:** Moving along the PPC from point $A$ to $B$ increases production of Good X, but **only by sacrificing some units of Good Y**—the slope of the PPC measures this **opportunity cost** (Marginal Rate of Transformation).\n- Because resources are not equally suited to all goods, the PPC is **concave to the origin**, reflecting **increasing opportunity cost**."
     },
     {
       "id": "hum-2021-q1c",
@@ -1154,7 +1155,7 @@
       "repeat_group": "rg-demand-hyperbola",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Drawing the Demand Curve ($Q = \\frac{12}{P}$)\nPrepare a schedule for $Q = \\frac{12}{P}$:\n\n| Price ($P$) | $1$ | $2$ | $3$ | $4$ | $6$ | $12$ |\n| --- | --- | --- | --- | --- | --- | --- |\n| Quantity ($Q$) | $12$ | $6$ | $4$ | $3$ | $2$ | $1$ |\n\n- Plotting $P$ on the vertical axis and $Q$ on the horizontal axis yields a smooth **rectangular hyperbola** sloping downward from left to right.\n\n### 2. Point Elasticity of Demand\nUsing the point elasticity formula:\n$$E_d = \\frac{dQ}{dP} \\cdot \\frac{P}{Q}$$\nDifferentiate $Q = 12P^{-1}$ with respect to $P$:\n$$\\frac{dQ}{dP} = -12P^{-2} = -\\frac{12}{P^2}$$\nSubstitute $\\frac{dQ}{dP}$ and $Q = \\frac{12}{P}$ into $E_d$:\n$$E_d = \\left(-\\frac{12}{P^2}\\right) \\cdot \\frac{P}{12/P} = \\left(-\\frac{12}{P^2}\\right) \\cdot \\frac{P^2}{12} = \\mathbf{-1}$$\n- **Result:** $|E_d| = 1$ at **every point** on the curve (**unitary elastic demand** everywhere)."
     },
     {
       "id": "hum-2021-q2a",
@@ -1173,7 +1174,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Maximizing Output with a Given Cost (Producer's Equilibrium)\n- **Tools Used (Lecture 2: Production & Humayun Sir's notes):**\n  1. **Isoquant Curve ($IQ$):** Shows all combinations of Labor ($L$) and Capital ($K$) that produce the same level of output (convex to origin; higher isoquant = higher output).\n  2. **Isocost Line ($AB$):** Shows all combinations of $L$ and $K$ a firm can buy with a **given budget/cost** ($C = wL + rK$).\n- **Equilibrium Condition:**\n  - The producer maximizes output for a given cost at the **tangency point $E$** where the given **isocost line touches the highest possible isoquant ($IQ_2$)**.\n  - At tangency $E$:\n    $$\\text{MRTS}_{LK} = \\frac{MP_L}{MP_K} = \\frac{w}{r}$$\n    (Slope of Isoquant = Slope of Isocost Line)."
     },
     {
       "id": "hum-2021-q2b",
@@ -1192,7 +1193,7 @@
       "repeat_group": "rg-pc-sr-eq",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Short-Run Equilibrium Under Perfect Competition\n- In perfect competition, the firm is a **price taker** ($P = \\text{AR} = \\text{MR}$, horizontal line).\n- **Two Necessary Conditions:**\n  1. **$\\text{MR} = \\text{MC}$** (i.e., $P = \\text{MC}$).\n  2. **$\\text{MC}$ curve must cut $\\text{MR}$ from below** (MC is rising).\n- **Possible Short-Run Situations:**\n  - **Supernormal Profit:** $P > \\text{ATC}$ at equilibrium output $Q^*$.\n  - **Normal Profit:** $P = \\text{ATC}$ at $Q^*$.\n  - **Loss (Still Operating):** $\\text{AVC} < P < \\text{ATC}$ (covers variable cost and part of fixed cost).\n  - **Shut-Down:** $P < \\text{AVC}$."
     },
     {
       "id": "hum-2021-q2c",
@@ -1211,7 +1212,7 @@
       "repeat_group": "rg-fc-vc",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Total Fixed Cost (TFC)\n- Costs that **remain constant** regardless of output level (exist even at $Q = 0$).\n- *Graph:* Horizontal straight line. *Example:* Rent, machinery.\n\n### 2. Total Variable Cost (TVC)\n- Costs that **change directly** with the level of output ($\\text{TVC} = 0$ when $Q = 0$).\n- *Graph:* Starts at origin $(0,0)$, rises slowly at first then steeply. *Example:* Raw materials, electricity, wages.\n- **Relation:** $\\text{TC} = \\text{TFC} + \\text{TVC}$ (vertical gap between TC and TVC equals TFC)."
     },
     {
       "id": "hum-2021-q3a",
@@ -1230,7 +1231,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### GDP vs. GNP (Lecture 5)\n| Basis | Gross Domestic Product (GDP) | Gross National Product (GNP) |\n| --- | --- | --- |\n| **Concept** | Market value of all final goods & services produced **within a country's borders**. | Market value of all final goods & services produced by a country's **citizens/residents** anywhere. |\n| **Foreigners inside country** | **Included** (produced domestically). | **Excluded**. |\n| **Citizens abroad** | **Excluded**. | **Included**. |\n| **Formula** | $\\text{GDP} = C + I + G + (X - M)$ | $\\text{GNP} = \\text{GDP} + \\text{Net Factor Income from Abroad}$ |"
     },
     {
       "id": "hum-2021-q3b",
@@ -1249,7 +1250,7 @@
       "repeat_group": "rg-real-gdp",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. GDP Deflator (Lecture 6)\n- The **GDP Deflator** measures price changes of all final goods and services produced in an economy:\n  $$\\text{GDP Deflator} = \\frac{\\text{Nominal GDP}}{\\text{Real GDP}} \\times 100$$\n\n### 2. Why Economists Prefer Real GDP Over Nominal GDP\n- **Nominal GDP** values output at **current prices**, so it can rise purely due to **inflation** even if actual production didn't grow.\n- **Real GDP** values output using **constant base-year prices**, removing price-level distortion.\n- Therefore, Real GDP accurately reflects true changes in **physical output** and **economic well-being** over time."
     },
     {
       "id": "hum-2021-q3c",
@@ -1268,7 +1269,7 @@
       "repeat_group": "rg-circular-flow",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Circular Flow of National Income (Lecture 5)\n- **Definition:** The continuous flow of payments and receipts for goods, services, and factor services between economic sectors (used to track GDP/National Income).\n- **Five Sectors:** Households, Businesses/Firms, Government, Foreign sector, and Financial sector.\n- **Two-Sector Model Mechanics:**\n  1. **Outer Loop:** Households supply **factor services** (land, labor, capital, enterprise) to Firms; Firms pay **factor payments** (rent, wages, interest, profit = $Y$) back to Households.\n  2. **Inner Loop:** Firms produce **goods & services ($O$)** for Households; Households spend their income as **consumption expenditure ($C$)** back to Firms.\n- **Injections & Leakages:** Saving ($S$), taxes, and imports are **leakages**; Investment ($I$), government spending, and exports are **injections**. At equilibrium: $Y = C + S = C + I = E = O$."
     },
     {
       "id": "hum-2021-q4a",
@@ -1287,7 +1288,7 @@
       "repeat_group": "rg-central-probs",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Scarcity & Choice: The Fundamental Economic Problem\n- **Unlimited Wants:** Human wants (food, shelter, education, gadgets, leisure) are endless and keep growing.\n- **Scarce Resources:** Factors of production (land, labor, capital, raw materials) are **limited** and have **alternative uses** (Lionel Robbins' definition).\n- **Scarcity $\\to$ Choice:** Because we cannot satisfy every want, individuals and societies must choose:\n  1. **What to produce?** (prioritizing needs vs. luxuries)\n  2. **How to produce?** (labor-intensive vs. capital-intensive)\n  3. **For whom to produce?** (distribution across society)\n- Economic systems (Market, Centrally Planned, Mixed) exist specifically to solve this scarcity-choice problem."
     },
     {
       "id": "hum-2021-q4b",
@@ -1306,7 +1307,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Monetary Policy (Lecture 6)\n- **Definition:** Policy controlled by the **Central Bank** to regulate **money supply and interest rates** in order to control inflation, promote growth, and stabilize the economy.\n\n### 2. Instruments of Monetary Policy\n1. **Bank Rate Policy:** Rate at which the central bank lends to commercial banks. Raising it makes borrowing costlier and reduces money supply (fights inflation); lowering it expands credit.\n2. **Cash Reserve Ratio (CRR):** Minimum fraction of deposits commercial banks must hold with the central bank. Raising CRR reduces banks' lending capacity.\n3. **Open Market Operations (OMO):** Buying or selling **government securities/bonds** by the central bank. *Selling* bonds absorbs cash from the economy (contractionary); *buying* bonds injects liquidity (expansionary)."
     },
     {
       "id": "hum-2021-q5a",
@@ -1498,7 +1499,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Price Gouging & Looting During Disasters (Demand & Supply Analysis)\n1. **Sudden Demand Surge (Rightward Shift in Demand):** During disasters like COVID-19, panic buying of masks, sanitizers, and food causes the **Demand curve to shift sharply rightward ($D_1 \\to D_2$)**.\n2. **Supply Constraints (Leftward Shift / Inelastic Supply):** Lockdowns and disrupted logistics prevent immediate supply expansion, creating a **severe shortage ($Q_d > Q_s$)** at pre-crisis prices.\n3. **Price Gouging vs. Price Ceiling:** Sellers exploit the inelastic necessity demand by raising prices steeply (*price gouging*). If the government sets a binding **price ceiling** below equilibrium without rationing, the shortage worsens, sometimes leading frustrated consumers to resort to **hoarding or looting**."
     },
     {
       "id": "hum-2020-q1b",
@@ -1517,7 +1518,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Ineffectiveness of Monetary Policy in a \"Liquidity Trap\"\n- **What is a Liquidity Trap?** A Keynesian situation where **interest rates are already near zero** (or very low) and people expect rates to rise in the future (bond prices to fall).\n- **Why Monetary Policy Fails:**\n  1. When the Central Bank increases the **money supply** (e.g., via Open Market Operations or lowering the bank rate), people prefer to **hold cash** rather than invest in bonds or spend.\n  2. Because interest rates cannot fall further, **investment ($I$) does not increase**, Aggregate Demand stays flat, and extra liquidity simply gets absorbed into idle cash balances (*speculative demand for money becomes infinitely elastic*).\n  3. Thus, **Fiscal Policy** (direct government spending) is needed instead of monetary policy."
     },
     {
       "id": "hum-2020-q2a",
@@ -1536,7 +1537,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Critical Examination of Say's Law: \"Supply Creates Its Own Demand\"\n- **Say's Law (Classical Economics):** Producing goods generates factor incomes (wages, rent, interest, profit) equal to the value of output, which are automatically spent—so general overproduction or unemployment is impossible.\n- **Keynesian Critique (Why It Fails in Reality):**\n  1. **Leakages (Saving):** People do not spend 100% of their income; part is **saved** ($S$), creating a gap unless **investment ($I$)** equals saving.\n  2. **Liquidity Preference & Hoarding:** During uncertainty or a **liquidity trap**, people hoard cash instead of spending or investing.\n  3. **Insufficient Aggregate Demand:** Wages and prices are sticky downward (Lecture 6), so a fall in demand causes **unemployment and recession** rather than automatic full employment."
     },
     {
       "id": "hum-2020-q2b",
@@ -1555,7 +1556,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Export Diversification & Trade Policy Limitations of Bangladesh\n1. **Over-Dependence on RMG:** Ready-Made Garments (RMG) account for over ~80% of exports, leaving the economy vulnerable to global shocks in one sector.\n2. **Lack of Infrastructure & Logistics:** Port congestion, high transport costs, and unreliable energy raise production costs.\n3. **Low Technology & Skill Base:** Limited R&D and skilled labor restrict diversification into high-value electronics, ICT, pharmaceuticals, and leather/agro-processing.\n4. **Tariff & Policy Bias / LDC Graduation Challenges:** High import tariffs protect domestic industries (anti-export bias), while LDC graduation threatens duty-free market access."
     },
     {
       "id": "hum-2020-q3a",
@@ -1574,7 +1575,7 @@
       "repeat_group": "rg-apc-mpc",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Relationship Between APC and MPC in Short-Run vs. Long-Run\nLet the Consumption Function be $C = a + bY$, where $a =$ autonomous consumption ($a > 0$ in short run) and $b = \\text{MPC} = \\frac{\\Delta C}{\\Delta Y}$ ($0 < b < 1$).\n\n1. **Short-Run ($\\text{APC} > \\text{MPC}$):**\n   - Average Propensity to Consume: $\\text{APC} = \\frac{C}{Y} = \\frac{a + bY}{Y} = \\frac{a}{Y} + b = \\frac{a}{Y} + \\text{MPC}$.\n   - Since $a > 0$ and $Y > 0$, $\\frac{a}{Y} > 0$, so **$\\text{APC} > \\text{MPC}$**. As income $Y$ rises, $\\frac{a}{Y}$ shrinks and APC falls toward MPC.\n2. **Long-Run ($\\text{APC} = \\text{MPC}$):**\n   - In the long run, there is no fixed autonomous intercept ($a = 0$, proportional consumption $C = bY$).\n   - Therefore, $\\text{APC} = \\frac{bY}{Y} = b = \\text{MPC}$. Thus **$\\text{APC} = \\text{MPC}$**."
     },
     {
       "id": "hum-2020-q3b",
@@ -1593,7 +1594,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### \"True Inflation Begins After Full Employment\" (Lecture 6, Page 22)\n- **Before Full Employment:** Idle resources (labor, machinery) exist. When Aggregate Demand ($AD$) increases, firms can hire unemployed resources and **increase output/supply** alongside modest price rises (*semi-inflation*).\n- **At Full Employment:** All available resources are **fully utilized**, so Aggregate Supply ($LRAS$) becomes **vertical**—output cannot increase further.\n- **After Full Employment:** Any further rightward shift in $AD$ ($AD_1 \\to AD_2$) **cannot raise real output**; it only drives up the general price level ($P_1 \\to P_2$). Hence, **true (pure) inflation begins after full employment**."
     },
     {
       "id": "hum-2020-q3c",
@@ -1612,7 +1613,7 @@
       "repeat_group": "rg-circular-flow",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Circular Flow of National Income (Bangladesh Perspective)\n- **Core Flow:** Households supply labor, land, capital, and enterprise to firms and receive wages, rent, interest, and profit ($Y$), which they spend on goods and services ($C$).\n- **Five-Sector Reality in Bangladesh:**\n  - **Households & Firms:** Agriculture, RMG, and services generate factor incomes.\n  - **Financial Sector:** Banks and microfinance institutions channel household **savings ($S$, leakage)** into business **investment ($I$, injection)**.\n  - **Government:** Collects taxes (leakage) and injects funds via infrastructure, subsidies, and social safety nets.\n  - **Foreign Sector:** **Exports (RMG)** and **remittances** act as major **injections**, while **imports** (fuel, machinery, raw materials) act as **leakages**."
     },
     {
       "id": "hum-2020-q4a",
@@ -1764,7 +1765,7 @@
       "repeat_group": "rg-ppc",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Production Possibilities Frontier (PPF)\n- **Definition (Lecture 2: Production):** A graph showing all maximum combinations of two goods an economy can produce with fixed factors of production and given technology. Its slope measures **opportunity cost**.\n\n### 2. Trade-off: Clean Environment vs. High Income\n- Place **Clean Environment** on one axis and **High Income / Industrial Output** on the other.\n- Moving along the PPF toward higher industrial output requires sacrificing environmental quality (more pollution/resource depletion), while stricter environmental protection reduces short-run industrial income—illustrating **opportunity cost**."
     },
     {
       "id": "hum-2019-q1b",
@@ -1783,7 +1784,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Determinants of Supply (Lecture 1)\n1. **Price of the good:** Higher price increases quantity supplied (positive relationship).\n2. **Input prices:** Higher cost of raw materials, wages, or energy reduces profitability and shifts supply left.\n3. **Technological improvements:** Lower production time and cost, increasing supply.\n4. **Number of sellers:** More firms in the market increase total supply.\n5. **Related supply (by-products):** Change in supply of a joint product (e.g., beef & leather).\n6. **Taxes and Government subsidies:** Lower taxes or higher subsidies lower cost and increase supply."
     },
     {
       "id": "hum-2019-q1c",
@@ -1802,7 +1803,7 @@
       "repeat_group": "rg-eq-tax",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Step 1: Market Demand and Market Supply Equations\n- Market Demand ($10{,}000$ individuals): $Q_{dx} = 10{,}000(8 - 2P_x) = 80{,}000 - 20{,}000P_x$\n- Market Supply ($1{,}000$ producers): $Q_{sx} = 1{,}000(20P_x) = 20{,}000P_x$\n\n*(Note: If the given equations are treated directly as single-agent vs. market, scaling by 10,000 and 1,000 gives the exact market totals above.)*\n\n### i) Equilibrium Price and Quantity\nSet $Q_{dx} = Q_{sx}$:\n$$80{,}000 - 20{,}000P_x = 20{,}000P_x \\implies 40{,}000P_x = 80{,}000 \\implies \\mathbf{P_x = \\$2}$$\n$$Q_x = 20{,}000(2) = \\mathbf{40{,}000\\text{ units}}$$\n\n### ii) Effect of \\$2 Per-Unit Sales Tax on Sellers\nSellers receive $P_s = P_x - 2$:\n$$Q_{sx}' = 20{,}000(P_x - 2) = 20{,}000P_x - 40{,}000$$\nSet $Q_{dx} = Q_{sx}'$:\n$$80{,}000 - 20{,}000P_x = 20{,}000P_x - 40{,}000 \\implies 40{,}000P_x = 120{,}000 \\implies \\mathbf{P_x = \\$3}$$\n$$Q_x = 80{,}000 - 20{,}000(3) = \\mathbf{20{,}000\\text{ units}}$$\n- Equilibrium price **rises** from $\\$2$ to $\\$3$, and quantity **falls** from $40{,}000$ to $20{,}000$ units.\n\n### iii) Total Amount of Tax\n$$\\text{Total Tax} = t \\times Q_x' = \\$2 \\times 20{,}000 = \\mathbf{\\$40{,}000}$$"
     },
     {
       "id": "hum-2019-q2a",
@@ -1821,7 +1822,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Price Elasticity of Demand ($E_p$)\n$$E_p = \\frac{\\%\\text{ change in quantity demanded}}{\\%\\text{ change in price}}$$\n\n### 2. \"Sports Shoe\" vs. \"Aluminum\"\n- **Yes**, the price elasticity of demand for **\"sports shoe\"** is **greater** than that for **\"aluminum\"**.\n- **Why:**\n  - **Sports shoes** have many close substitutes (different brands, casual shoes, sandals) and are a consumer/semi-luxury good, so buyers easily switch if price rises (**elastic**).\n  - **Aluminum** is an essential industrial raw material with very few close substitutes in manufacturing (**inelastic**).\n- **General Rule:** Goods with **more close substitutes** (or luxury/finished consumer goods) have **more elastic demand**, whereas essential inputs with **fewer substitutes** have **inelastic demand**."
     },
     {
       "id": "hum-2019-q2b",
@@ -1840,7 +1841,7 @@
       "repeat_group": "rg-elast-def",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Income Elasticity of Demand ($E_i$)\n- **Definition (Lecture 1):** Measures how much the quantity demanded of a good changes in response to a change in consumer income:\n  $$E_i = \\frac{\\%\\text{ change in quantity demanded}}{\\%\\text{ change in income}} = \\frac{\\Delta Q}{\\Delta I} \\cdot \\frac{I}{Q}$$\n- $E_i > 0$ $\\to$ Normal good ($E_i > 1$ = luxury); $E_i < 0$ $\\to$ Inferior good."
     },
     {
       "id": "hum-2019-q2c",
@@ -1859,7 +1860,7 @@
       "repeat_group": "rg-cement-demand",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Initial Quantity ($Q_x$)\nGiven $Q_x = 12{,}000 - 5{,}000P_x + 5I + 500P_c$ with $P_x = 5$, $I = 10{,}000$, $P_c = 6$:\n$$Q_x = 12{,}000 - 5{,}000(5) + 5(10{,}000) + 500(6) = 12{,}000 - 25{,}000 + 50{,}000 + 3{,}000 = \\mathbf{40{,}000}$$\n\n### i) Effect of a Price Increase on Total Revenue (TR)\n$$E_p = \\frac{dQ_x}{dP_x} \\cdot \\frac{P_x}{Q_x} = -5{,}000 \\times \\frac{5}{40{,}000} = \\mathbf{-0.625}$$\n- Since $|E_p| = 0.625 < 1$, demand is **inelastic**. Increasing price will **increase Total Revenue (TR)**.\n\n### ii) Sales During Rising Incomes\n$$E_i = \\frac{dQ_x}{dI} \\cdot \\frac{I}{Q_x} = 5 \\times \\frac{10{,}000}{40{,}000} = \\mathbf{1.25}$$\n- Since $E_i = 1.25 > 1$, computers are a normal/luxury good: **sales will increase** as incomes rise.\n\n### iii) Impact if Competing Producers Raise Price\n$$E_{cp} = \\frac{dQ_x}{dP_c} \\cdot \\frac{P_c}{Q_x} = 500 \\times \\frac{6}{40{,}000} = \\mathbf{0.075}$$\n- Positive cross-elasticity ($E_{cp} > 0$) shows competing computers are **substitutes**. If competitors raise their price, **Asus's demand/sales will increase**."
     },
     {
       "id": "hum-2019-q3a",
@@ -1878,7 +1879,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Personal Income vs. Disposable Income\n- **Personal Income (PI):** Total income actually received by individuals/households from all sources (factor payments + transfer payments like pensions) before paying personal taxes.\n- **Personal Disposable Income (PDI):** The portion of personal income left for **spending or saving** after paying personal direct taxes: $\\text{PDI} = \\text{PI} - \\text{Personal Taxes}$."
     },
     {
       "id": "hum-2019-q3b",
@@ -1897,7 +1898,7 @@
       "repeat_group": "rg-inflation-causes",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Main Causes of Inflation in Developing Countries (Lecture 6)\n1. **Demand-Pull Factors:** Rapid population growth, rising consumption, deficit financing/money printing, and excessive government expenditure pushing Aggregate Demand ($AD$) higher.\n2. **Cost-Push / Supply-Side Factors:**\n   - **Supply shocks:** Rising imported fuel/oil and raw material prices (*import-price-push inflation*).\n   - **Agricultural bottlenecks & natural disasters:** Floods, droughts, and bad harvests destroying crop supply.\n   - **Wage-push & poor infrastructure:** Transport bottlenecks, middlemen/syndicates, and rising production costs."
     },
     {
       "id": "hum-2019-q3c",
@@ -1910,13 +1911,13 @@
       "text": "Explain the cost-benefit analysis of a project.",
       "figures": [],
       "keywords": [
-        "#CostBenefitAnalysis"
+        "#InternationalTrade"
       ],
       "type": "theory",
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Cost-Benefit Analysis (CBA) of a Project\n- **Definition:** A systematic decision-making technique used to evaluate whether a proposed project is economically worthwhile by comparing its **total expected social/economic benefits** against its **total costs** (discounted to present value).\n- **Key Steps:**\n  1. Identify all direct & indirect **costs** (capital, operating, environmental) and **benefits** (revenue, time saved, social welfare).\n  2. Quantify them in monetary terms and discount future cash flows to **Present Value**.\n  3. Compute **Benefit-Cost Ratio ($\\text{BCR} = \\frac{\\text{PV of Benefits}}{\\text{PV of Costs}}$)** or **Net Present Value ($\\text{NPV}$)**.\n  4. **Decision Rule:** Accept the project if $\\text{BCR} > 1$ (or $\\text{NPV} > 0$)."
     },
     {
       "id": "hum-2019-q4a",
@@ -1935,7 +1936,7 @@
       "repeat_group": "rg-fc-vc",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Total Cost = Fixed Cost + Variable Cost ($\\text{TC} = \\text{TFC} + \\text{TVC}$)\n- **Total Fixed Cost (TFC):** Costs that stay constant at all output levels, even at $Q = 0$ (e.g., rent, machinery).\n- **Total Variable Cost (TVC):** Costs that vary directly with output, starting at $0$ when $Q = 0$ (e.g., raw materials, electricity).\n- **Total Cost (TC):** The sum of both ($\\text{TC} = \\text{TFC} + \\text{TVC}$). On a graph, the **TC curve starts at TFC on the Y-axis** (when $Q=0$) and stays **parallel above TVC**, with the vertical distance between them equal to TFC."
     },
     {
       "id": "hum-2019-q4b",
@@ -1954,7 +1955,7 @@
       "repeat_group": "rg-pc-sr-eq",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Short-Run Equilibrium Under Perfect Competition\n- **Short-Run:** A period where at least one factor (capital/plant) is fixed, so output varies only by changing variable inputs.\n- **Equilibrium Conditions:** Since the firm is a price taker ($P = \\text{AR} = \\text{MR}$ horizontal line):\n  1. $\\text{MR} = \\text{MC}$ (i.e., $P = \\text{MC}$).\n  2. $\\text{MC}$ curve cuts $\\text{MR}$ from below.\n- **Outcomes:** Supernormal profit ($P > \\text{ATC}$), Normal profit ($P = \\text{ATC}$), or Loss minimization ($\\text{AVC} \\le P < \\text{ATC}$)."
     },
     {
       "id": "hum-2019-q4c",
@@ -1973,7 +1974,7 @@
       "repeat_group": "rg-shutdown",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Properties of a Perfect Competition Market\n1. **Large number of buyers and sellers** (no single agent can influence price; firms are price takers).\n2. **Homogeneous (identical) products.**\n3. **Free entry and exit** of firms in the long run.\n4. **Perfect knowledge** of market prices and zero transport cost.\n\n### 2. Shut-Down Position\n- The firm shuts down in the short run if price falls **below Average Variable Cost ($P < \\text{AVC}$)**. At $P = \\text{AVC}_{\\min}$, the firm hits the **shut-down point** because producing below this adds variable losses on top of fixed costs."
     },
     {
       "id": "hum-2019-q5a",
@@ -2126,7 +2127,7 @@
       "repeat_group": "rg-econ-intro",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. How Economics Is Like a 'Science'\n- Like natural sciences, economics uses **observation, data collection, hypothesis building, and testable laws/models** (e.g., Law of Demand, Law of Variable Proportions) to explain cause-and-effect relationships under *ceteris paribus* assumptions.\n\n### 2. Economics, Microeconomics & Macroeconomics\n- **Economics (Robbins):** Studies human behavior as a relationship between **unlimited wants** and **scarce means with alternative uses**.\n- **Microeconomics:** Studies individual units (consumers, firms, individual markets, price of one good).\n- **Macroeconomics:** Studies the economy as a whole (GDP, inflation, unemployment, aggregate demand)."
     },
     {
       "id": "hum-2018-q1b",
@@ -2145,7 +2146,7 @@
       "repeat_group": "rg-central-probs",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Basic Problems of an Economic System (Lecture 1)\nDue to **scarcity** (limited resources vs. unlimited wants), every economy faces three basic questions:\n1. **What to produce?** (necessities vs. luxuries)\n2. **How to produce?** (labor-intensive vs. capital-intensive techniques)\n3. **For whom to produce?** (how output is distributed)\n\n### 2. How These Problems Are Solved (Economic Systems)\n1. **Centrally Planned (Command) Economy:** Government owns land/capital and centrally dictates what, how, and for whom to produce.\n2. **Market (Capitalist) Economy:** Private ownership; decisions are guided by consumers' demand, **price mechanism (supply & demand)**, and competition for profit.\n3. **Mixed Economy:** Combines both—government provides essential public needs/regulation while the marketplace handles wants."
     },
     {
       "id": "hum-2018-q2a",
@@ -2165,7 +2166,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Technological Advance Doubling Supply: Inelastic vs. Elastic Demand\n1. **Pharmaceutical Drugs (Inelastic Demand, steeper $D$ curve):**\n   - Doubling supply shifts the supply curve rightward ($S_1 \\to S_2$).\n   - **Result:** Equilibrium **price falls sharply**, while equilibrium **quantity increases only slightly**.\n2. **Computers (Elastic Demand, flatter $D$ curve):**\n   - Doubling supply shifts $S_1 \\to S_2$ along a flatter demand curve.\n   - **Result:** Equilibrium **price falls only slightly**, while equilibrium **quantity increases largely**.\n- **Comparison:** **Pharmaceutical drugs** experience the **larger change in price**, whereas **computers** experience the **larger change in quantity**."
     },
     {
       "id": "hum-2018-q2b",
@@ -2178,13 +2179,13 @@
       "text": "What is indifference curve? Discuss the characteristics of indifference curve?",
       "figures": [],
       "keywords": [
-        "#IndifferenceCurve"
+        "#UtilityAndIndifference"
       ],
       "type": "theory",
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Indifference Curve\n- An **Indifference Curve (IC)** is a locus of all combinations of two goods that give the consumer the **exact same level of satisfaction (ordinal utility)**, so the consumer is indifferent between them.\n\n### 2. Characteristics of an Indifference Curve\n1. **Downward sloping (left to right):** To get more of Good X while keeping total satisfaction constant, the consumer must give up some Good Y.\n2. **Convex to the origin:** Due to **diminishing Marginal Rate of Substitution ($\\text{MRS}_{XY}$)**—each extra unit of X is worth sacrificing fewer units of Y.\n3. **Higher IC represents higher satisfaction:** More of both goods yields greater utility.\n4. **Two ICs never intersect:** Intersection would contradict transitivity/consistency of preferences.\n5. **Do not touch either axis** (if both goods are consumed)."
     },
     {
       "id": "hum-2018-q3a",
@@ -2203,7 +2204,7 @@
       "repeat_group": "rg-ac-mc",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Shapes & Crossing of AC and MC Curves (Lecture 3)\n- **Why AC is U-shaped:** $\\text{AC} = \\text{AFC} + \\text{AVC}$. Initially, spreading fixed costs over more units makes $\\text{AFC}$ fall rapidly and economies of scale lower costs, pulling AC down. Beyond a point, diminishing returns (declining worker productivity) push AVC and AC upward.\n- **Why MC is U-shaped:** Due to the Law of Variable Proportions—increasing returns initially lower marginal cost, then diminishing returns drive MC sharply upward.\n- **Why MC Crosses AC at Its Minimum Point:**\n  - When $\\text{MC} < \\text{AC}$, the extra unit costs less than the average, pulling **AC down**.\n  - When $\\text{MC} > \\text{AC}$, the extra unit costs more than the average, pulling **AC up**.\n  - Therefore, **MC must equal AC ($\\text{MC} = \\text{AC}$) right at the minimum point of AC**."
     },
     {
       "id": "hum-2018-q3b",
@@ -2223,7 +2224,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Long-Run Supply Adjustment Under Perfect Competition\n1. **Initial High Price & Supernormal Profit:** High demand raises price above ATC ($P_1 > \\text{ATC}$), giving existing firms **supernormal profits**.\n2. **Industry Expansion (Entry of New Firms):** Because perfect competition has **free entry**, high profits attract new firms into the industry.\n3. **Rightward Shift in Market Supply:** As new firms enter, market supply shifts rightward ($S_1 \\to S_2$).\n4. **Price Falls Back to Normal Profit:** Rising supply drives the market price down until $P_2 = \\text{ATC}_{\\min}$ (long-run equilibrium), **eliminating supernormal profits** and leaving only **normal profit**."
     },
     {
       "id": "hum-2018-q4a",
@@ -2242,7 +2243,7 @@
       "repeat_group": "rg-real-gdp",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Gross Domestic Product (GDP)\n- **GDP** is the total market value of all final goods and services produced **within a country's borders** in a given year: $\\text{GDP} = C + I + G + (X - M)$.\n\n### 2. Why Real GDP Is Preferred Over Nominal GDP\n- **Nominal GDP** measures output using **current-year prices**, so inflation alone can make Nominal GDP look larger even when physical output hasn't grown.\n- **Real GDP** measures output using **constant base-year prices**, holding prices fixed so it reflects **true changes in actual goods and services produced** and living standards."
     },
     {
       "id": "hum-2018-q4b",
@@ -2255,14 +2256,14 @@
       "text": "What is National savings, private savings, and public savings? Describe a tax-code that might increase private savings and investment. If this policy was implemented, how would it affect the market for loanable funds?",
       "figures": [],
       "keywords": [
-        "#LoanableFunds",
+        "#ConsumptionAndSaving",
         "#ConsumptionAndSaving"
       ],
       "type": "theory",
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. National, Private, and Public Savings\nIn a closed economy ($Y = C + I + G$, so $S = Y - C - G$):\n- **Private Saving:** Income households have left after paying taxes and consumption: $S_{\\text{private}} = (Y - T - C)$.\n- **Public Saving:** Tax revenue left after government spending: $S_{\\text{public}} = (T - G)$ (budget surplus if $>0$, deficit if $<0$).\n- **National Saving:** Total saving of the economy: $S = S_{\\text{private}} + S_{\\text{public}} = Y - C - G$.\n\n### 2. Tax Policy & Market for Loanable Funds\n- **Tax Code Reform:** Lowering taxes on interest/saving (e.g., tax-free savings accounts or investment tax credits) increases the after-tax reward for saving.\n- **Effect on Loanable Funds Market:** The **supply of loanable funds shifts rightward**, lowering the **equilibrium interest rate** and increasing the **equilibrium quantity of saving and investment**."
     },
     {
       "id": "hum-2018-q5a",
@@ -2490,7 +2491,7 @@
       "repeat_group": "rg-econ-intro",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Economics\n- Derived from Greek *Oikonomia* (\"household management\"). **Lionel Robbins:** Studies human behavior as a relationship between **unlimited wants** and **scarce means with alternative uses**.\n- Also defined by **Adam Smith** (Science of Wealth) and **Alfred Marshall** (ordinary business of life).\n\n### 2. Microeconomics vs. Macroeconomics\n- **Microeconomics:** Studies **individual** units (households, firms, individual demand/supply, price of one good).\n- **Macroeconomics:** Studies the **economy as a whole** (GDP, inflation, unemployment, economic growth)."
     },
     {
       "id": "hum-2017-q1b",
@@ -2509,7 +2510,7 @@
       "repeat_group": "rg-central-probs",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Fundamental Economic Problems\nBecause of **scarcity**, every economy must decide: **(1) What to produce? (2) How to produce? (3) For whom to produce?**\n\n### 2. How Solved in Different Economic Systems\n- **Centrally Planned Economy:** Government owns resources and centrally decides production and distribution.\n- **Market Economy:** Private ownership; solved through **supply, demand, prices**, and profit-driven competition.\n- **Mixed Economy:** Government handles essential public needs while the market satisfies consumer wants."
     },
     {
       "id": "hum-2017-q1c",
@@ -2528,7 +2529,7 @@
       "repeat_group": "rg-demand-hyperbola",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Demand Curve (Lecture 1)\n- A **demand curve** is a graphical representation of the inverse relationship between the **price** of a good and its **quantity demanded** over a given period (*ceteris paribus*).\n\n### 2. Drawing the Demand Curve for $D = \\frac{16}{P}$\nCreate a demand schedule:\n\n| Price ($P$) | $1$ | $2$ | $4$ | $8$ | $16$ |\n| --- | --- | --- | --- | --- | --- |\n| Demand ($D$) | $16$ | $8$ | $4$ | $2$ | $1$ |\n\n- Plot $P$ on the vertical Y-axis and $D$ on the horizontal X-axis. Joining the points $(16,1), (8,2), (4,4), (2,8), (1,16)$ forms a smooth **downward-sloping rectangular hyperbola** (constant unitary elasticity $|E_d| = 1$ everywhere)."
     },
     {
       "id": "hum-2017-q2a",
@@ -2547,7 +2548,7 @@
       "repeat_group": "rg-pc-sr-eq",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Properties of Perfect Competition\n1. Large number of buyers & sellers (**price takers**).\n2. Homogeneous (identical) products.\n3. Free entry and exit in the long run.\n4. Perfect market knowledge and factor mobility.\n\n### 2. Short-Run Equilibrium\n- Demand curve is horizontal: $P = \\text{AR} = \\text{MR}$.\n- Profit is maximized where **(i) $\\text{MR} = \\text{MC}$ ($P = \\text{MC}$)** and **(ii) $\\text{MC}$ cuts $\\text{MR}$ from below**.\n- Depending on ATC, the firm earns supernormal profit ($P > \\text{ATC}$), normal profit ($P = \\text{ATC}$), or operates at a loss ($\\text{AVC} \\le P < \\text{ATC}$)."
     },
     {
       "id": "hum-2017-q2b",
@@ -2566,7 +2567,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Demand Elasticity\n- Measures the responsiveness of quantity demanded to a change in one of its determinants (price, income, or price of related goods):\n  $$E_d = \\frac{\\%\\text{ change in quantity demanded}}{\\%\\text{ change in determinant}}$$\n\n### 2. Point Elasticity on a Demand Curve\n- For a small change at a specific point $(P, Q)$ on a linear demand curve $AB$:\n  $$E_p = \\frac{dQ}{dP} \\cdot \\frac{P}{Q} = \\frac{\\text{Lower segment of demand curve below the point}}{\\text{Upper segment of demand curve above the point}}$$"
     },
     {
       "id": "hum-2017-q2c",
@@ -2585,7 +2586,7 @@
       "repeat_group": "rg-fc-vc",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Fixed Cost vs. Variable Cost (Lecture 3)\n- **Fixed Cost (TFC):** Costs that **do not change** with output level and exist even at zero output (e.g., rent, machinery). Curve is a horizontal line.\n- **Variable Cost (TVC):** Costs that **vary directly** with output level and equal zero when output is zero (e.g., electricity, raw materials). Curve starts from the origin $(0,0)$."
     },
     {
       "id": "hum-2017-q3a",
@@ -2604,7 +2605,7 @@
       "repeat_group": "rg-apc-mpc",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Proof: $\\text{APC} > \\text{MPC}$ in Short Run, $\\text{APC} = \\text{MPC}$ in Long Run\n1. **Short-Run Consumption Function:** $C = a + bY$ (where $a > 0$ is autonomous consumption and $b = \\text{MPC}$).\n   - Differentiate with respect to $Y$: $\\text{MPC} = \\frac{dC}{dY} = b$.\n   - Divide $C$ by $Y$: $\\text{APC} = \\frac{C}{Y} = \\frac{a}{Y} + b = \\frac{a}{Y} + \\text{MPC}$.\n   - Since $a > 0$ and $Y > 0$, $\\frac{a}{Y} > 0$, proving **$\\text{APC} > \\text{MPC}$** in the short run.\n2. **Long-Run Consumption Function:** Autonomous intercept disappears ($a = 0$), so $C = bY$.\n   - $\\text{MPC} = \\frac{dC}{dY} = b$, and $\\text{APC} = \\frac{C}{Y} = \\frac{bY}{Y} = b$.\n   - Proving **$\\text{APC} = \\text{MPC}$** in the long run."
     },
     {
       "id": "hum-2017-q3b",
@@ -2623,7 +2624,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Proof: $\\text{MPC} + \\text{MPS} = 1$\n1. Disposable income ($Y$) is either consumed ($C$) or saved ($S$):\n   $$Y = C + S$$\n2. Taking the change ($\\Delta$) on both sides when income changes by $\\Delta Y$:\n   $$\\Delta Y = \\Delta C + \\Delta S$$\n3. Divide both sides by $\\Delta Y$:\n   $$\\frac{\\Delta Y}{\\Delta Y} = \\frac{\\Delta C}{\\Delta Y} + \\frac{\\Delta S}{\\Delta Y}$$\n   $$\\mathbf{1 = \\text{MPC} + \\text{MPS}}$$"
     },
     {
       "id": "hum-2017-q3c",
@@ -2642,7 +2643,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### GNP vs. NNP (Lecture 5)\n| Basis | Gross National Product (GNP) | Net National Product (NNP) |\n| --- | --- | --- |\n| **Definition** | Total market value of all final goods & services produced by a country's residents in a year. | GNP minus **depreciation** (wear and tear of capital stock). |\n| **Depreciation** | **Included** (gross). | **Excluded** (net). |\n| **Formula** | $\\text{GNP} = \\text{GDP} + \\text{Net Factor Income from Abroad}$ | $\\text{NNP} = \\text{GNP} - \\text{Depreciation}$ |"
     },
     {
       "id": "hum-2017-q4a",
@@ -2655,13 +2656,13 @@
       "text": "Distinguish between autonomous and Induced Investment.",
       "figures": [],
       "keywords": [
-        "#ConsumptionAndSaving"
+        "#Investment"
       ],
       "type": "theory",
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Autonomous vs. Induced Investment (Lecture 6)\n| Feature | Autonomous Investment | Induced Investment |\n| --- | --- | --- |\n| **Relation to Income ($Y$)** | **Independent** of income level (does not change with $Y$). | **Depends directly** on income level: $I = f(Y)$. |\n| **Motive** | Social **welfare** motive (public infrastructure, roads, power, schools), not profit. | **Profit** motive (driven by rising income and production). |\n| **Curve** | Horizontal straight line parallel to X-axis. | Upward-sloping curve ($I_d$). |"
     },
     {
       "id": "hum-2017-q4b",
@@ -2680,7 +2681,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Double Counting Problem in National Income Accounting (Lecture 5)\n- **Definition:** Counting the value of the **same intermediate good more than once** while calculating National Income—leading to an **overestimated** GDP/NI.\n- **Example from Lecture 5:** If Wheat (Tk. 400), Flour (Tk. 600), Bread (Tk. 800), and Retail Bread (Tk. 900) are all summed, total $= \\text{Tk. } 2{,}700$ because wheat and flour are counted multiple times.\n- **Solution:** Count only **final goods** or sum **Value Added** at each stage ($400 + 200 + 200 + 100 = \\text{Tk. } 900$)."
     },
     {
       "id": "hum-2017-q4c",
@@ -2699,7 +2700,7 @@
       "repeat_group": "rg-inflation-causes",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Causes of Inflation (Lecture 6)\n1. **Demand-Pull (Demand-Side) Causes:** Persistent rise in Aggregate Demand ($AD$) due to higher consumer spending, expansionary monetary/fiscal policy, or capital inflows.\n2. **Cost-Push (Supply-Side) Causes:**\n   - **Wage-Push:** Labor unions negotiating higher wages (wages $\\approx 2/3$ of costs), pushing SRAS leftward.\n   - **Supply Shocks / Import-Price-Push:** Unanticipated spikes in raw material/oil prices, natural disasters, bad harvests, or depletion of natural resources."
     },
     {
       "id": "hum-2017-q5a",
@@ -2889,7 +2890,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Key Economic Terms\n1. **Scarcity:** The fundamental condition where **human wants are unlimited** while **available resources are limited**.\n2. **Choice:** Selecting one alternative over others when allocating scarce resources (arises directly from scarcity).\n3. **Specialization:** Concentrating production on a specific task or good where an individual, firm, or nation has the greatest efficiency/comparative advantage.\n4. **Exchange:** Trading specialized goods/services (via money or barter) so everyone obtains a variety of goods."
     },
     {
       "id": "hum-2016-q1b",
@@ -2908,7 +2909,7 @@
       "repeat_group": "rg-central-probs",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Basic Problems of an Economic Organization (Lecture 1)\nEvery economic organization must solve **three fundamental problems** caused by scarcity:\n1. **What to produce?** — Choosing which goods and services (necessities vs. luxuries) and quantities to produce.\n2. **How to produce?** — Selecting production techniques (**labor-intensive** vs. **capital-intensive**) for maximum efficiency.\n3. **For whom to produce?** — Deciding how produced goods are distributed among people in society."
     },
     {
       "id": "hum-2016-q1c",
@@ -2927,7 +2928,7 @@
       "repeat_group": "rg-ppc",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Production Possibilities Frontier (PPF / PPC)\n- **Definition (Lecture 2: Production):** A curve showing all possible maximum combinations of two goods an economy can produce given **fixed resources** and **fixed technology** at full employment.\n- **Key Points:**\n  - **Points ON the curve:** **Efficient** production (no idle resources).\n  - **Points INSIDE:** **Inefficient** (unemployment/underutilization).\n  - **Points OUTSIDE:** **Unattainable / Impossible** with current resources.\n  - **Slope & Concavity:** Downward-sloping and concave to the origin, measuring **increasing opportunity cost** (Marginal Rate of Transformation)."
     },
     {
       "id": "hum-2016-q2a",
@@ -2946,7 +2947,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Supply & Law of Supply (Lecture 1)\n- **Supply:** The total amount of a good or service producers are willing and able to offer for sale at various prices over a given period.\n- **Law of Supply:** Holding all other factors constant (*ceteris paribus*), as the **price** of a good increases, the **quantity supplied increases**, and as price falls, quantity supplied falls (positive relationship).\n- **Diagram:** Upward-sloping **Supply curve ($S$)** from left to right with Price on Y-axis and Quantity on X-axis (higher prices make production more profitable)."
     },
     {
       "id": "hum-2016-q2b",
@@ -2965,7 +2966,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Market Equilibrium & Equilibrium Price\n- **Market Equilibrium:** The state where market supply and market demand **balance each other ($Q_d = Q_s$)**, so prices become stable with no shortage or surplus.\n- **Equilibrium Price:** The price at which quantity demanded equals quantity supplied.\n\n### 2. Numerical Example (from Lecture 1 / Humayun Sir's Notes)\nLet $D = 20 - 2P$ and $S = -4 + 2P$. At equilibrium, $D = S$:\n$$20 - 2P = -4 + 2P \\implies 4P = 24 \\implies \\mathbf{P^* = 6}$$\n$$Q^* = 20 - 2(6) = \\mathbf{8}$$\n- At $P > 6$, $S > D$ (**surplus** pushes price down). At $P < 6$, $D > S$ (**shortage** pushes price up)."
     },
     {
       "id": "hum-2016-q2c",
@@ -2984,7 +2985,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Why the Supply Curve Slopes Upward to the Right\n1. **Profit Motive:** Higher market prices raise profit margins, giving existing firms an incentive to produce and sell more.\n2. **Rising Marginal Cost (Law of Diminishing Returns):** Producing higher output requires hiring more variable inputs, which raises per-unit cost—so firms need a higher price to cover extra costs.\n3. **Entry of New Firms:** Higher prices attract new producers into the market, increasing total quantity supplied."
     },
     {
       "id": "hum-2016-q3a",
@@ -3003,7 +3004,7 @@
       "repeat_group": null,
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Price Elasticity of Demand ($E_p$)\n$$E_p = \\frac{\\%\\text{ change in quantity demanded}}{\\%\\text{ change in price}}$$\n\n### 2. Five Types (Levels) of Price Elasticity of Demand (Lecture 1)\n1. **Perfectly Elastic ($E_p = \\infty$):** Horizontal demand curve; tiny price change causes infinite change in quantity.\n2. **Elastic Demand ($E_p > 1$):** Flatter curve; $\\%$ change in quantity $>$ $\\%$ change in price (e.g., luxury goods).\n3. **Unitary Elastic ($E_p = 1$):** $\\%$ change in quantity $=$ $\\%$ change in price.\n4. **Inelastic Demand ($E_p < 1$):** Steeper curve; $\\%$ change in quantity $<$ $\\%$ change in price (e.g., necessities).\n5. **Perfectly Inelastic ($E_p = 0$):** Vertical demand curve; quantity demanded stays constant regardless of price."
     },
     {
       "id": "hum-2016-q3b",
@@ -3022,7 +3023,7 @@
       "repeat_group": "rg-cement-demand",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Initial Quantity ($Q_x$)\nWith $P_x = 5$, $I = 10{,}000$, $P_c = 6$:\n$$Q_x = 12{,}000 - 5{,}000(5) + 5(10{,}000) + 500(6) = \\mathbf{40{,}000}$$\n\n### i) Effect of Price Increase on Total Revenue\n$$E_p = -5{,}000 \\times \\frac{5}{40{,}000} = \\mathbf{-0.625}$$\n- $|E_p| < 1$ (**inelastic**) $\\implies$ raising price will **increase Total Revenue**.\n\n### ii) Sales During Rising Incomes\n$$E_i = 5 \\times \\frac{10{,}000}{40{,}000} = \\mathbf{1.25}$$\n- $E_i > 1$ $\\implies$ novels behave as a normal/luxury good, so **sales will increase** as income rises.\n\n### iii) Impact if Competing Publishers Raise Prices\n$$E_{cp} = 500 \\times \\frac{6}{40{,}000} = \\mathbf{0.075}$$\n- $E_{cp} > 0$ (**substitutes**) $\\implies$ if competing publishers raise prices, **Nobaron's novel sales will increase**."
     },
     {
       "id": "hum-2016-q3c",
@@ -3041,7 +3042,7 @@
       "repeat_group": "rg-elast-def",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Income Elasticity of Demand ($E_i$)\n- **Definition:** Measures the responsiveness of quantity demanded of a good to a percentage change in consumer income:\n  $$E_i = \\frac{\\%\\text{ change in quantity demanded}}{\\%\\text{ change in income}}$$\n- Positive for **normal goods** ($E_i > 1$ for luxuries, $0 < E_i < 1$ for necessities) and negative for **inferior goods**."
     },
     {
       "id": "hum-2016-q4a",
@@ -3060,7 +3061,7 @@
       "repeat_group": "rg-real-gdp",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. GDP Deflator (Lecture 6)\n- Measures overall price changes of all final goods and services:\n  $$\\text{GDP Deflator} = \\frac{\\text{Nominal GDP}}{\\text{Real GDP}} \\times 100$$\n\n### 2. Why Real GDP Is Preferred Over Nominal GDP\n- **Nominal GDP** uses current prices, so inflation can make it appear higher without any real increase in goods/services.\n- **Real GDP** uses constant base-year prices, isolating **true changes in production volume** and measuring real economic well-being accurately."
     },
     {
       "id": "hum-2016-q4b",
@@ -3079,7 +3080,7 @@
       "repeat_group": "rg-inflation-causes",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### 1. Inflation (Lecture 6)\n- **Inflation** is a **persistent rise** in the general price level across the economy over time.\n\n### 2. Main Causes of Inflation\n1. **Demand-Pull Inflation:** Persistent increases in Aggregate Demand ($AD$) from higher consumption, expansionary monetary/fiscal policies, or foreign capital inflows.\n2. **Cost-Push Inflation:** Rising per-unit production costs shifting SRAS leftward—caused by **wage-push** (union wage hikes) or **supply shocks / import-price-push** (oil/raw material spikes, bad harvests, natural disasters)."
     },
     {
       "id": "hum-2016-q4c",
@@ -3099,7 +3100,7 @@
       "repeat_group": "rg-bank-rate",
       "needs_review": false,
       "review_note": "",
-      "solution": ""
+      "solution": "### Reducing Inflation by Raising Bank Rate (Lecture 6)\n1. **Higher Borrowing Cost:** When the Central Bank **raises the bank rate**, commercial banks pay more to borrow reserves from the central bank.\n2. **Tighter Credit & Money Supply:** Commercial banks raise lending interest rates to firms and households, reducing loans and shrinking the **money supply**.\n3. **Lower Aggregate Demand:** Higher interest rates curb investment and consumption spending, shifting $AD$ leftward and **reducing inflationary pressure**."
     },
     {
       "id": "hum-2016-q5a",
