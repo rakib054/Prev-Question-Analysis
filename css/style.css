@@ -2023,6 +2023,17 @@ html, body {
   overflow-x: auto;
 }
 
+.md th,
+.md td {
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.md td:not(:first-child),
+.md th:not(:first-child) {
+  white-space: nowrap;
+}
+
 .md pre {
   max-width: 100%;
   overflow-x: auto;

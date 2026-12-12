@@ -1,0 +1,3276 @@
+{
+  "exams": [
+    {
+      "id": "hum-2024",
+      "year": 2024,
+      "term": "2nd Year 2nd Term",
+      "paper_code": "HUM 2207",
+      "duration_hours": 3,
+      "full_marks": 210,
+      "answer_rule": "Answer ANY THREE questions from each section in separate scripts"
+    },
+    {
+      "id": "hum-2023",
+      "year": 2023,
+      "term": "2nd Year 2nd Term",
+      "paper_code": "HUM 2207",
+      "duration_hours": 3,
+      "full_marks": 210,
+      "answer_rule": "Answer ANY THREE questions from each section in separate scripts"
+    },
+    {
+      "id": "hum-2022",
+      "year": 2022,
+      "term": "2nd Year 2nd Term",
+      "paper_code": "HUM 2207",
+      "duration_hours": 3,
+      "full_marks": 210,
+      "answer_rule": "Answer ANY THREE questions from each section in separate scripts"
+    },
+    {
+      "id": "hum-2021",
+      "year": 2021,
+      "term": "2nd Year 2nd Term",
+      "paper_code": "HUM 2207",
+      "duration_hours": 3,
+      "full_marks": 210,
+      "answer_rule": "Answer ANY THREE questions from each section in separate scripts"
+    },
+    {
+      "id": "hum-2020",
+      "year": 2020,
+      "term": "2nd Year 2nd Term",
+      "paper_code": "HUM 2207",
+      "duration_hours": 1.5,
+      "full_marks": 120,
+      "answer_rule": "Answer ANY TWO questions from each section in separate scripts"
+    },
+    {
+      "id": "hum-2019",
+      "year": 2019,
+      "term": "2nd Year 2nd Term",
+      "paper_code": "HUM 2207",
+      "duration_hours": 3,
+      "full_marks": 210,
+      "answer_rule": "Answer ANY THREE questions including question no. 8 from Section B"
+    },
+    {
+      "id": "hum-2018",
+      "year": 2018,
+      "term": "2nd Year 2nd Term",
+      "paper_code": "HUM 2207",
+      "duration_hours": 3,
+      "full_marks": 210,
+      "answer_rule": "Answer ANY THREE questions from each section in separate scripts"
+    },
+    {
+      "id": "hum-2017",
+      "year": 2017,
+      "term": "2nd Year 2nd Term",
+      "paper_code": "HUM 2207",
+      "duration_hours": 3,
+      "full_marks": 210,
+      "answer_rule": "Answer ANY THREE questions from each section in separate scripts"
+    },
+    {
+      "id": "hum-2016",
+      "year": 2016,
+      "term": "2nd Year 2nd Term",
+      "paper_code": "HUM 2207",
+      "duration_hours": 3,
+      "full_marks": 210,
+      "answer_rule": "Answer ANY THREE questions from each section including question No. 8"
+    }
+  ],
+  "questions": [
+    {
+      "id": "hum-2024-q1a",
+      "exam_id": "hum-2024",
+      "section": "A",
+      "qno": 1,
+      "part": "a",
+      "marks": 10,
+      "co": "CO1",
+      "text": "Explain the concept of Economics, Microeconomics and Macroeconomics.",
+      "figures": [],
+      "keywords": [
+        "#EconomicsIntro"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-econ-intro",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2024-q1b",
+      "exam_id": "hum-2024",
+      "section": "A",
+      "qno": 1,
+      "part": "b",
+      "marks": 25,
+      "co": "CO1",
+      "text": "Graphically present the demand function $D = 20 - 2P$ and supply function $S = -4 + 2P$ and determine equilibrium price and equilibrium quantity.",
+      "figures": [],
+      "keywords": [
+        "#MarketEquilibrium",
+        "#LawOfDemandSupply"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-eq-solve",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2024-q2a",
+      "exam_id": "hum-2024",
+      "section": "A",
+      "qno": 2,
+      "part": "a",
+      "marks": 25,
+      "co": "CO2",
+      "text": "Given the following production cost schedule:\n\n| Quantity of production ($Q$) | 1 | 2 | 3 | 4 | 5 | 6 |\n| --- | --- | --- | --- | --- | --- | --- |\n| Total cost | 30 | 40 | 45 | 48 | 60 | 84 |\n\ni) Find average cost (AC) and marginal cost (MC).\nii) Draw the 'AC' curve and 'MC' curve.\niii) Explain the relationship between 'AC' and 'MC'.",
+      "figures": [],
+      "keywords": [
+        "#CostCurves"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-ac-mc",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2024-q2b",
+      "exam_id": "hum-2024",
+      "section": "A",
+      "qno": 2,
+      "part": "b",
+      "marks": 10,
+      "co": "CO2",
+      "text": "What do you mean by fixed cost and variable cost?",
+      "figures": [],
+      "keywords": [
+        "#CostCurves"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-fc-vc",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2024-q3a",
+      "exam_id": "hum-2024",
+      "section": "A",
+      "qno": 3,
+      "part": "a",
+      "marks": 25,
+      "co": "CO2",
+      "text": "The schedule is given below:\n\n| Goods 'X' | Goods 'Y' |\n| --- | --- |\n| 0 | 150 |\n| 50 | 140 |\n| 100 | 100 |\n| 140 | 50 |\n| 150 | 0 |\n\ni) Draw a production possibility curve from the given schedule.\nii) Explain the logicality of production when $X = 60, Y = 80$ and $X = 80, Y = 160$.",
+      "figures": [],
+      "keywords": [
+        "#ProductionPossibilityCurve"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-ppc",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2024-q3b",
+      "exam_id": "hum-2024",
+      "section": "A",
+      "qno": 3,
+      "part": "b",
+      "marks": 10,
+      "co": "CO3",
+      "text": "What is inflation? Explain the main causes of inflation.",
+      "figures": [],
+      "keywords": [
+        "#Inflation"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-inflation-causes",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2024-q4a",
+      "exam_id": "hum-2024",
+      "section": "A",
+      "qno": 4,
+      "part": "a",
+      "marks": 15,
+      "co": "CO3",
+      "text": "Explain the idea of factors of production.",
+      "figures": [],
+      "keywords": [
+        "#FactorsOfProduction"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-factors-prod",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2024-q4b",
+      "exam_id": "hum-2024",
+      "section": "A",
+      "qno": 4,
+      "part": "b",
+      "marks": 5,
+      "co": "CO3",
+      "text": "What is short-run and long-run production function?",
+      "figures": [],
+      "keywords": [
+        "#ProductionFunction"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2024-q4c",
+      "exam_id": "hum-2024",
+      "section": "A",
+      "qno": 4,
+      "part": "c",
+      "marks": 15,
+      "co": "CO4",
+      "text": "Define Saving, Investment, GNP, NNP, and Per Capita income.",
+      "figures": [],
+      "keywords": [
+        "#NationalIncome",
+        "#ConsumptionAndSaving"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2024-q5a",
+      "exam_id": "hum-2024",
+      "section": "B",
+      "qno": 5,
+      "part": "a",
+      "marks": 10,
+      "co": "CO1",
+      "text": "Define Accounting. Discuss the functions of Accounting.",
+      "figures": [],
+      "keywords": [
+        "#AccountingIntro"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-def-func",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2024-q5b",
+      "exam_id": "hum-2024",
+      "section": "B",
+      "qno": 5,
+      "part": "b",
+      "marks": 10,
+      "co": "CO1",
+      "text": "What do you mean by transaction? Describe the characteristics of transactions.",
+      "figures": [],
+      "keywords": [
+        "#Transactions"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-trans-char",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2024-q5c",
+      "exam_id": "hum-2024",
+      "section": "B",
+      "qno": 5,
+      "part": "c",
+      "marks": 15,
+      "co": "CO1",
+      "text": "Describe the steps in the accounting process.",
+      "figures": [],
+      "keywords": [
+        "#AccountingCycle"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-cycle",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2024-q6a",
+      "exam_id": "hum-2024",
+      "section": "B",
+      "qno": 6,
+      "part": "a",
+      "marks": 10,
+      "co": "CO2",
+      "text": "What is ledger? Why is ledger called the king of all accounts?",
+      "figures": [],
+      "keywords": [
+        "#LedgerTheory"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-ledger-king",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2024-q6b",
+      "exam_id": "hum-2024",
+      "section": "B",
+      "qno": 6,
+      "part": "b",
+      "marks": 25,
+      "co": "CO3",
+      "text": "From the following transactions, you are required to prepare necessary ledger accounts:\n\n- **2025 July-01:** Mr. Rafin invested cash TK 200,000.\n- **July-02:** Cash deposited into bank TK 50,000.\n- **July-03:** Advertisement expense paid by cheque TK 5,000.\n- **July-04:** Furniture purchase in cash TK 25,000.\n- **July-06:** Service provided and receive cash TK 40,000.\n- **July-07:** Utility bill received but not yet paid TK 1,000.\n- **July-10:** Utility bill paid in cash TK 1,000 transaction July 07.",
+      "figures": [],
+      "keywords": [
+        "#LedgerPreparation"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-ledger-prep",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2024-q7a",
+      "exam_id": "hum-2024",
+      "section": "B",
+      "qno": 7,
+      "part": "a",
+      "marks": 35,
+      "co": "CO2",
+      "text": "Mr. Rahman started a business on June 01, 2024. The following transactions occurred during June:\n\n- **2024 June-01:** Invested cash for the business TK 3,50,000.\n- **June-02:** Purchase a Delivery Van for the business in cash TK 40,000.\n- **June-03:** Equipment purchase for office use in cash TK 20,000.\n- **June-04:** A fee of TK 12,000 for the hauling goods is billed to a customer on account.\n- **June-05:** Cash received from customer transaction June 04.\n- **June-06:** Cash deposited into bank TK 45,000.\n- **June-07:** Repair expense paid by cheque TK 10,000.\n- **June-08:** Advertisement expense occurred in the Daily Bangladesh Pratidin on account TK 7,000.\n- **June-09:** Supplies purchase for office use in cash TK 9,000.\n- **June-10:** Advertisement bill paid by cheque transaction June 08.\n\n**Required:**\ni) Prepare journal.\nii) Prepare a tabular summary and show the effect on accounting equation. Mr. Rahman arrange the assets and liabilities are: Cash + Delivery Van + Equipment + Supplies = Accounts Payable + Rahman's Capital.",
+      "figures": [],
+      "keywords": [
+        "#JournalEntries",
+        "#AccountingEquation"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-journal-tabular",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2024-q8a",
+      "exam_id": "hum-2024",
+      "section": "B",
+      "qno": 8,
+      "part": "a",
+      "marks": 35,
+      "co": "CO4",
+      "text": "The following Trial Balance for ABC Company at the end of December 2023:\n\n**ABC Company — Trial Balance as on December, 2023**\n\n| Account Titles | Debit (TK) | Credit (TK) |\n| --- | --- | --- |\n| Cash | 400,000 | |\n| Accounts Receivable | 220,000 | |\n| Supplies | 120,000 | |\n| Prepaid insurance | 180,000 | |\n| Salaries expense | 480,000 | |\n| Equipment for office | 400,000 | |\n| Accumulated depreciation-office equipment | | 40,000 |\n| Accounts payable | | 60,000 |\n| Capital | | 800,000 |\n| Withdrawn | 160,000 | |\n| Service revenue | | 1,400,000 |\n| Advertisement expense | 80,000 | |\n| Rent expense | 180,000 | |\n| Miscellaneous expense | 80,000 | |\n| **Total** | **2,300,000** | **2,300,000** |\n\n**Additional information:**\ni) Salaries payable TK 20,000.\nii) Depreciation of the office equipment TK 30,000 for the year.\niii) Supplies on hand at December 31, 2023 TK 18,000.\n\n**Required:**\ni) Prepare a statement of comprehensive income for the year ended December 31, 2023.\nii) Prepare a statement of owner's Equity.\niii) Prepare a statement of Financial Position as on December 31, 2023.",
+      "figures": [],
+      "keywords": [
+        "#FinancialStatements"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-fin-stmt",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2023-q1",
+      "exam_id": "hum-2023",
+      "section": "A",
+      "qno": 1,
+      "part": "",
+      "marks": 35,
+      "co": "CO1",
+      "text": "Suppose, the market demand and market supply for commodity $X$ is given by the following equations:\n$$Q_{dx} = 132 - 8P_x$$\n$$Q_{sx} = 6 + 4P_x$$\n\ni) Find equilibrium price ($P_x$) and quantity ($Q_x$),\nii) What is the equilibrium $P_x$ and $Q_x$ if per unit tax $t = 4.5$ is applied on $X$?\niii) Elucidate on the factors that determine supplied quantity,\niv) Why does the demand curve slope move downward?\nv) Identify some exceptions to law of demand with example.",
+      "figures": [],
+      "keywords": [
+        "#MarketEquilibrium",
+        "#LawOfDemandSupply"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-eq-tax",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2023-q2a",
+      "exam_id": "hum-2023",
+      "section": "A",
+      "qno": 2,
+      "part": "a",
+      "marks": 5,
+      "co": "CO2",
+      "text": "Define Cross-price and Income-elasticity of demand.",
+      "figures": [],
+      "keywords": [
+        "#ElasticityOfDemand"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-elast-def",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2023-q2b",
+      "exam_id": "hum-2023",
+      "section": "A",
+      "qno": 2,
+      "part": "b",
+      "marks": 10,
+      "co": "CO2",
+      "text": "List the determinants that govern the size of the price-elasticity of demand.",
+      "figures": [],
+      "keywords": [
+        "#ElasticityOfDemand"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2023-q2c",
+      "exam_id": "hum-2023",
+      "section": "A",
+      "qno": 2,
+      "part": "c",
+      "marks": 20,
+      "co": "CO4",
+      "text": "Suppose the demand for Ali's cement is given by the following equation:\n$$Q_x = 20{,}000 - 5000P_x + 5I + 500P_c$$\nAssume, the initial values of $P_x$, $I$, and $P_c$ are \\$5, \\$10,000 and \\$6 respectively. Using the above information:\ni) determine what effect an increased price would have on total revenue,\nii) evaluate how sale of the cement would change during a period of rising income,\niii) assess the probable impact if competing producer would raise their price.\n\n*In the equation, $P_x =$ price charged for Ali's cement; $P_c =$ price charged for competing producer's cement; $I =$ income per capita.*",
+      "figures": [],
+      "keywords": [
+        "#ElasticityOfDemand"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-cement-demand",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2023-q3a",
+      "exam_id": "hum-2023",
+      "section": "A",
+      "qno": 3,
+      "part": "a",
+      "marks": 10,
+      "co": "CO1",
+      "text": "Explain the concept of Economics, Microeconomics, and Macroeconomics.",
+      "figures": [],
+      "keywords": [
+        "#EconomicsIntro"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-econ-intro",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2023-q3b",
+      "exam_id": "hum-2023",
+      "section": "A",
+      "qno": 3,
+      "part": "b",
+      "marks": 7,
+      "co": "CO1",
+      "text": "What are the factors of production? Mention the main functions of an entrepreneur.",
+      "figures": [],
+      "keywords": [
+        "#FactorsOfProduction"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-factors-prod",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2023-q3c",
+      "exam_id": "hum-2023",
+      "section": "A",
+      "qno": 3,
+      "part": "c",
+      "marks": 18,
+      "co": "CO3",
+      "text": "\"A rational producer will always produce in stage-2\" — analyze the statement.",
+      "figures": [],
+      "keywords": [
+        "#ProductionFunction"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2023-q4a",
+      "exam_id": "hum-2023",
+      "section": "A",
+      "qno": 4,
+      "part": "a",
+      "marks": 7,
+      "co": "CO4",
+      "text": "Define market. Show the differences between Monopolistic competition and monopoly.",
+      "figures": [],
+      "keywords": [
+        "#MonopolyAndMonopolistic"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-monopoly-vs-mc",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2023-q4b",
+      "exam_id": "hum-2023",
+      "section": "A",
+      "qno": 4,
+      "part": "b",
+      "marks": 18,
+      "co": "CO2",
+      "text": "What is short-run? For a given price, explain how do the perfect competitive firm choose the level of output that maximize profit.",
+      "figures": [],
+      "keywords": [
+        "#PerfectCompetition"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-pc-sr-eq",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2023-q4c",
+      "exam_id": "hum-2023",
+      "section": "A",
+      "qno": 4,
+      "part": "c",
+      "marks": 10,
+      "co": "CO3",
+      "text": "Define normal profit. At what stage, a firm should shut-down in perfect competition?",
+      "figures": [],
+      "keywords": [
+        "#PerfectCompetition"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-shutdown",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2023-q5a",
+      "exam_id": "hum-2023",
+      "section": "B",
+      "qno": 5,
+      "part": "a",
+      "marks": 10,
+      "co": "CO1",
+      "text": "Why is accounting called the language of business?",
+      "figures": [],
+      "keywords": [
+        "#AccountingIntro"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-lang-bus",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2023-q5b",
+      "exam_id": "hum-2023",
+      "section": "B",
+      "qno": 5,
+      "part": "b",
+      "marks": 10,
+      "co": "CO1",
+      "text": "What do you mean by accounting cycle? Discuss in brief each stage of the cycle.",
+      "figures": [],
+      "keywords": [
+        "#AccountingCycle"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-cycle",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2023-q5c",
+      "exam_id": "hum-2023",
+      "section": "B",
+      "qno": 5,
+      "part": "c",
+      "marks": 5,
+      "co": "CO3",
+      "text": "Explain the fundamental Accounting equation. Explain the influence of two transactions on the accounting equation.",
+      "figures": [],
+      "keywords": [
+        "#AccountingEquation"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-eq-def",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2023-q5d",
+      "exam_id": "hum-2023",
+      "section": "B",
+      "qno": 5,
+      "part": "d",
+      "marks": 10,
+      "co": "CO2",
+      "text": "Explain the main features of the Double Entry System of accounting.",
+      "figures": [],
+      "keywords": [
+        "#DoubleEntrySystem"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-double-entry",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2023-q6a",
+      "exam_id": "hum-2023",
+      "section": "B",
+      "qno": 6,
+      "part": "a",
+      "marks": 5,
+      "co": "CO1",
+      "text": "\"Accounting is the decision-making tools\" — explain.",
+      "figures": [],
+      "keywords": [
+        "#AccountingIntro"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2023-q6b",
+      "exam_id": "hum-2023",
+      "section": "B",
+      "qno": 6,
+      "part": "b",
+      "marks": 30,
+      "co": "CO1",
+      "text": "Kazi Firoz is a lawyer practicing in Dhaka Judge Court. He starts a sole proprietorship law firm in the name of Kazi Legal Services. During the first month of operation, April 2023, Kazi engages in the following transactions:\n\n- **April 1:** Kazi invested tk 200,000 of personal cash to start the business.\n- **April 2:** Purchase office supplies on account at a cost of tk 2,000.\n- **April 3:** Purchase furniture paying tk 60,000 in cash.\n- **April 4:** Deals a case for one client and receives cash of tk 6,000.\n- **April 5:** Paid tk 1,000 on the account payable transaction April 2.\n- **April 6:** Electricity paid in cash tk 500.\n- **April 7:** Pays tk 1,000 from personal funds for a personal trip to Rajshahi.\n- **April 8:** Kazi withdraws cash of tk 2,500 for personal use.\n\ni) Prepare journal (20 marks),\nii) Prepare Tabular Summary and show the effects on accounting equation (10 marks).",
+      "figures": [],
+      "keywords": [
+        "#JournalEntries",
+        "#AccountingEquation"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-journal-tabular",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2023-q7a",
+      "exam_id": "hum-2023",
+      "section": "B",
+      "qno": 7,
+      "part": "a",
+      "marks": 5,
+      "co": "CO2",
+      "text": "Discuss the limitations of the trial balance.",
+      "figures": [],
+      "keywords": [
+        "#TrialBalanceTheory"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-tb-limits",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2023-q7b",
+      "exam_id": "hum-2023",
+      "section": "B",
+      "qno": 7,
+      "part": "b",
+      "marks": 30,
+      "co": "CO2",
+      "text": "From the following transactions of M/S Karim & Sons, you are required to prepare necessary ledger accounts:\n\n- **2024 January 1:** M/S Karim & Sons invested tk 200,000 cash to start the business.\n- **January 2:** Cash deposited into bank tk 50,000.\n- **January 3:** Office supplies purchase in cash tk 4,000.\n- **January 4:** Furniture purchase for office use by cheque tk 20,000.\n- **January 5:** Advertisement bill received but not yet paid tk 5,000.\n- **January 6:** Advertisement bill paid by cheque transaction January 5.\n\nM/S Karim & Sons uses the chart of accounts: Cash – 101, Capital – 301, Bank – 110, Supplies – 120, Furniture – 130, Advertisement expense – 201, Accounts payable – 305.",
+      "figures": [],
+      "keywords": [
+        "#LedgerPreparation"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-ledger-prep",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2023-q8",
+      "exam_id": "hum-2023",
+      "section": "B",
+      "qno": 8,
+      "part": "",
+      "marks": 35,
+      "co": "CO3",
+      "text": "National Graphics Company was organized on January 1, 2023 by S. D. Rubel. At the end of the first 6 months of operations, the trial balance contained the following accounts:\n\n| Accounts' Titles | Debit (taka) | Credit (taka) |\n| --- | --- | --- |\n| Cash | 19,000 | |\n| Accounts receivable | 28,000 | |\n| Equipment | 90,000 | |\n| Insurance expense | 3,600 | |\n| Salaries expense | 60,000 | |\n| Supplies expense | 5,400 | |\n| Advertisement expense | 3,800 | |\n| Rent expense | 3,000 | |\n| Utilities expense | 3,400 | |\n| Notes payable | | 34,000 |\n| Accounts payable | | 18,000 |\n| S. D. Rubel, Capital | | 50,000 |\n| Graphic revenue | | 1,04,200 |\n| Consulting revenue | | 10,000 |\n| **Total** | **2,16,200** | **2,16,200** |\n\n**Additional data:**\na) Supplies on hand at 30 June 2023 tk 3,000.\nb) Depreciation charged on equipment for 6 months tk 2,000.\nc) Graphic revenue earned but unbilled at June 30 tk 4,000.\nd) Consulting fees are credited to revenue when received. At June 30, Consulting fees of tk 2,000 are unearned.\n\n**Instructions:**\ni) Prepare a statement of comprehensive income for 6 months, the period ended June 30, 2023,\nii) Prepare a statement of owner's equity, and\niii) Prepare a statement of financial position as on June 30, 2023.",
+      "figures": [],
+      "keywords": [
+        "#FinancialStatements"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-fin-stmt",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2022-q1a",
+      "exam_id": "hum-2022",
+      "section": "A",
+      "qno": 1,
+      "part": "a",
+      "marks": 35,
+      "co": "CO3",
+      "text": "Suppose, there are 10,000 identical individuals in the market for the commodity $x$ and the market demand equation is $Q_{dx} = (120{,}000 - 20{,}000P_x)$ and 1000 identical seller with the market supply equation is $Q_{sx} = 20{,}000P_x$.\n\ni) Define law of demand.\nii) What is price ceiling and floor price?\niii) Obtain equilibrium price and quantity.\niv) Explain the factors that affect the supply curve to shift.\nv) If the government imposes \\$1 tax per unit sold from each of the seller, what effect does this have on the equilibrium price and quantity?",
+      "figures": [],
+      "keywords": [
+        "#MarketEquilibrium",
+        "#LawOfDemandSupply"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-eq-tax",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2022-q2a",
+      "exam_id": "hum-2022",
+      "section": "A",
+      "qno": 2,
+      "part": "a",
+      "marks": 15,
+      "co": "CO2",
+      "text": "Define law of demand. Why the demand curve is downward slopping?",
+      "figures": [],
+      "keywords": [
+        "#LawOfDemandSupply"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-law-demand",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2022-q2b",
+      "exam_id": "hum-2022",
+      "section": "A",
+      "qno": 2,
+      "part": "b",
+      "marks": 20,
+      "co": "CO4",
+      "text": "\"Karim Brothers\" is a producer of cement. The corporation hired an economist to determine the demand for its cement. After months of hard work, the economist informed that the demand for the firm's cement is given by the following equation:\n$$Q_x = 20{,}000 - 5{,}000P_x + 5I + 500P_c$$\nwhere, $P_x =$ Price charged for Karim's cement; $I =$ Income per capita; $P_c =$ Price charged for competing producer's cement.\n\nAssume, the initial values of $P_x$, $I$ and $P_c$ are \\$5, \\$10,000 and \\$6 respectively. Using the above information, the MD wanted to determine:\ni) What effect a price increase would have on total revenue?\nii) Evaluate how sale of the cement would change during a period of rising incomes.\niii) Assess the probable impact if competing producer would raise their price?",
+      "figures": [],
+      "keywords": [
+        "#ElasticityOfDemand"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-cement-demand",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2022-q3a",
+      "exam_id": "hum-2022",
+      "section": "A",
+      "qno": 3,
+      "part": "a",
+      "marks": 10,
+      "co": "CO3",
+      "text": "Define unemployment. Explain various types of unemployment.",
+      "figures": [],
+      "keywords": [
+        "#Inflation"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2022-q3b",
+      "exam_id": "hum-2022",
+      "section": "A",
+      "qno": 3,
+      "part": "b",
+      "marks": 15,
+      "co": "CO1",
+      "text": "Define national income and personal disposable income. Make a comparative analysis among different methods of national income.",
+      "figures": [],
+      "keywords": [
+        "#NationalIncome"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2022-q3c",
+      "exam_id": "hum-2022",
+      "section": "A",
+      "qno": 3,
+      "part": "c",
+      "marks": 10,
+      "co": "CO1",
+      "text": "\"Rising bank rate\" — how does the central bank combat inflation?",
+      "figures": [],
+      "keywords": [
+        "#MonetaryPolicy",
+        "#Inflation"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-bank-rate",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2022-q4a",
+      "exam_id": "hum-2022",
+      "section": "A",
+      "qno": 4,
+      "part": "a",
+      "marks": 5,
+      "co": "CO4",
+      "text": "Distinguish between monopolistic competition and monopoly.",
+      "figures": [],
+      "keywords": [
+        "#MonopolyAndMonopolistic"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-monopoly-vs-mc",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2022-q4b",
+      "exam_id": "hum-2022",
+      "section": "A",
+      "qno": 4,
+      "part": "b",
+      "marks": 20,
+      "co": "CO1",
+      "text": "What do you understand by perfect competition market? Show with the aid of a graph the short-run equilibrium of a firm in perfect competition.",
+      "figures": [],
+      "keywords": [
+        "#PerfectCompetition"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-pc-sr-eq",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2022-q4c",
+      "exam_id": "hum-2022",
+      "section": "A",
+      "qno": 4,
+      "part": "c",
+      "marks": 10,
+      "co": "CO1",
+      "text": "What is the point do you think a firm should shut-down?",
+      "figures": [],
+      "keywords": [
+        "#PerfectCompetition"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-shutdown",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2022-q5a",
+      "exam_id": "hum-2022",
+      "section": "B",
+      "qno": 5,
+      "part": "a",
+      "marks": 10,
+      "co": "CO1",
+      "text": "What is accounting? Who are the users of accounting information?",
+      "figures": [],
+      "keywords": [
+        "#AccountingIntro"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-users",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2022-q5b",
+      "exam_id": "hum-2022",
+      "section": "B",
+      "qno": 5,
+      "part": "b",
+      "marks": 10,
+      "co": "CO2",
+      "text": "Identify and describe the steps in the accounting cycle.",
+      "figures": [],
+      "keywords": [
+        "#AccountingCycle"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-cycle",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2022-q5c",
+      "exam_id": "hum-2022",
+      "section": "B",
+      "qno": 5,
+      "part": "c",
+      "marks": 5,
+      "co": "CO1",
+      "text": "Write down the rules of \"debit\" and \"credit\" of account.",
+      "figures": [],
+      "keywords": [
+        "#DoubleEntrySystem"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-debit-credit",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2022-q5d",
+      "exam_id": "hum-2022",
+      "section": "B",
+      "qno": 5,
+      "part": "d",
+      "marks": 10,
+      "co": "CO1",
+      "text": "How can you use your accounting knowledge as a computer science engineer?",
+      "figures": [],
+      "keywords": [
+        "#AccountingIntro"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-cse",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2022-q6a",
+      "exam_id": "hum-2022",
+      "section": "B",
+      "qno": 6,
+      "part": "a",
+      "marks": 35,
+      "co": "CO2",
+      "text": "On 1st January Mr. Aman started a business with cash Tk 300,000 and furniture worth Tk 80,000. Other transactions are as follows:\n\n- **2022 January 1:** Office rent paid in cash Tk 15,000.\n- **January 3:** Cash deposited into bank Tk 60,000.\n- **January 4:** An advertisement bill received but not yet paid Tk 6,000.\n- **January 5:** Office supplies purchase in cash Tk 4,000.\n- **January 7:** Advertisement bill paid by cheque (January 4).\n- **January 8:** Hired an office assistant for the month of salary Tk 14,000.\n- **January 9:** Utility bill received and paid in cash Tk 700.\n- **January 10:** Insurance premium paid in cash Tk 2,000.\n- **January 12:** Cash withdrawn from business for owner's personal use Tk 12,000.\n\n**Required:**\ni) Prepare journal.\nii) Prepare a tabular summary and show the effects on accounting equation.",
+      "figures": [],
+      "keywords": [
+        "#JournalEntries",
+        "#AccountingEquation"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-journal-tabular",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2022-q7a",
+      "exam_id": "hum-2022",
+      "section": "B",
+      "qno": 7,
+      "part": "a",
+      "marks": 10,
+      "co": "CO2",
+      "text": "Define ledger. What purpose is served by ledger?",
+      "figures": [],
+      "keywords": [
+        "#LedgerTheory"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-ledger-purpose",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2022-q7b",
+      "exam_id": "hum-2022",
+      "section": "B",
+      "qno": 7,
+      "part": "b",
+      "marks": 5,
+      "co": "CO2",
+      "text": "What are the limitations of trial balance?",
+      "figures": [],
+      "keywords": [
+        "#TrialBalanceTheory"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-tb-limits",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2022-q7c",
+      "exam_id": "hum-2022",
+      "section": "B",
+      "qno": 7,
+      "part": "c",
+      "marks": 20,
+      "co": "CO4",
+      "text": "From the following ledger balances of M/S Rahman & Sons, you are required to prepare a trial balance as on December 31, 2022:\n\nCash — Tk 5,000; Accounts receivable — Tk 20,000; Supplies — Tk 500; Equipment — Tk 35,000; Accumulated depreciation – Equipment — Tk 2,500; Building — Tk 45,000; Accumulated depreciation – Building — Tk 7,000; Accounts payable — Tk 12,000; Salary payable — Tk 4,000; Unearned service revenue — Tk 2,500; Capital M/S Rahman — Tk 85,000; Withdrawn Rahman — Tk 8,000; Service revenue — Tk 48,000; Salaries expense — Tk 16,000; Rent expense — Tk 8,000; Supplies expense — Tk 4,000; Advertisement expense — Tk 5,000; Depreciation expense – Equipment — Tk 5,000; Depreciation expense – Building — Tk 6,000; Miscellaneous expense — Tk 3,000.",
+      "figures": [],
+      "keywords": [
+        "#TrialBalancePreparation"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-tb-prep",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2022-q8a",
+      "exam_id": "hum-2022",
+      "section": "B",
+      "qno": 8,
+      "part": "a",
+      "marks": 35,
+      "co": "CO4",
+      "text": "Mr. Amin began operations as a private investigator on 1st January 2020. The trial balance for Amin at March 31 is as follows (for the quarter ending):\n\n| Account Titles | Debit (Tk) | Credit (Tk) |\n| --- | --- | --- |\n| Cash | 14,400 | |\n| Account receivable | 7,620 | |\n| Supplies | 1,250 | |\n| Prepaid insurance | 4,400 | |\n| Equipment | 38,000 | |\n| Notes payable | | 14,000 |\n| Accounts payable | | 14,350 |\n| Capital, Amin | | 28,000 |\n| Drawing, Amin | 1,600 | |\n| Service revenue | | 17,620 |\n| Salaries expense | 2,200 | |\n| Travel expense | 2,000 | |\n| Rent expense | 2,200 | |\n| Miscellaneous | 300 | |\n| **Total** | **73,970** | **73,970** |\n\n**Additional information:**\ni) Supplies on hand at March 31, Tk 650.\nii) Depreciation on equipment is Tk 500 per quarter.\niii) Insurance expires at the rate of Tk 250 per month.\niv) Service provided but unbilled at March 31, Tk 950.\n\n**Required:**\ni) Prepare a statement of comprehensive income for the quarter ended March 31, 2020.\nii) Prepare owner's equity statement.\niii) Prepare a statement of financial position as on March 2020.",
+      "figures": [],
+      "keywords": [
+        "#FinancialStatements"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-fin-stmt",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q1a",
+      "exam_id": "hum-2021",
+      "section": "A",
+      "qno": 1,
+      "part": "a",
+      "marks": 10,
+      "co": "",
+      "text": "What are the central economic problems of any economy?",
+      "figures": [],
+      "keywords": [
+        "#CentralEconomicProblems"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-central-probs",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q1b",
+      "exam_id": "hum-2021",
+      "section": "A",
+      "qno": 1,
+      "part": "b",
+      "marks": 10,
+      "co": "",
+      "text": "Explain opportunity cost with the help of production possibility curve.",
+      "figures": [],
+      "keywords": [
+        "#ProductionPossibilityCurve"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-ppc",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q1c",
+      "exam_id": "hum-2021",
+      "section": "A",
+      "qno": 1,
+      "part": "c",
+      "marks": 15,
+      "co": "",
+      "text": "Draw a demand curve by a demand function i.e. $Q = \\frac{12}{P}$ and find elasticity of demand at any point of it.",
+      "figures": [],
+      "keywords": [
+        "#ElasticityOfDemand",
+        "#LawOfDemandSupply"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-demand-hyperbola",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q2a",
+      "exam_id": "hum-2021",
+      "section": "A",
+      "qno": 2,
+      "part": "a",
+      "marks": 10,
+      "co": "",
+      "text": "Explain with the help of a diagram, how a producer gets maximum output with a given cost.",
+      "figures": [],
+      "keywords": [
+        "#ProductionFunction"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q2b",
+      "exam_id": "hum-2021",
+      "section": "A",
+      "qno": 2,
+      "part": "b",
+      "marks": 15,
+      "co": "",
+      "text": "How does a perfect competitive firm achieve equilibrium in the short run?",
+      "figures": [],
+      "keywords": [
+        "#PerfectCompetition"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-pc-sr-eq",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q2c",
+      "exam_id": "hum-2021",
+      "section": "A",
+      "qno": 2,
+      "part": "c",
+      "marks": 10,
+      "co": "",
+      "text": "Explain TFC & TVC.",
+      "figures": [],
+      "keywords": [
+        "#CostCurves"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-fc-vc",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q3a",
+      "exam_id": "hum-2021",
+      "section": "A",
+      "qno": 3,
+      "part": "a",
+      "marks": 10,
+      "co": "",
+      "text": "Distinguish between GDP & GNP.",
+      "figures": [],
+      "keywords": [
+        "#NationalIncome"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q3b",
+      "exam_id": "hum-2021",
+      "section": "A",
+      "qno": 3,
+      "part": "b",
+      "marks": 15,
+      "co": "",
+      "text": "What GDP deflator? Why do the economists prefer real GDP as a measure of economic well-being?",
+      "figures": [],
+      "keywords": [
+        "#RealVsNominalGDP"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-real-gdp",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q3c",
+      "exam_id": "hum-2021",
+      "section": "A",
+      "qno": 3,
+      "part": "c",
+      "marks": 10,
+      "co": "",
+      "text": "Describe the circular flow of National Income.",
+      "figures": [],
+      "keywords": [
+        "#RealVsNominalGDP"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-circular-flow",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q4a",
+      "exam_id": "hum-2021",
+      "section": "A",
+      "qno": 4,
+      "part": "a",
+      "marks": 15,
+      "co": "",
+      "text": "\"The main problem of economics is the application of scarce resources to solve unlimited problems\" — discuss.",
+      "figures": [],
+      "keywords": [
+        "#CentralEconomicProblems"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-central-probs",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q4b",
+      "exam_id": "hum-2021",
+      "section": "A",
+      "qno": 4,
+      "part": "b",
+      "marks": 20,
+      "co": "",
+      "text": "What is monetary policy? Explain the instruments of monetary policy.",
+      "figures": [],
+      "keywords": [
+        "#MonetaryPolicy"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q5a",
+      "exam_id": "hum-2021",
+      "section": "B",
+      "qno": 5,
+      "part": "a",
+      "marks": 15,
+      "co": "",
+      "text": "What is meant by accounting cycle? Describe the steps of accounting cycle.",
+      "figures": [],
+      "keywords": [
+        "#AccountingCycle"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-cycle",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q5b",
+      "exam_id": "hum-2021",
+      "section": "B",
+      "qno": 5,
+      "part": "b",
+      "marks": 10,
+      "co": "",
+      "text": "Describe the characteristics of transaction.",
+      "figures": [],
+      "keywords": [
+        "#Transactions"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-trans-char",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q5c",
+      "exam_id": "hum-2021",
+      "section": "B",
+      "qno": 5,
+      "part": "c",
+      "marks": 5,
+      "co": "",
+      "text": "State the rules for determining debit and credit.",
+      "figures": [],
+      "keywords": [
+        "#DoubleEntrySystem"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-debit-credit",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q5d",
+      "exam_id": "hum-2021",
+      "section": "B",
+      "qno": 5,
+      "part": "d",
+      "marks": 5,
+      "co": "",
+      "text": "Who are the users of accounting information?",
+      "figures": [],
+      "keywords": [
+        "#AccountingIntro"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-users",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q6",
+      "exam_id": "hum-2021",
+      "section": "B",
+      "qno": 6,
+      "part": "",
+      "marks": 35,
+      "co": "",
+      "text": "On 1st January 2021 Mr. Mamun established the ABC travel Agency. The following transactions were completed during the month:\n\n- **2021 January-1:** Mr. Mamun invested cash TK 2,00,000 in the name of Agency.\n- **January-2:** Paid TK 5,000 cash for January office rent.\n- **January-3:** Purchased office equipment for TK 25,000 cash.\n- **January-4:** Incurred advertising expenses of TK 3,000 in the \"Daily Ittefaq\" on account.\n- **January-5:** Paid TK 6,000 cash for office supplies.\n- **January-6:** Earned TK 1,00,000 for service rendered: cash received TK 40,000 from customers and the balance of TK 60,000 is billed to customers on account.\n- **January-8:** Paid the \"Daily Ittefaq\" amount due in transaction January 4.\n- **January-9:** Withdrew cash TK 4,000 for personal use.\n- **January-10:** Paid salaries to employees TK 15,000.\n- **January-12:** Received TK 60,000 in cash from customers who have previously been billed in transaction January 6.\n\n**Required:**\na) Prepare journal (20 marks).\nb) Prepare a tabular analysis of the transactions using the following column headings: Cash; Accounts receivable; Supplies; Office equipment; Accounts payable; and Mamun's capital (15 marks).",
+      "figures": [],
+      "keywords": [
+        "#JournalEntries",
+        "#AccountingEquation"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-journal-tabular",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q7a",
+      "exam_id": "hum-2021",
+      "section": "B",
+      "qno": 7,
+      "part": "a",
+      "marks": 5,
+      "co": "",
+      "text": "How does a Trial Balance differ from a Balance Sheet?",
+      "figures": [],
+      "keywords": [
+        "#TrialBalanceTheory"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q7b",
+      "exam_id": "hum-2021",
+      "section": "B",
+      "qno": 7,
+      "part": "b",
+      "marks": 10,
+      "co": "",
+      "text": "Describe the errors that cannot be detected by a trial balance.",
+      "figures": [],
+      "keywords": [
+        "#TrialBalanceTheory"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-tb-errors",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q7c",
+      "exam_id": "hum-2021",
+      "section": "B",
+      "qno": 7,
+      "part": "c",
+      "marks": 20,
+      "co": "",
+      "text": "From the following ledger balances of STAR service, prepare a Trial Balance as on 31st December 2020:\n\nCash — TK 6,000; Prepaid Insurance — TK 6,600; Office Equipment — TK 2,800; Machine — TK 1,36,000; Depreciation expense — TK 2,100; Accounts Receivable — TK 1,200; Accumulated dep. – office equipment — TK 100; Capital — TK 72,000; Accumulated depreciation – machine — TK 2,000; Fees earned — TK 23,600; Notes payable — TK 60,000; Unearned fees — TK 10,500; Salaries expense — TK 11,500; Advertising expense — TK 800; Gas and Oil expense — TK 2,100; Interest expense — TK 700; Salaries payable — TK 1,500; Insurance expense — TK 600; Interest payable — TK 700.",
+      "figures": [],
+      "keywords": [
+        "#TrialBalancePreparation"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-tb-prep",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2021-q8",
+      "exam_id": "hum-2021",
+      "section": "B",
+      "qno": 8,
+      "part": "",
+      "marks": 35,
+      "co": "",
+      "text": "The unadjusted trial balance of Vasan construction as on December 31, 2020 is presented below:\n\n**VASAN CONSTRUCTION — Trial Balance as on 31st December 2020**\n\n| Accounts Titles | Debit (TK) | Credit (TK) |\n| --- | --- | --- |\n| Cash | 12,000 | |\n| Accounts Receivable | 24,000 | |\n| Supplies | 18,800 | |\n| Prepaid Insurance | 12,400 | |\n| Equipment | 1,62,000 | |\n| Accumulated depreciation – equipment | | 40,500 |\n| Accounts payable | | 9,600 |\n| Long term notes payable | | 30,000 |\n| Vasan's capital | | 76,000 |\n| Vasan's Drawings | 72,000 | |\n| Construction fees earned | | 2,80,000 |\n| Wages | 82,000 | |\n| Interest expense | 3,000 | |\n| Rent expense | 26,400 | |\n| Property tax expense | 10,000 | |\n| Repair expense | 5,700 | |\n| Utilities expense | 7,800 | |\n| **Total** | **4,36,100** | **4,36,100** |\n\n**Additional data:**\ni) Supplies used during the year TK 12,800.\nii) The balance of prepaid insurance on December 31, 2020 TK 4,400.\niii) Annual depreciation on equipment is TK 14,000.\niv) The December utilities expense of TK 8,000 was not included in the trial balance because the bill arrived after it was prepared.\nv) Make allowance for doubtful debts @ 5% on accounts receivable.\n\n**Required:**\na) Prepare the comprehensive income statement for the year ended December 31, 2020.\nb) Prepare owner's equity statement and\nc) Prepare the financial position as on 31-12-2020.",
+      "figures": [],
+      "keywords": [
+        "#FinancialStatements"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-fin-stmt",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2020-q1a",
+      "exam_id": "hum-2020",
+      "section": "A",
+      "qno": 1,
+      "part": "a",
+      "marks": 15,
+      "co": "",
+      "text": "In disasters like COVID-19, price gauging leads to looting — Explain in light of laws of demand and supply.",
+      "figures": [],
+      "keywords": [
+        "#LawOfDemandSupply",
+        "#MarketEquilibrium"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2020-q1b",
+      "exam_id": "hum-2020",
+      "section": "A",
+      "qno": 1,
+      "part": "b",
+      "marks": 15,
+      "co": "",
+      "text": "Monetary policy becomes ineffective in 'liquidity trap' situation — Analyze.",
+      "figures": [],
+      "keywords": [
+        "#MonetaryPolicy"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2020-q2a",
+      "exam_id": "hum-2020",
+      "section": "A",
+      "qno": 2,
+      "part": "a",
+      "marks": 15,
+      "co": "",
+      "text": "'Supply creates its own demand' — Examine critically.",
+      "figures": [],
+      "keywords": [
+        "#LawOfDemandSupply"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2020-q2b",
+      "exam_id": "hum-2020",
+      "section": "A",
+      "qno": 2,
+      "part": "b",
+      "marks": 15,
+      "co": "",
+      "text": "Export diversification and international trade policy — What limitations do Bangladesh have?",
+      "figures": [],
+      "keywords": [
+        "#InternationalTrade"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2020-q3a",
+      "exam_id": "hum-2020",
+      "section": "A",
+      "qno": 3,
+      "part": "a",
+      "marks": 10,
+      "co": "",
+      "text": "Establish relationship between APC and MPC in short-run and in long-run.",
+      "figures": [],
+      "keywords": [
+        "#ConsumptionAndSaving"
+      ],
+      "type": "proof",
+      "repeat_group": "rg-apc-mpc",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2020-q3b",
+      "exam_id": "hum-2020",
+      "section": "A",
+      "qno": 3,
+      "part": "b",
+      "marks": 10,
+      "co": "",
+      "text": "'True inflation begins after full employment' — Argue.",
+      "figures": [],
+      "keywords": [
+        "#Inflation"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2020-q3c",
+      "exam_id": "hum-2020",
+      "section": "A",
+      "qno": 3,
+      "part": "c",
+      "marks": 10,
+      "co": "",
+      "text": "Briefly discuss circular flow of national income in the perspective of Bangladesh.",
+      "figures": [],
+      "keywords": [
+        "#RealVsNominalGDP"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-circular-flow",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2020-q4a",
+      "exam_id": "hum-2020",
+      "section": "B",
+      "qno": 4,
+      "part": "a",
+      "marks": 12,
+      "co": "",
+      "text": "Define accounting. State the functions of accounting.",
+      "figures": [],
+      "keywords": [
+        "#AccountingIntro"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-def-func",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2020-q4b",
+      "exam_id": "hum-2020",
+      "section": "B",
+      "qno": 4,
+      "part": "b",
+      "marks": 10,
+      "co": "",
+      "text": "Define transaction. Discuss the features of transactions.",
+      "figures": [],
+      "keywords": [
+        "#Transactions"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-trans-char",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2020-q4c",
+      "exam_id": "hum-2020",
+      "section": "B",
+      "qno": 4,
+      "part": "c",
+      "marks": 8,
+      "co": "",
+      "text": "What is accounting equation? Describe the elements of accounting equation.",
+      "figures": [],
+      "keywords": [
+        "#AccountingEquation"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-eq-def",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2020-q5a",
+      "exam_id": "hum-2020",
+      "section": "B",
+      "qno": 5,
+      "part": "a",
+      "marks": 5,
+      "co": "",
+      "text": "What do you mean by trial balance?",
+      "figures": [],
+      "keywords": [
+        "#TrialBalanceTheory"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2020-q5b",
+      "exam_id": "hum-2020",
+      "section": "B",
+      "qno": 5,
+      "part": "b",
+      "marks": 10,
+      "co": "",
+      "text": "What are the errors that can't be detected by the trial balance?",
+      "figures": [],
+      "keywords": [
+        "#TrialBalanceTheory"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-tb-errors",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2020-q5c",
+      "exam_id": "hum-2020",
+      "section": "B",
+      "qno": 5,
+      "part": "c",
+      "marks": 15,
+      "co": "",
+      "text": "The following accounts are taken from the ledger of Himaloy Trading Company at December 31, 2019:\n\n| Name of accounts | Tk. |\n| --- | --- |\n| Cash at bank | 43,400 |\n| Sales return | 2,800 |\n| Sales | 48,500 |\n| Depreciation | 700 |\n| Allowance for bad debit | 31,000 |\n| Accumulated depreciation | 19,500 |\n| Advance paid salaries | 31,100 |\n| Interest received | 67,000 |\n| Rent Receivable | 27,550 |\n| Motor car | 41,500 |\n| Profit on sale of furniture | 11,250 |\n| Bills Payable | 20,250 |\n| Income tax expense | 26,700 |\n| Loss on fire | 2,650 |\n| Goodwill | 21,100 |\n\nPrepare a trial balance.",
+      "figures": [],
+      "keywords": [
+        "#TrialBalancePreparation"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-tb-prep",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2020-q6a",
+      "exam_id": "hum-2020",
+      "section": "B",
+      "qno": 6,
+      "part": "a",
+      "marks": 30,
+      "co": "",
+      "text": "The trial balance for M. Rahman and Co. on June 30, 2019, the accounting period ended:\n\n**M. Rahman and Co. — Trial balance as on June 30, 2019**\n\n| Account Titles | Debit (Taka) | Credit (Taka) |\n| --- | --- | --- |\n| Cash | 14,400 | |\n| Accounts receivable | 7,620 | |\n| Supplies | 1,250 | |\n| Prepaid insurance | 4,400 | |\n| Equipment | 38,000 | |\n| Notes payable | | 14,000 |\n| Capital | | 28,000 |\n| Drawing | 1,600 | |\n| Service revenue | | 17,620 |\n| Salaries expense | 2,200 | |\n| Travel expense | 2,000 | |\n| Rent expense | 2,200 | |\n| Miscellaneous expense | 300 | |\n| Accounts payable | | 14,350 |\n| **Total** | **73,950** | **73,950** |\n\n**Additional information:**\ni) Supplies on hand total Tk. 650.\nii) Depreciation is Tk. 500 for six months.\niii) Insurance expired at the rate of Tk. 250 per month.\niv) Service provided but unbilled at June 30, total Tk. 950.\n\n**Instructions:**\ni) Prepare a statement of comprehensive income for the period ended June 30, 2019 (for six months).\nii) Prepare owner's equity statement.\niii) Prepare a statement of financial position.",
+      "figures": [],
+      "keywords": [
+        "#FinancialStatements"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-fin-stmt",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2019-q1a",
+      "exam_id": "hum-2019",
+      "section": "A",
+      "qno": 1,
+      "part": "a",
+      "marks": 10,
+      "co": "",
+      "text": "Define production possibilities frontier (PPF). Use a PPF to illustrate society's trade-off between a clean environment and high income.",
+      "figures": [],
+      "keywords": [
+        "#ProductionPossibilityCurve"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-ppc",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2019-q1b",
+      "exam_id": "hum-2019",
+      "section": "A",
+      "qno": 1,
+      "part": "b",
+      "marks": 10,
+      "co": "",
+      "text": "Explain the determinants of supply.",
+      "figures": [],
+      "keywords": [
+        "#LawOfDemandSupply"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2019-q1c",
+      "exam_id": "hum-2019",
+      "section": "A",
+      "qno": 1,
+      "part": "c",
+      "marks": 15,
+      "co": "",
+      "text": "There are 10,000 identical individuals in the market for commodity $X$, each with a demand equation is given by $Q_{dx} = 8 - 2P_x$ and 1,000 identical producers of commodity $X$, each with a supply equation is given by $Q_{sx} = 20P_x$.\n\ni) Obtain equilibrium price and quantity.\nNow, if the government decides to collect a sales tax of \\$2 per unit sold from each of the 1,000 sellers:\nii) What effect does this have on the equilibrium price and quantity?\niii) What is the total amount of tax?",
+      "figures": [],
+      "keywords": [
+        "#MarketEquilibrium"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-eq-tax",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2019-q2a",
+      "exam_id": "hum-2019",
+      "section": "A",
+      "qno": 2,
+      "part": "a",
+      "marks": 10,
+      "co": "",
+      "text": "Define price-elasticity of demand. Is the price-elasticity of demand for \"sports shoe\" greater than the price elasticity of demand for \"aluminum\"? Why? What general rule infer from this?",
+      "figures": [],
+      "keywords": [
+        "#ElasticityOfDemand"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2019-q2b",
+      "exam_id": "hum-2019",
+      "section": "A",
+      "qno": 2,
+      "part": "b",
+      "marks": 5,
+      "co": "",
+      "text": "What is the income elasticity of demand?",
+      "figures": [],
+      "keywords": [
+        "#ElasticityOfDemand"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-elast-def",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2019-q2c",
+      "exam_id": "hum-2019",
+      "section": "A",
+      "qno": 2,
+      "part": "c",
+      "marks": 20,
+      "co": "",
+      "text": "The 'Asus' is a producer of computer. The corporation hires an economist to determine the demand for its product. After months of hard work, the analyst inform the company that the demand for the firm's computer is given by the following equation:\n$$Q_x = 12{,}000 - 5{,}000P_x + 5I + 500P_c$$\nAssume that the initial values of $P_x$, $I$, and $P_c$ are \\$5, \\$10,000 and \\$6 respectively. Using the above information, the company's manager wants to determine:\ni) What effect a price increase would have on the total revenue (TR)?\nii) How sales of the computer would change during a period of rising incomes.\niii) Assess the probable impact if the competing producers would raise their computer price.",
+      "figures": [],
+      "keywords": [
+        "#ElasticityOfDemand"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-cement-demand",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2019-q3a",
+      "exam_id": "hum-2019",
+      "section": "A",
+      "qno": 3,
+      "part": "a",
+      "marks": 5,
+      "co": "",
+      "text": "Define personal income and disposable income.",
+      "figures": [],
+      "keywords": [
+        "#NationalIncome"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2019-q3b",
+      "exam_id": "hum-2019",
+      "section": "A",
+      "qno": 3,
+      "part": "b",
+      "marks": 15,
+      "co": "",
+      "text": "What are the main causes of inflation in developing countries? Explain.",
+      "figures": [],
+      "keywords": [
+        "#Inflation"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-inflation-causes",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2019-q3c",
+      "exam_id": "hum-2019",
+      "section": "A",
+      "qno": 3,
+      "part": "c",
+      "marks": 15,
+      "co": "",
+      "text": "Explain the cost-benefit analysis of a project.",
+      "figures": [],
+      "keywords": [
+        "#CostBenefitAnalysis"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2019-q4a",
+      "exam_id": "hum-2019",
+      "section": "A",
+      "qno": 4,
+      "part": "a",
+      "marks": 5,
+      "co": "",
+      "text": "Explain, Total cost = Fixed cost + Variable cost.",
+      "figures": [],
+      "keywords": [
+        "#CostCurves"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-fc-vc",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2019-q4b",
+      "exam_id": "hum-2019",
+      "section": "A",
+      "qno": 4,
+      "part": "b",
+      "marks": 20,
+      "co": "",
+      "text": "Define short-run. Explain short-run equilibrium of a firm under perfect competition.",
+      "figures": [],
+      "keywords": [
+        "#PerfectCompetition"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-pc-sr-eq",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2019-q4c",
+      "exam_id": "hum-2019",
+      "section": "A",
+      "qno": 4,
+      "part": "c",
+      "marks": 10,
+      "co": "",
+      "text": "What are the properties of a perfect competition market? Explain the shut-down position of a firm under perfect competition.",
+      "figures": [],
+      "keywords": [
+        "#PerfectCompetition"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-shutdown",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2019-q5a",
+      "exam_id": "hum-2019",
+      "section": "B",
+      "qno": 5,
+      "part": "a",
+      "marks": 10,
+      "co": "",
+      "text": "Discuss the various concepts/principles of accounting.",
+      "figures": [],
+      "keywords": [
+        "#AccountingPrinciples"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2019-q5b",
+      "exam_id": "hum-2019",
+      "section": "B",
+      "qno": 5,
+      "part": "b",
+      "marks": 10,
+      "co": "",
+      "text": "What is accounting cycle? Describe the steps of accounting cycle.",
+      "figures": [],
+      "keywords": [
+        "#AccountingCycle"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-cycle",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2019-q5c",
+      "exam_id": "hum-2019",
+      "section": "B",
+      "qno": 5,
+      "part": "c",
+      "marks": 10,
+      "co": "",
+      "text": "Define transaction. Discuss the characteristics of transaction.",
+      "figures": [],
+      "keywords": [
+        "#Transactions"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-trans-char",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2019-q5d",
+      "exam_id": "hum-2019",
+      "section": "B",
+      "qno": 5,
+      "part": "d",
+      "marks": 5,
+      "co": "",
+      "text": "Describe the rules of \"debit\" and \"credit\" of account.",
+      "figures": [],
+      "keywords": [
+        "#DoubleEntrySystem"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-debit-credit",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2019-q6",
+      "exam_id": "hum-2019",
+      "section": "B",
+      "qno": 6,
+      "part": "",
+      "marks": 35,
+      "co": "",
+      "text": "Runa Akter decides to open a computer programming service which she names DigiCom technology on September 1, 2018. During the first month of operations, the following transactions occurred:\n\n- **September 1:** Runa invested Tk. 1,50,000 cash in the business.\n- **September 2:** DigiCom purchases computer equipment for 70,000 cash.\n- **September 3:** DigiCom purchased computer paper (supplies) for Tk. 16,000 from Asad Supply Company on account.\n- **September 4:** DigiCom receives Tk. 16,000 cash from customers for programming services it has provided.\n- **September 5:** DigiCom receives a bill for Tk. 2,500 from the Daily News for advertising on account.\n- **September 6:** DigiCom provides Tk. 35,000 of programming services for customers. Cash of Tk. 15,000 is received from customers and the balance of Tk. 20,000 is billed on account.\n- **September 7:** Expenses paid in cash for September are store rent Tk. 6,000, salaries of employees Tk. 9,000 and utilities Tk. 2,000.\n- **September 8:** DigiCom pays Tk. 2,500 Daily News advertising bill in cash (transaction September 5).\n- **September 9:** The sum of Tk. 16,000 in cash is received from customers who have previously been billed for services in transaction September 6.\n- **September 10:** Runa Akter withdraw Tk. 13,000 cash from the business for personal use.\n\nFrom the above information:\ni) Prepare a tabulate summary of transactions (15 marks).\nii) Journalize the above transactions (20 marks).",
+      "figures": [],
+      "keywords": [
+        "#AccountingEquation",
+        "#JournalEntries"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-journal-tabular",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2019-q7",
+      "exam_id": "hum-2019",
+      "section": "B",
+      "qno": 7,
+      "part": "",
+      "marks": 35,
+      "co": "",
+      "text": "IT center was started by Tanni in a small shopping center, in a first week of operation, she completed the following transactions:\n\n- **2019 June 1:** Deposited Tk. 70,000 cash in account in the name of company to start the business.\n- **June 2:** Paid current month rent Tk. 9,000 cash.\n- **June 3:** Purchase store equipment on credit/on account Tk. 36,000.\n- **June 4:** Purchased supplies for cash Tk. 17,000.\n- **June 5:** Received revenue Tk. 8,000 cash for service provided.\n- **June 6:** Service provided on account Tk. 7,000.\n- **June 7:** Paid utility expense Tk. 2,500 in cash.\n- **June 10:** Withdraw cash for personal use Tk. 4,000.\n\nFrom the above information, prepare necessary Ledger accounts.",
+      "figures": [],
+      "keywords": [
+        "#LedgerPreparation"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-ledger-prep",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2019-q8",
+      "exam_id": "hum-2019",
+      "section": "B",
+      "qno": 8,
+      "part": "",
+      "marks": 35,
+      "co": "",
+      "text": "The trial balance of Mr. Amin on December 31, 2017:\n\n| Account Titles | Debit (Tk.) | Credit (Tk.) |\n| --- | --- | --- |\n| Cash | 24,780 | |\n| Accounts receivable | 5,000 | |\n| Allowance for doubtful accounts | | 400 |\n| Inventory 1-1-17 | 31,400 | |\n| Prepaid insurance | 5,520 | |\n| Office equipment | 12,000 | |\n| Accumulated depreciation (equipment) | | 4,500 |\n| Amin's capital | | 12,000 |\n| Accounts payable | | 8,000 |\n| Drawing, Amin | 20,000 | |\n| Sales | | 30,0000 |\n| Sales return | 1,000 | |\n| Advertising expense | 1,000 | |\n| Purchases | 1,99,200 | |\n| Purchase return | | 1,400 |\n| Rent expense | 3,200 | |\n| Salaries expense | 23,200 | |\n| **Total** | **3,23,420** | **3,26,300** |\n\n**Data for adjustment are as follows:**\ni) Bad debt expense for the year ended December 31, 2017 is estimated to be Tk. 1,000.\nii) Prepaid insurance balance at the end of the year Tk. 368.\niii) Depreciation charged on equipment @ 10% p.a.\niv) Closing inventory at December 31, 2017 Tk. 26,400.\n\nFrom the above information:\ni) Prepare a statement of comprehensive income for the period ended December 31, 2017.\nii) Prepare a statement of owner's equity.\niii) Prepare statement of Financial Position as on 31st December, 2017.",
+      "figures": [],
+      "keywords": [
+        "#FinancialStatements"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-fin-stmt",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2018-q1a",
+      "exam_id": "hum-2018",
+      "section": "A",
+      "qno": 1,
+      "part": "a",
+      "marks": 15,
+      "co": "",
+      "text": "How economics is like a 'science'? Explain the idea of Economics, Microeconomics and Macroeconomics.",
+      "figures": [],
+      "keywords": [
+        "#EconomicsIntro"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-econ-intro",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2018-q1b",
+      "exam_id": "hum-2018",
+      "section": "A",
+      "qno": 1,
+      "part": "b",
+      "marks": 20,
+      "co": "",
+      "text": "Explain the basic problems of an Economic systems. How does the basic problems be solved?",
+      "figures": [],
+      "keywords": [
+        "#CentralEconomicProblems"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-central-probs",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2018-q2a",
+      "exam_id": "hum-2018",
+      "section": "A",
+      "qno": 2,
+      "part": "a",
+      "marks": 15,
+      "co": "",
+      "text": "Pharmaceutical drugs have an inelastic demand and computer have an elastic demand. Suppose that technological advance doubles the supply of both products. What happens to the equilibrium price and quantity in each markets? Which product experiences a larger change in price, which in quantity? Explain.",
+      "figures": [],
+      "keywords": [
+        "#ElasticityOfDemand",
+        "#MarketEquilibrium"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2018-q2b",
+      "exam_id": "hum-2018",
+      "section": "A",
+      "qno": 2,
+      "part": "b",
+      "marks": 20,
+      "co": "",
+      "text": "What is indifference curve? Discuss the characteristics of indifference curve?",
+      "figures": [],
+      "keywords": [
+        "#IndifferenceCurve"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2018-q3a",
+      "exam_id": "hum-2018",
+      "section": "A",
+      "qno": 3,
+      "part": "a",
+      "marks": 15,
+      "co": "",
+      "text": "Draw and explain the marginal cost and average cost curves for a typical firm. Explain why the curves have the shapes that they do and why cross where they do?",
+      "figures": [],
+      "keywords": [
+        "#CostCurves"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-ac-mc",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2018-q3b",
+      "exam_id": "hum-2018",
+      "section": "A",
+      "qno": 3,
+      "part": "b",
+      "marks": 20,
+      "co": "",
+      "text": "\"High prices traditionally cause expansion in an industry, eventually bringing an end to high prices as manufacturer's prosperity\" Explain, using appropriate diagrams.",
+      "figures": [],
+      "keywords": [
+        "#PerfectCompetition",
+        "#MarketEquilibrium"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2018-q4a",
+      "exam_id": "hum-2018",
+      "section": "A",
+      "qno": 4,
+      "part": "a",
+      "marks": 15,
+      "co": "",
+      "text": "What is GDP? Why do Economist use real GDP rather than nominal GDP to gauge economic wellbeing?",
+      "figures": [],
+      "keywords": [
+        "#RealVsNominalGDP"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-real-gdp",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2018-q4b",
+      "exam_id": "hum-2018",
+      "section": "A",
+      "qno": 4,
+      "part": "b",
+      "marks": 20,
+      "co": "",
+      "text": "What is National savings, private savings, and public savings? Describe a tax-code that might increase private savings and investment. If this policy was implemented, how would it affect the market for loanable funds?",
+      "figures": [],
+      "keywords": [
+        "#LoanableFunds",
+        "#ConsumptionAndSaving"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2018-q5a",
+      "exam_id": "hum-2018",
+      "section": "B",
+      "qno": 5,
+      "part": "a",
+      "marks": 15,
+      "co": "",
+      "text": "Define accounting. State the importance of accounting.",
+      "figures": [],
+      "keywords": [
+        "#AccountingIntro"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-def-func",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2018-q5b",
+      "exam_id": "hum-2018",
+      "section": "B",
+      "qno": 5,
+      "part": "b",
+      "marks": 5,
+      "co": "",
+      "text": "Who are the users of accounting information?",
+      "figures": [],
+      "keywords": [
+        "#AccountingIntro"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-users",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2018-q5c",
+      "exam_id": "hum-2018",
+      "section": "B",
+      "qno": 5,
+      "part": "c",
+      "marks": 5,
+      "co": "",
+      "text": "Distinguish between book-keeping and accounting.",
+      "figures": [],
+      "keywords": [
+        "#AccountingIntro"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2018-q5d",
+      "exam_id": "hum-2018",
+      "section": "B",
+      "qno": 5,
+      "part": "d",
+      "marks": 10,
+      "co": "",
+      "text": "Briefly describe the steps of accounting cycle.",
+      "figures": [],
+      "keywords": [
+        "#AccountingCycle"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-cycle",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2018-q6a",
+      "exam_id": "hum-2018",
+      "section": "B",
+      "qno": 6,
+      "part": "a",
+      "marks": 15,
+      "co": "",
+      "text": "What is trial balance? What are the errors that can't be detected by trial balance?",
+      "figures": [],
+      "keywords": [
+        "#TrialBalanceTheory"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-tb-errors",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2018-q6b",
+      "exam_id": "hum-2018",
+      "section": "B",
+      "qno": 6,
+      "part": "b",
+      "marks": 5,
+      "co": "",
+      "text": "What is the main purpose of preparing a trial balance?",
+      "figures": [],
+      "keywords": [
+        "#TrialBalanceTheory"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2018-q6c",
+      "exam_id": "hum-2018",
+      "section": "B",
+      "qno": 6,
+      "part": "c",
+      "marks": 15,
+      "co": "",
+      "text": "The following accounts are taken from the ledger of Neha company at December 31, 2017:\n\n| Name of accounts | Tk |\n| --- | --- |\n| Cash at bank | 43,400 |\n| Sales return | 2,800 |\n| Sales | 48,500 |\n| Depreciation | 700 |\n| Allowance for bad debit | 31,000 |\n| Accumulated depreciation | 19,500 |\n| Advance paid salaries | 31,100 |\n| Interest received | 67,000 |\n| Rent Receivable | 27,550 |\n| Motor car | 41,500 |\n| Profit on sale of furniture | 11,250 |\n| Bills Payable | 20,250 |\n| Income tax expense | 26,700 |\n| Loss on fire | 2,650 |\n| Goodwill | 21,100 |\n\nPrepare a trial balance.",
+      "figures": [],
+      "keywords": [
+        "#TrialBalancePreparation"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-tb-prep",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2018-q7a",
+      "exam_id": "hum-2018",
+      "section": "B",
+      "qno": 7,
+      "part": "a",
+      "marks": 15,
+      "co": "",
+      "text": "What is conceptual framework of accounting? Discuss the required qualities of accounting information.",
+      "figures": [],
+      "keywords": [
+        "#AccountingPrinciples"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2018-q7b",
+      "exam_id": "hum-2018",
+      "section": "B",
+      "qno": 7,
+      "part": "b",
+      "marks": 10,
+      "co": "",
+      "text": "Explain double entry system of accounting.",
+      "figures": [],
+      "keywords": [
+        "#DoubleEntrySystem"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-double-entry",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2018-q7c",
+      "exam_id": "hum-2018",
+      "section": "B",
+      "qno": 7,
+      "part": "c",
+      "marks": 10,
+      "co": "",
+      "text": "Define cost. Classify cost in relation to the product.",
+      "figures": [],
+      "keywords": [
+        "#CostClassification"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2018-q8",
+      "exam_id": "hum-2018",
+      "section": "B",
+      "qno": 8,
+      "part": "",
+      "marks": 35,
+      "co": "",
+      "text": "The following balances are taken from the books of accounts of Sanju Ltd on 30th June, 2004:\n\n**Sanju Ltd. — Trial balance as on 30.06.2004**\n\n| Particulars | Debit | Credit |\n| --- | --- | --- |\n| Account Receivable | 29,000 | |\n| Purchases | 81,000 | |\n| Allowance for doubtful accounts | | 16,000 |\n| Inventories | 6,000 | |\n| Furniture | 10,000 | |\n| Accumulated depreciation-Furniture | | 4,000 |\n| Buildings | 1,40,000 | |\n| Accumulated depreciation Building | | 30,000 |\n| Cash | 2,000 | |\n| Bad debts | 6,000 | |\n| Salaries | 20,000 | |\n| Interest expense | 4,000 | |\n| Rent, rates, taxes | 6,000 | |\n| Salesman's salaries | 2,000 | |\n| Freight in | 7,000 | |\n| Dividend | 15,000 | |\n| Sales | | 2,00,000 |\n| Interest Income | | 1,000 |\n| Bonds Payable | | 10,000 |\n| Capital | | 60,000 |\n| Retained earnings (30.06.2003) | | 7,000 |\n| **Total** | **3,28,000** | **3,28,000** |\n\n**Adjustments are to be made as follows:**\n(i) Inventory on hand is tk. 10,000\n(ii) Depreciation on furniture is to be 10% a year.\n(iii) Buildings are depreciated at 5% per year.\n(iv) The allowance for doubtful account is to be increased to a balance of tk. 19,000.\n(v) Accrued salaries tk 2,000.\n(vi) Accrued interest on bonds tk 1,000\n(vii) Accrued selling expense tk. 1,500\n(viii) Income taxes are estimated to be 50% of the income before income taxes.\n\n**Required:**\n(a) Prepare a statement of comprehensive income.\n(b) Prepare a statement of Financial Position.",
+      "figures": [],
+      "keywords": [
+        "#FinancialStatements"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-fin-stmt",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q1a",
+      "exam_id": "hum-2017",
+      "section": "A",
+      "qno": 1,
+      "part": "a",
+      "marks": 10,
+      "co": "",
+      "text": "Explain the concept of Economics, Microeconomics and Macroeconomics.",
+      "figures": [],
+      "keywords": [
+        "#EconomicsIntro"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-econ-intro",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q1b",
+      "exam_id": "hum-2017",
+      "section": "A",
+      "qno": 1,
+      "part": "b",
+      "marks": 10,
+      "co": "",
+      "text": "What are the fundamental problems of an economy? How these problems are solved in different economics?",
+      "figures": [],
+      "keywords": [
+        "#CentralEconomicProblems"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-central-probs",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q1c",
+      "exam_id": "hum-2017",
+      "section": "A",
+      "qno": 1,
+      "part": "c",
+      "marks": 15,
+      "co": "",
+      "text": "What is demand curve? Draw a demand curve from the demand function: $D = \\frac{16}{P}$.",
+      "figures": [],
+      "keywords": [
+        "#LawOfDemandSupply"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-demand-hyperbola",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q2a",
+      "exam_id": "hum-2017",
+      "section": "A",
+      "qno": 2,
+      "part": "a",
+      "marks": 17,
+      "co": "",
+      "text": "What are the properties of a perfect competition market? Explain short run equilibrium of a firm under perfect competition.",
+      "figures": [],
+      "keywords": [
+        "#PerfectCompetition"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-pc-sr-eq",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q2b",
+      "exam_id": "hum-2017",
+      "section": "A",
+      "qno": 2,
+      "part": "b",
+      "marks": 13,
+      "co": "",
+      "text": "What is demand elasticity? Find out elasticity at a point of a demand curve.",
+      "figures": [],
+      "keywords": [
+        "#ElasticityOfDemand"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q2c",
+      "exam_id": "hum-2017",
+      "section": "A",
+      "qno": 2,
+      "part": "c",
+      "marks": 5,
+      "co": "",
+      "text": "What do you mean by fixed cost and variable cost?",
+      "figures": [],
+      "keywords": [
+        "#CostCurves"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-fc-vc",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q3a",
+      "exam_id": "hum-2017",
+      "section": "A",
+      "qno": 3,
+      "part": "a",
+      "marks": 20,
+      "co": "",
+      "text": "Prove that $\\text{APC} > \\text{MPC}$ in short run but $\\text{APC} = \\text{MPC}$ in long run.",
+      "figures": [],
+      "keywords": [
+        "#ConsumptionAndSaving"
+      ],
+      "type": "proof",
+      "repeat_group": "rg-apc-mpc",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q3b",
+      "exam_id": "hum-2017",
+      "section": "A",
+      "qno": 3,
+      "part": "b",
+      "marks": 10,
+      "co": "",
+      "text": "Show addition of MPC and MPS is one.",
+      "figures": [],
+      "keywords": [
+        "#ConsumptionAndSaving"
+      ],
+      "type": "proof",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q3c",
+      "exam_id": "hum-2017",
+      "section": "A",
+      "qno": 3,
+      "part": "c",
+      "marks": 5,
+      "co": "",
+      "text": "Distinguish between GNP and NNP.",
+      "figures": [],
+      "keywords": [
+        "#NationalIncome"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q4a",
+      "exam_id": "hum-2017",
+      "section": "A",
+      "qno": 4,
+      "part": "a",
+      "marks": 10,
+      "co": "",
+      "text": "Distinguish between autonomous and Induced Investment.",
+      "figures": [],
+      "keywords": [
+        "#ConsumptionAndSaving"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q4b",
+      "exam_id": "hum-2017",
+      "section": "A",
+      "qno": 4,
+      "part": "b",
+      "marks": 10,
+      "co": "",
+      "text": "Define double counting problem of National Income accounting.",
+      "figures": [],
+      "keywords": [
+        "#NationalIncome"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q4c",
+      "exam_id": "hum-2017",
+      "section": "A",
+      "qno": 4,
+      "part": "c",
+      "marks": 15,
+      "co": "",
+      "text": "Discuss the causes of Inflation.",
+      "figures": [],
+      "keywords": [
+        "#Inflation"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-inflation-causes",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q5a",
+      "exam_id": "hum-2017",
+      "section": "B",
+      "qno": 5,
+      "part": "a",
+      "marks": 10,
+      "co": "",
+      "text": "Define accounting. Discuss the functions of accounting.",
+      "figures": [],
+      "keywords": [
+        "#AccountingIntro"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-def-func",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q5b",
+      "exam_id": "hum-2017",
+      "section": "B",
+      "qno": 5,
+      "part": "b",
+      "marks": 10,
+      "co": "",
+      "text": "How can you use your accounting knowledge as a Computer Science engineer?",
+      "figures": [],
+      "keywords": [
+        "#AccountingIntro"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-cse",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q5c",
+      "exam_id": "hum-2017",
+      "section": "B",
+      "qno": 5,
+      "part": "c",
+      "marks": 10,
+      "co": "",
+      "text": "State the rules for determining debit and credit.",
+      "figures": [],
+      "keywords": [
+        "#DoubleEntrySystem"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-debit-credit",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q5d",
+      "exam_id": "hum-2017",
+      "section": "B",
+      "qno": 5,
+      "part": "d",
+      "marks": 5,
+      "co": "",
+      "text": "Define accounting equation. Describe the elements of accounting equation.",
+      "figures": [],
+      "keywords": [
+        "#AccountingEquation"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-eq-def",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q6a",
+      "exam_id": "hum-2017",
+      "section": "B",
+      "qno": 6,
+      "part": "a",
+      "marks": 25,
+      "co": "",
+      "text": "Mr. Pulak decides to open a computer programming service which names Desire IT on January 1, 2014. During the first month of operations, the following transactions occurred:\n\n- **2014 January-01:** Pulak invests Tk. 1,00,000 cash and equipment Tk. 50,000 in the business.\n- **January-02:** Purchases computer equipment for Tk. 20,000 cash.\n- **January-03:** Purchased supplies from paper supplies company on account Tk. 16,000.\n- **January-05:** Received Tk. 12,000 cash from customers for programming services it has provided.\n- **January-06:** Received a bill for Tk. 2,500 from the \"Daily News\" for advertising on account.\n- **January-10:** Provides Tk. 35,000 of programming services for customers: cash of Tk. 15,000 is received from customers and the balance of Tk. 20,000 is billed on account.\n- **January-15:** Expenses paid in cash for January are store rent Tk. 6,000, salaries Tk. 9,000 and utilities Tk. 2,000.\n- **January-17:** Pays Tk. 2,500 \"Daily News\" advertising bill in cash.\n- **January-20:** The sum of Tk. 6,000 in cash is received from customers who have previously been billed for services in transaction 10.\n- **January-25:** Paid Tk. 10,000 in cash from the business for salary expense.\n\n**Instructions:** Prepare a tabular summary of the transactions with column headings: Cash + Accounts Receivable + Supplies + Equipment = Accounts Payable + Mr. Pulak, Capital.",
+      "figures": [],
+      "keywords": [
+        "#AccountingEquation"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-journal-tabular",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q6b",
+      "exam_id": "hum-2017",
+      "section": "B",
+      "qno": 6,
+      "part": "b",
+      "marks": 10,
+      "co": "",
+      "text": "What is accounting cycle? Describe the steps of accounting cycle.",
+      "figures": [],
+      "keywords": [
+        "#AccountingCycle"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-cycle",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q7a",
+      "exam_id": "hum-2017",
+      "section": "B",
+      "qno": 7,
+      "part": "a",
+      "marks": 10,
+      "co": "",
+      "text": "What is ledger? Why ledger is called the king of all books?",
+      "figures": [],
+      "keywords": [
+        "#LedgerTheory"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-ledger-king",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q7b",
+      "exam_id": "hum-2017",
+      "section": "B",
+      "qno": 7,
+      "part": "b",
+      "marks": 25,
+      "co": "",
+      "text": "Mr. Rony is a C. A. During the first month of operations of the business, the following events and transactions occurred:\n\n- **2016 April-01:** Rony invested Tk. 1,00,000 cash.\n- **April-08:** Incurred advertising expenses of Tk. 5,000 on account.\n- **April-10:** Hired secretary at a salary of Tk. 4,000 per month.\n- **April-12:** Paid Tk. 3,600 cash for one year insurance policy.\n- **April-21:** Completed a Tax assignment and billed client Tk. 15,000 for services rendered.\n- **April-22:** Received cash of Tk. 20,000 for service completed.\n- **April-24:** Paid Tk. 5,000 on account for advertising incurred.\n- **April-26:** Received Tk. 7,000 advance on a management consulting engagement.\n- **April-30:** Paid secretary Tk. 4,000 for the month as salary.\n\n**Instruction:** Post the transactions into ledger.",
+      "figures": [],
+      "keywords": [
+        "#LedgerPreparation"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-ledger-prep",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2017-q8",
+      "exam_id": "hum-2017",
+      "section": "B",
+      "qno": 8,
+      "part": "",
+      "marks": 35,
+      "co": "",
+      "text": "The following information are taken from the books of Junaed Enterprise. At the end of the year 2016, Trial Balance before adjustment shows the following:\n\n**Junaed Enterprise — Trial Balance, December 31, 2016**\n\n| Account Titles | Debit (Tk) | Credit (Tk) |\n| --- | --- | --- |\n| Cash | 6,000 | |\n| Accounts Receivable | 30,000 | |\n| Insurance Expense | 9,000 | |\n| Inventory 1-1-16 | 20,000 | |\n| Equipment | 55,000 | |\n| Investment | 15,000 | |\n| Purchases | 75,000 | |\n| Sales | | 90,000 |\n| Service Revenue | | 35,000 |\n| Junaed, Capital | | 97,500 |\n| Junaed, Drawing | 15,000 | |\n| Notes Payable | | 23,500 |\n| Supplies Expense | 4,500 | |\n| Salaries Expense | 15,000 | |\n| Utilities Expense | 1,500 | |\n| **Total Tk.** | **2,46,000** | **2,46,000** |\n\n**Adjustment data:**\ni) Ending inventories valued at Tk. 12,000.\nii) Supplies consumed during the year 3,000.\niii) Salaries are payable @ Tk. 2,500 per month.\niv) Insurance premium has been unexpired Tk. 4,500.\n\n**Instructions:**\ni) Prepare a statement of comprehensive income for the year ended 31st December, 2016.\nii) Prepare owner's Equity statement.\niii) Prepare statement of Financial Position as on 31st December, 2016.",
+      "figures": [],
+      "keywords": [
+        "#FinancialStatements"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-fin-stmt",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q1a",
+      "exam_id": "hum-2016",
+      "section": "A",
+      "qno": 1,
+      "part": "a",
+      "marks": 10,
+      "co": "",
+      "text": "Define Scarcity, Choice, Specialization and Exchange.",
+      "figures": [],
+      "keywords": [
+        "#CentralEconomicProblems"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q1b",
+      "exam_id": "hum-2016",
+      "section": "A",
+      "qno": 1,
+      "part": "b",
+      "marks": 15,
+      "co": "",
+      "text": "What are the basic problems of an economic organization?",
+      "figures": [],
+      "keywords": [
+        "#CentralEconomicProblems"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-central-probs",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q1c",
+      "exam_id": "hum-2016",
+      "section": "A",
+      "qno": 1,
+      "part": "c",
+      "marks": 10,
+      "co": "",
+      "text": "What is production possibilities frontier? Explain.",
+      "figures": [],
+      "keywords": [
+        "#ProductionPossibilityCurve"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-ppc",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q2a",
+      "exam_id": "hum-2016",
+      "section": "A",
+      "qno": 2,
+      "part": "a",
+      "marks": 15,
+      "co": "",
+      "text": "What is supply? Explain the law of supply with diagram.",
+      "figures": [],
+      "keywords": [
+        "#LawOfDemandSupply"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q2b",
+      "exam_id": "hum-2016",
+      "section": "A",
+      "qno": 2,
+      "part": "b",
+      "marks": 15,
+      "co": "",
+      "text": "What is equilibrium price? Explain market equilibrium with numerical example.",
+      "figures": [],
+      "keywords": [
+        "#MarketEquilibrium"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q2c",
+      "exam_id": "hum-2016",
+      "section": "A",
+      "qno": 2,
+      "part": "c",
+      "marks": 5,
+      "co": "",
+      "text": "Why does supply curve slope upward to the right?",
+      "figures": [],
+      "keywords": [
+        "#LawOfDemandSupply"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q3a",
+      "exam_id": "hum-2016",
+      "section": "A",
+      "qno": 3,
+      "part": "a",
+      "marks": 15,
+      "co": "",
+      "text": "What is price-elasticity of demand? Explain the various types of price-elasticity of demand.",
+      "figures": [],
+      "keywords": [
+        "#ElasticityOfDemand"
+      ],
+      "type": "theory",
+      "repeat_group": null,
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q3b",
+      "exam_id": "hum-2016",
+      "section": "A",
+      "qno": 3,
+      "part": "b",
+      "marks": 15,
+      "co": "",
+      "text": "The 'Nobaron Corporation' is a publisher of romance novels. The corporation hires an economist to determine the demand for its novel. After months of hard work the economist informed the corporation that the demand for the firm's novel ($Q_x$) is given by the equation:\n$$Q_x = 12{,}000 - 5{,}000P_x + 5I + 500P_c$$\nAssume that the initial values of $P_x$, $I$ and $P_c$ are \\$5, \\$10,000 and \\$6 respectively. Using the above information, the company's manager wants to:\ni) Determine what effect a price increase would have on total revenues.\nii) Evaluate how sale of the novel would change during a period of rising incomes.\niii) Assess the probable impact if competing publishers would raise their prices.",
+      "figures": [],
+      "keywords": [
+        "#ElasticityOfDemand"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-cement-demand",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q3c",
+      "exam_id": "hum-2016",
+      "section": "A",
+      "qno": 3,
+      "part": "c",
+      "marks": 5,
+      "co": "",
+      "text": "What is meant by Income-elasticity of demand?",
+      "figures": [],
+      "keywords": [
+        "#ElasticityOfDemand"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-elast-def",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q4a",
+      "exam_id": "hum-2016",
+      "section": "A",
+      "qno": 4,
+      "part": "a",
+      "marks": 15,
+      "co": "",
+      "text": "What is GDP deflator? Why do the economists prefer real GDP as a measure of Economic well-being? Explain.",
+      "figures": [],
+      "keywords": [
+        "#RealVsNominalGDP"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-real-gdp",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q4b",
+      "exam_id": "hum-2016",
+      "section": "A",
+      "qno": 4,
+      "part": "b",
+      "marks": 10,
+      "co": "",
+      "text": "What is inflation? Explain the main causes of inflation.",
+      "figures": [],
+      "keywords": [
+        "#Inflation"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-inflation-causes",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q4c",
+      "exam_id": "hum-2016",
+      "section": "A",
+      "qno": 4,
+      "part": "c",
+      "marks": 10,
+      "co": "",
+      "text": "How does the effect of inflation be reduced by rising bank rate?",
+      "figures": [],
+      "keywords": [
+        "#MonetaryPolicy",
+        "#Inflation"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-bank-rate",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q5a",
+      "exam_id": "hum-2016",
+      "section": "B",
+      "qno": 5,
+      "part": "a",
+      "marks": 10,
+      "co": "",
+      "text": "Define Accounting. Discuss the functions of Accounting.",
+      "figures": [],
+      "keywords": [
+        "#AccountingIntro"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-def-func",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q5b",
+      "exam_id": "hum-2016",
+      "section": "B",
+      "qno": 5,
+      "part": "b",
+      "marks": 12,
+      "co": "",
+      "text": "What is accounting cycle? Describe the steps of accounting cycle.",
+      "figures": [],
+      "keywords": [
+        "#AccountingCycle"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-acc-cycle",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q5c",
+      "exam_id": "hum-2016",
+      "section": "B",
+      "qno": 5,
+      "part": "c",
+      "marks": 8,
+      "co": "",
+      "text": "Define transaction. Discuss the features of transactions.",
+      "figures": [],
+      "keywords": [
+        "#Transactions"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-trans-char",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q5d",
+      "exam_id": "hum-2016",
+      "section": "B",
+      "qno": 5,
+      "part": "d",
+      "marks": 5,
+      "co": "",
+      "text": "Why is accounting called a language of business?",
+      "figures": [],
+      "keywords": [
+        "#AccountingIntro"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-lang-bus",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q6a",
+      "exam_id": "hum-2016",
+      "section": "B",
+      "qno": 6,
+      "part": "a",
+      "marks": 15,
+      "co": "",
+      "text": "Digital IT centre was started by Nabila in a small shopping center, in the first weeks of operation, she completed the following transactions:\n\n- **2016 July-1:** Deposited Tk 70,000 in an account in the name of company to start the business.\n- **July-2:** Paid current month rent Tk 9,000.\n- **July-3:** Purchase store equipment on account Tk 36,000.\n- **July-4:** Purchase supplies for cash Tk 17,000.\n- **July-5:** Received revenue Tk 8,000 for service provided.\n- **July-6:** Billed customers for services Tk 7,000.\n- **July-7:** Paid utilities expense Tk 2,500.\n- **July-8:** Received from customers Tk 2,000.\n- **July-9:** Made payment on store equipment purchase in transaction 03 Tk 18,000.\n- **July-10:** Withdrew cash for personal expense Tk 4,000.\n\n**Required:** Prepare a tabular analysis of the July transactions. Use column heads: Cash, Account receivable, Supplies, Store equipment, Accounts payable, and Capital.",
+      "figures": [],
+      "keywords": [
+        "#AccountingEquation"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-journal-tabular",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q6b",
+      "exam_id": "hum-2016",
+      "section": "B",
+      "qno": 6,
+      "part": "b",
+      "marks": 20,
+      "co": "",
+      "text": "The following transactions occurred in January 2016:\n\n- **2016 January-1:** The owner invested Tk 150,000 of cash in the business.\n- **January-2:** The company purchased Tk 50,000 of office equipment paying cash of Tk 20,000 and the balance on account.\n- **January-3:** The company purchased supplies of Tk 7,500 for cash.\n- **January-4:** The company performed services: for cash Tk 26,000 and on account Tk 37,000.\n- **January-5:** The company made a cash payment of Tk 15,000 on the accounts payable.\n- **January-6:** The owner withdrew Tk 20,000 cash for personal use.\n- **January-7:** The company paid Tk 6,500 cash for January rent.\n- **January-8:** The company collected cash of Tk 4,500 from customers on account.\n- **January-9:** The company paid employee salaries of Tk 39,000.\n- **January-10:** The company incurred utilities expense of Tk 5,000 on account.\n\n**Required:** Journalise the above transactions in the book of X & co.",
+      "figures": [],
+      "keywords": [
+        "#JournalEntries"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-journal-tabular",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q7a",
+      "exam_id": "hum-2016",
+      "section": "B",
+      "qno": 7,
+      "part": "a",
+      "marks": 25,
+      "co": "",
+      "text": "Dhanmondi Golf and Driving Range owned by Asad on January 01, 2015. The following selected events and transactions occurred during January:\n\n- **January-1:** Mr. Asad invested Tk 20,00,000 cash in the business.\n- **January-4:** Paid advertising expense of Tk 8,000 in cash.\n- **January-5:** Paid Tk 14,000 for one-year insurance policy in cash.\n- **January-10:** Purchase equipment from Rubina Golf Company for Tk 12,000. Payable within 30 days.\n- **January-18:** Received Tk 20,000 in cash for Golf fee earned.\n- **January-19:** Withdrew Tk 10,000 cash for personal use.\n- **January-20:** Paid salaries Tk 12,000.\n\n**Required:** Prepare necessary ledger accounts.",
+      "figures": [],
+      "keywords": [
+        "#LedgerPreparation"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-ledger-prep",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q7b",
+      "exam_id": "hum-2016",
+      "section": "B",
+      "qno": 7,
+      "part": "b",
+      "marks": 10,
+      "co": "",
+      "text": "What are the purposes that can be served by ledger accounts?",
+      "figures": [],
+      "keywords": [
+        "#LedgerTheory"
+      ],
+      "type": "theory",
+      "repeat_group": "rg-ledger-purpose",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    },
+    {
+      "id": "hum-2016-q8",
+      "exam_id": "hum-2016",
+      "section": "B",
+      "qno": 8,
+      "part": "",
+      "marks": 35,
+      "co": "",
+      "text": "The trial balance for Amzad Service Company on June 30, 2016, the accounting period ended:\n\n**Amzad Service Company — Trial balance as on June 30, 2016**\n\n| Account Titles | Debit (Taka) | Credit (Taka) |\n| --- | --- | --- |\n| Cash | 14,400 | |\n| Accounts Receivable | 7,620 | |\n| Supplies | 1,250 | |\n| Prepaid insurance | 4,400 | |\n| Equipment | 38,000 | |\n| Notes payable | | 14,000 |\n| Accounts payable | | 14,350 |\n| Capital | | 28,000 |\n| Drawing | 1,600 | |\n| Service revenue | | 17,620 |\n| Salaries expense | 2,200 | |\n| Travel expense | 2,000 | |\n| Rent expense | 2,200 | |\n| Miscellaneous expense | 300 | |\n| **Total** | **73,970** | **73,970** |\n\n**Additional information:**\ni) Supplies on hand total Tk 650.\nii) Depreciation is Tk 500 for 6 months.\niii) Insurance expired at the rate of Tk 250 per month.\niv) Service provided but unbilled at June 30 total Tk 950.\n\n**Instructions:**\ni) Prepare a statement of comprehensive income for the period ended June 30, 2016 (for 6 months).\nii) Prepare owner's equity statement.\niii) Prepare a statement of financial position.",
+      "figures": [],
+      "keywords": [
+        "#FinancialStatements"
+      ],
+      "type": "calculation",
+      "repeat_group": "rg-fin-stmt",
+      "needs_review": false,
+      "review_note": "",
+      "solution": ""
+    }
+  ]
+}

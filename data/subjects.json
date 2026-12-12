@@ -30,5 +30,15 @@
     "former_codes": [],
     "topics_file": "data/topics/ece.json",
     "questions_file": "data/questions/ece.json"
+  },
+  {
+    "id": "hum",
+    "name": "Economics and Accounting",
+    "codes": [
+      "HUM 2207"
+    ],
+    "former_codes": [],
+    "topics_file": "data/topics/hum.json",
+    "questions_file": "data/questions/hum.json"
   }
 ]

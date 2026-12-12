@@ -1,0 +1,197 @@
+{
+  "course": "Economics and Accounting (HUM 2207)",
+  "lectures": [
+    {
+      "lecture": 1,
+      "title": "Fundamentals of Economics, Scarcity & PPF",
+      "topics": [
+        {
+          "keyword": "#EconomicsIntro",
+          "name": "Concept of Economics, Microeconomics & Macroeconomics"
+        },
+        {
+          "keyword": "#CentralEconomicProblems",
+          "name": "Scarcity, Choice & Central Problems of an Economy"
+        },
+        {
+          "keyword": "#ProductionPossibilityCurve",
+          "name": "Production Possibility Curve (PPC / PPF) & Opportunity Cost"
+        },
+        {
+          "keyword": "#FactorsOfProduction",
+          "name": "Factors of Production & Role of Entrepreneur"
+        }
+      ]
+    },
+    {
+      "lecture": 2,
+      "title": "Demand, Supply & Market Equilibrium",
+      "topics": [
+        {
+          "keyword": "#LawOfDemandSupply",
+          "name": "Law of Demand, Law of Supply & Determinants"
+        },
+        {
+          "keyword": "#MarketEquilibrium",
+          "name": "Market Equilibrium, Price Ceiling/Floor & Tax Incidence"
+        },
+        {
+          "keyword": "#ElasticityOfDemand",
+          "name": "Price, Income & Cross-Price Elasticity of Demand"
+        },
+        {
+          "keyword": "#IndifferenceCurve",
+          "name": "Indifference Curve & Consumer Behavior"
+        }
+      ]
+    },
+    {
+      "lecture": 3,
+      "title": "Production, Cost & Market Structures",
+      "topics": [
+        {
+          "keyword": "#ProductionFunction",
+          "name": "Short-Run & Long-Run Production Function (Stages of Production)"
+        },
+        {
+          "keyword": "#CostCurves",
+          "name": "Fixed, Variable, Average & Marginal Cost Curves (AC & MC)"
+        },
+        {
+          "keyword": "#PerfectCompetition",
+          "name": "Perfect Competition: Short-Run Equilibrium & Shut-Down Point"
+        },
+        {
+          "keyword": "#MonopolyAndMonopolistic",
+          "name": "Monopoly vs Monopolistic Competition"
+        }
+      ]
+    },
+    {
+      "lecture": 4,
+      "title": "National Income, Consumption & Savings",
+      "topics": [
+        {
+          "keyword": "#NationalIncome",
+          "name": "GDP, GNP, NNP, Per Capita & Personal Disposable Income"
+        },
+        {
+          "keyword": "#RealVsNominalGDP",
+          "name": "Real vs Nominal GDP, GDP Deflator & Circular Flow"
+        },
+        {
+          "keyword": "#ConsumptionAndSaving",
+          "name": "APC, MPC, MPS & Saving / Investment Functions"
+        },
+        {
+          "keyword": "#LoanableFunds",
+          "name": "National, Private & Public Savings and Loanable Funds Market"
+        }
+      ]
+    },
+    {
+      "lecture": 5,
+      "title": "Inflation, Monetary Policy, Trade & Project Analysis",
+      "topics": [
+        {
+          "keyword": "#Inflation",
+          "name": "Inflation: Definition, Causes & Control"
+        },
+        {
+          "keyword": "#MonetaryPolicy",
+          "name": "Monetary Policy Instruments, Bank Rate & Liquidity Trap"
+        },
+        {
+          "keyword": "#InternationalTrade",
+          "name": "Export Diversification & International Trade Policy"
+        },
+        {
+          "keyword": "#CostBenefitAnalysis",
+          "name": "Cost-Benefit Analysis of a Project"
+        }
+      ]
+    },
+    {
+      "lecture": 6,
+      "title": "Introduction to Accounting & Accounting Equation",
+      "topics": [
+        {
+          "keyword": "#AccountingIntro",
+          "name": "Definition, Importance, Functions & Users of Accounting"
+        },
+        {
+          "keyword": "#AccountingPrinciples",
+          "name": "Accounting Concepts, Principles & Conceptual Framework"
+        },
+        {
+          "keyword": "#Transactions",
+          "name": "Business Transactions & Their Characteristics"
+        },
+        {
+          "keyword": "#AccountingEquation",
+          "name": "Accounting Equation & Tabular Summary Analysis"
+        }
+      ]
+    },
+    {
+      "lecture": 7,
+      "title": "Double Entry System, Accounting Cycle & Journal",
+      "topics": [
+        {
+          "keyword": "#DoubleEntrySystem",
+          "name": "Double Entry System & Rules of Debit and Credit"
+        },
+        {
+          "keyword": "#AccountingCycle",
+          "name": "Accounting Cycle & Steps in the Accounting Process"
+        },
+        {
+          "keyword": "#JournalEntries",
+          "name": "Journalizing Business Transactions"
+        }
+      ]
+    },
+    {
+      "lecture": 8,
+      "title": "Ledger Accounts",
+      "topics": [
+        {
+          "keyword": "#LedgerTheory",
+          "name": "Definition & Purpose of Ledger (King of All Books)"
+        },
+        {
+          "keyword": "#LedgerPreparation",
+          "name": "Preparing Ledger Accounts from Transactions"
+        }
+      ]
+    },
+    {
+      "lecture": 9,
+      "title": "Trial Balance & Cost Classification",
+      "topics": [
+        {
+          "keyword": "#TrialBalanceTheory",
+          "name": "Purpose, Limitations & Undetected Errors of Trial Balance"
+        },
+        {
+          "keyword": "#TrialBalancePreparation",
+          "name": "Preparing a Trial Balance from Ledger Balances"
+        },
+        {
+          "keyword": "#CostClassification",
+          "name": "Cost Definition & Classification (Accounting)"
+        }
+      ]
+    },
+    {
+      "lecture": 10,
+      "title": "Financial Statements with Adjustments",
+      "topics": [
+        {
+          "keyword": "#FinancialStatements",
+          "name": "Comprehensive Income, Owner's Equity & Financial Position Statements"
+        }
+      ]
+    }
+  ]
+}
